@@ -1,0 +1,27 @@
+{
+  "model": "Median Reference (train-only median)",
+  "median_value_inr": 7000000.0,
+  "train_rows": 205618,
+  "test_rows": 51366,
+  "training_time_seconds": 0.0078,
+  "inference_time_seconds": 0.000578,
+  "model_size_mb": 0.0,
+  "metrics": {
+    "raw": {
+      "MAE": 14492130.940077094,
+      "Median_AE": 4200000.0,
+      "RMSE": 50508658.063991755,
+      "R2": -0.052434979606364784,
+      "negative_predictions": 0,
+      "below_1l_predictions": 0,
+      "max_absolute_error": 890494949.0
+    },
+    "clipped_min_1L": {
+      "MAE": 14492130.940077094,
+      "Median_AE": 4200000.0,
+      "RMSE": 50508658.063991755,
+      "R2": -0.052434979606364784,
+      "max_absolute_error": 890494949.0
+    }
+  }
+}

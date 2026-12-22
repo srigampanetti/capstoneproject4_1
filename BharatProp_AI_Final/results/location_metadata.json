@@ -1,0 +1,6569 @@
+{
+  "city_to_locations": {
+    "Ahmedabad": [
+      "Ambavadi",
+      "Ambli",
+      "Amraiwadi",
+      "Bapunagar",
+      "Bavla",
+      "Bodakdev",
+      "Bopal",
+      "Chanakyapuri",
+      "Chandkheda",
+      "Chandlodia",
+      "Changodar",
+      "Dholera",
+      "Ellisbridge",
+      "Ghatlodia",
+      "Ghatlodiya",
+      "Ghodsar",
+      "Ghuma",
+      "Godhavi",
+      "Gota",
+      "Gulbai Tekra",
+      "Gurukul",
+      "Isanpur",
+      "Jagatpur",
+      "Jodhpur",
+      "Jodhpur Village",
+      "Kudasan",
+      "Makarba",
+      "Maninagar",
+      "Manipur",
+      "Memnagar",
+      "Motera",
+      "Naranpuraa",
+      "Naroda",
+      "Narolgam",
+      "Nava Naroda",
+      "Nava Vadaj",
+      "Navrangpura",
+      "Near Nirma University On SG Highway",
+      "Near Vaishno Devi Circle On SG Highway",
+      "New Maninagar",
+      "New Ranip",
+      "Nikol",
+      "Nirnay Nagar",
+      "Odhav",
+      "Paldi",
+      "Prahlad Nagar",
+      "Rancharda",
+      "Ranip",
+      "Sanand",
+      "Sanathal",
+      "Satellite",
+      "Science City",
+      "Shahibaug",
+      "Shahibuag",
+      "Shela",
+      "Shilaj",
+      "Sola",
+      "Sola Village",
+      "South Bopal",
+      "Thaltej",
+      "Thol",
+      "Tragad",
+      "Vasna",
+      "Vastral",
+      "Vastrapur",
+      "Vatva",
+      "Vejalpur"
+    ],
+    "Bangalore": [
+      "Aavalahalli",
+      "Abbigere",
+      "Adugodi",
+      "Akshayanagar",
+      "Amruthahalli",
+      "Anagalapura Near Hennur Main Road",
+      "Anekal City",
+      "Anjanapura",
+      "Annapurneshwari Nagar",
+      "Arakere",
+      "Ashok Nagar",
+      "Attibele",
+      "Avalahalli Off Sarjapur Road",
+      "BTM Layout",
+      "Bagalur",
+      "Bagaluru",
+      "Bagaluru Near Yelahanka",
+      "Balagere",
+      "Banashankari",
+      "Banaswadi",
+      "Bannerghatta",
+      "Bannerghatta Main Road",
+      "Bannerghatta Road Jigani",
+      "Bannerughatta",
+      "Basavanagudi",
+      "Basaveswarnagar",
+      "Battarahalli",
+      "Begur",
+      "Bellandur",
+      "Bettadasanapura",
+      "Bidadi",
+      "Bidaraguppe",
+      "Bilekahalli",
+      "Binnipete",
+      "Bommanahalli",
+      "Bommasandra",
+      "Bommenahalli",
+      "Brookefield",
+      "Budigere",
+      "Budigere Cross",
+      "CV Raman Nagar",
+      "Carmelaram",
+      "Chamrajpet",
+      "Chandapura",
+      "Chandapura Anekal Road",
+      "ChandapuraAnekal Road",
+      "Cheemasandra",
+      "Chikballapur",
+      "Chikka Tirupathi",
+      "Chikkagubbi on Hennur Main Road",
+      "Chikkalasandra",
+      "Chikkanayakanahalli at Off Sarjapur",
+      "Cooke Town",
+      "Dargajogihalli",
+      "Dasanapura",
+      "Dasarahalli on Tumkur Road",
+      "Defence Colony",
+      "Devanahalli",
+      "Doddaballapur",
+      "Doddaballapura",
+      "Doddanekundi",
+      "Doddathoguru",
+      "Dommasandra Village",
+      "Electronic City Phase 1",
+      "Electronic City Phase 2",
+      "Electronic City Phase II",
+      "Electronics City",
+      "Frazer Town",
+      "Gantiganahalli",
+      "Gottigere",
+      "Gunjur",
+      "HBR Layout",
+      "HSR Layout",
+      "Harlur",
+      "Harohalli",
+      "Hebbal",
+      "Hemmigepura",
+      "Hennur",
+      "Hoodi",
+      "Horamavu",
+      "Hosa Road",
+      "Hosakerehalli",
+      "Hoskote",
+      "Hosur",
+      "Hosur Main Road",
+      "Hulimavu",
+      "Huskuru",
+      "ITPL",
+      "Iggalur",
+      "Indira Nagar",
+      "J. P. Nagar",
+      "JP Nagar Phase 1",
+      "JP Nagar Phase 3",
+      "JP Nagar Phase 4",
+      "JP Nagar Phase 5",
+      "JP Nagar Phase 7",
+      "JP Nagar Phase 8",
+      "JP Nagar Phase 9",
+      "Jakkur",
+      "Jalahalli",
+      "Jayanagar",
+      "Jigani",
+      "Jnana Ganga Nagar",
+      "Junnasandra",
+      "Jyothi Nagar",
+      "K C Krishna Reddy Layout",
+      "KPC Layout",
+      "KR Puram Old Madras Road",
+      "Kada Agrahara",
+      "Kadugodi",
+      "Kadugodi Industrial Area",
+      "Kaggadasapura",
+      "Kaggalipura",
+      "Kalkere",
+      "Kalyan Nagar",
+      "Kammmanhalli",
+      "Kanakapura",
+      "Kanakapura Road Beyond Nice Ring Road",
+      "Kannamangala",
+      "Kannur on Thanisandra Main Road",
+      "Kartik Nagar",
+      "Kasavanahalli",
+      "Kasturi Nagar",
+      "Kattigenahalli",
+      "Kengeri",
+      "Kengeri Satellite Town",
+      "Kithaganur Colony",
+      "Kodigehalli",
+      "Kodihalli on Old Airport Road",
+      "Kogilu",
+      "Konanakunte",
+      "Koramangala",
+      "Kothanur",
+      "Krishnarajapura",
+      "Kudlu",
+      "Kudlu Gate",
+      "Kumaraswamy Layout",
+      "Kumbalgodu",
+      "Kuvempu Layout on Hennur Main Road",
+      "Lal Bahadur Shastri Nagar",
+      "Mahadevapura",
+      "Mallapur",
+      "Mallathahalli",
+      "Malleswaram",
+      "Marathahalli",
+      "Margondanahalli",
+      "Marsur",
+      "Medahalli",
+      "Munnekollal",
+      "NRI Layout",
+      "Nagarbhavi",
+      "Nagavara",
+      "Nagawara",
+      "Narayanaghatta",
+      "Narayanapura on Hennur Main Road",
+      "Nayandahalli",
+      "Nelamangala",
+      "Padmanabha Nagar",
+      "Panathur",
+      "R T  Nagar",
+      "R.K. Hegde Nagar",
+      "RR Nagar",
+      "Rajajinagar",
+      "Ramagondanahalli",
+      "Ramamurthy Nagar",
+      "Ramohalli",
+      "Rampura",
+      "Rayasandra",
+      "Richmond Town",
+      "SMV Layout",
+      "Sahakar Nagar",
+      "Sai Baba Ashram",
+      "Sanjay Nagar",
+      "Sanjaynagar",
+      "Sannatammanahalli",
+      "Sarjapur",
+      "Sarjapur Road",
+      "Sarjapur Road Post Railway Crossing",
+      "Sarjapur Road Wipro To Railway Crossing",
+      "Sathnur Village",
+      "Shivaji Nagar",
+      "Singasandra",
+      "Sir M V Nagar",
+      "Sompura",
+      "Subramanyapura",
+      "TC Palya Road",
+      "Talaghattapura",
+      "Thanisandra",
+      "Thirumalashettyhally",
+      "Ulsoor",
+      "Uttarahalli",
+      "Uttarahalli Hobli",
+      "Varthur",
+      "Vasanth Nagar",
+      "Vidyaranyapura",
+      "Vignana Kendra",
+      "Vijayanagar",
+      "Vinayakanagar",
+      "Volagerekallahalli",
+      "Whitefield",
+      "Whitefield Hope Farm Junction",
+      "Yelachanayakanapura",
+      "Yelahanka",
+      "Yelahanka New Town",
+      "Yeshwantpur",
+      "bannerghatta road",
+      "bidrahalli",
+      "byatarayanapura",
+      "hebbal kempapura",
+      "judicial layout",
+      "seegehalli"
+    ],
+    "Chennai": [
+      "Acharapakkam",
+      "Adambakam",
+      "Adhanur",
+      "Adyar",
+      "Agaramthen",
+      "Alandur",
+      "Alwarpet",
+      "Ambattur",
+      "Ambattur INDUSTRIAL ESTATE",
+      "Anakaputhur",
+      "Anna Nagar",
+      "Annanagar West",
+      "Ashok Nagar",
+      "Avadi",
+      "Ayanambakkam",
+      "Ayapakkam",
+      "Balaji Nagar",
+      "Besant Nagar",
+      "Camp Road",
+      "Chengalpattu",
+      "Chettipunyam",
+      "Chitlapakkam",
+      "Cholambedu",
+      "Cholavaram",
+      "Choolaimedu",
+      "Chromepet",
+      "East Tambaram",
+      "Egattur",
+      "Egmore",
+      "Ennaikaran",
+      "Gerugambakkam",
+      "Gowrivakkam",
+      "Guduvancheri",
+      "Guduvancherry",
+      "Guindy",
+      "Injambakkam",
+      "Iyappanthangal",
+      "Iyyapa Nagar",
+      "Iyyappanthangal",
+      "J Nagar",
+      "K K Nagar",
+      "Kanathur Reddikuppam",
+      "Kanchipuram",
+      "Kandigai",
+      "Kannathur Reddy Kuppam",
+      "Karanodai",
+      "Karapakkam",
+      "Kattankulathur",
+      "Kattupakkam",
+      "Keelkattalai",
+      "Kelambakkam",
+      "Kil Ayanambakkam",
+      "Kilkattalai",
+      "Kilpauk",
+      "Kodambakkam",
+      "Kodungaiyur West",
+      "Kolapakkam",
+      "Kolapakkam Vandalur",
+      "Kolathur",
+      "Korattur",
+      "Kotivakkam",
+      "Kottivakkam",
+      "Kotturpuram",
+      "Kovalam",
+      "Kovilambakkam",
+      "Kovilpathagai",
+      "Kovur",
+      "Koyambedu",
+      "Kumaran Nagar",
+      "Kundrathur",
+      "Madambakkam",
+      "Madhavaram",
+      "Madipakkam",
+      "Maduranthakam",
+      "Maduravoyal",
+      "Mahabalipuram",
+      "Mahindra World City",
+      "Mambakam",
+      "Mambakkam",
+      "Manali",
+      "Manali New Town",
+      "Manapakkam",
+      "Mangadu",
+      "Manimangalam",
+      "Mannivakkam",
+      "Maraimalai Nagar",
+      "Medavakkam",
+      "Medavakkam Mambakkam Main Road",
+      "Melmaruvathur1",
+      "Mevalurkuppam",
+      "Minjur",
+      "Mogappair",
+      "Mogappair East",
+      "Moolacheri",
+      "Mudichur",
+      "Mugalivakkam",
+      "Muttukadu",
+      "Mylapore",
+      "Nallambakkam",
+      "Nandambakkam",
+      "Nanganallur",
+      "Nanmangalam",
+      "Navallur",
+      "Nedunkundram",
+      "Neelankarai",
+      "Nellikuppam",
+      "Nemilicheri",
+      "Nungambakkam",
+      "Oragadam",
+      "Oragadam Industrial Corridor",
+      "Oragadam Village Ambattur Talu",
+      "Ottiyabakkam",
+      "Ottiyambakkam",
+      "Padapai",
+      "Padappai",
+      "Padi",
+      "Padianallur",
+      "Padur",
+      "Pakkam",
+      "Palavakkam",
+      "Pallavan Nagar",
+      "Pallavaram",
+      "Pallikaranai",
+      "Pammal",
+      "Paruthipattu Road",
+      "Pattabiram",
+      "Peerakankaranai",
+      "Perambur",
+      "Periyapalayam",
+      "Perumbakkam",
+      "Perungalathur",
+      "Perungavur",
+      "Perungudi",
+      "Ponmar",
+      "Ponneri",
+      "Ponniammanmedu",
+      "Poonamallee",
+      "Porur",
+      "Potheri",
+      "Pothur",
+      "Pozhichalur",
+      "Pudupakkam",
+      "Puzhal",
+      "Raja Annamalai Puram",
+      "Rajakilpakkam",
+      "Ramapuram",
+      "Rathinamangalam",
+      "Rattinamangalam",
+      "Red Hills",
+      "RedHill",
+      "Royapettah",
+      "Saidapet",
+      "Sakthi Nagar",
+      "Saligramam",
+      "Sekkadu",
+      "Selaiyur",
+      "Sembakkam",
+      "Semmancheri",
+      "Sholinganallur",
+      "Singaperumal Koil",
+      "Siruseri",
+      "Sithalapakkam",
+      "Sriperumbudur",
+      "Subhash Nagar",
+      "Sunguvachatram",
+      "Sunnambu Kolathur S Kolathur",
+      "T Nagar",
+      "Tambaram Sanatoruim",
+      "Teynampet",
+      "Thaiyur",
+      "Thalambur",
+      "Thandalam",
+      "Thirukkazhukundram",
+      "Thirumazhisai",
+      "Thirumullaivoyal",
+      "Thiruneermalai",
+      "Thirunindravur",
+      "Thiruninravur",
+      "Thiruporur",
+      "Thiruvanmiyur",
+      "Thiruverkadu",
+      "Thiruvidandhai",
+      "Thoraipakkam",
+      "Thoraipakkam OMR",
+      "Tiruporur Near Kelambakkam",
+      "Tiruvallur",
+      "Tiruvottiyur",
+      "Triplicane",
+      "Ullagaram",
+      "Urapakkam",
+      "Uthandi",
+      "Vadapalani",
+      "Vadaperumbakkam",
+      "Valasaravakkam",
+      "Vanagaram",
+      "Vandalur",
+      "Vandalur Kelambakkam Road",
+      "Veerapuram",
+      "Velachery",
+      "Vengadamangalam",
+      "Vengaivasal",
+      "Vengambakkam",
+      "Venkatamangalam",
+      "Veppampatttu",
+      "Veppampattu",
+      "Villivakkam",
+      "Virugambakkam",
+      "West Mambalam",
+      "West Tambaram",
+      "tambaram east",
+      "tambaram west"
+    ],
+    "Delhi": [
+      "Adarsh Nagar",
+      "Anand Niketan",
+      "Anand Vihar",
+      "Ashok Nagar",
+      "Ashok Vihar",
+      "Aurungzeb Road",
+      "Babarpur",
+      "Badarpur",
+      "Badarpur Border",
+      "Badarpur Village",
+      "Batla House Jamia Nagar",
+      "Bindapur",
+      "Burari",
+      "Chattarpur",
+      "Chittaranjan Park",
+      "Civil Lines",
+      "Dabri",
+      "Defence Colony",
+      "Dilshad Garden",
+      "Dr Mukherji Nagar",
+      "Dwarka Mor",
+      "East Patel Nagar",
+      "East of Kailash",
+      "Friends Colony",
+      "Garhi",
+      "Geetanjali Enclave",
+      "Ghitorni",
+      "Golf Links",
+      "Govindpuri",
+      "Govindpuri Extension",
+      "Greater Kailash",
+      "Greater Kailash II",
+      "Greater kailash 1",
+      "Green Park",
+      "Green Park Extension",
+      "Gujranwala Town",
+      "Gulmohar park",
+      "Hari Nagar",
+      "Hastsal",
+      "Hauz Khas",
+      "Inderpuri",
+      "Jaitpur",
+      "Jaitpur Extension",
+      "Jaitpur Extension Part II Khadda Colony",
+      "Jamia Nagar",
+      "Jamia Nagar Batla House",
+      "Janakpuri",
+      "Jangpura",
+      "Jasola",
+      "Jor bagh",
+      "Kalkaji",
+      "Karampura",
+      "Karol Bagh",
+      "Kaushambi",
+      "Khanpur",
+      "Khirki Extension",
+      "Kirti Nagar",
+      "Krishna Nagar",
+      "Lajpat Nagar",
+      "Madanpur Khadar",
+      "Maharani Bagh",
+      "Mahavir Enclave",
+      "Malcha Marg",
+      "Malviya Nagar",
+      "Mandakini Enclave",
+      "Mansa Ram Park",
+      "Mansarover Garden",
+      "Matiala",
+      "Mehrauli",
+      "Mithapur",
+      "Mithapur Extension",
+      "Model Town",
+      "Moti Nagar",
+      "Mundka",
+      "Najafgarh",
+      "Naraina",
+      "Navjeevan Vihar",
+      "Nawada",
+      "Neb Sarai",
+      "Neeti Bagh",
+      "New Ashok Nagar",
+      "New Friends Colony",
+      "Niti Bagh",
+      "Okhla",
+      "Okhla Village",
+      "Om Nagar",
+      "Palam",
+      "Panchsheel Enclave",
+      "Panchsheel Park",
+      "Paschim Vihar",
+      "Patel Nagar",
+      "Patparganj",
+      "Pitampura",
+      "Preet Vihar",
+      "Prithviraj Road",
+      "Punjabi Bagh",
+      "Rajinder Nagar",
+      "Rajouri Garden",
+      "Rajpur",
+      "Ramesh Nagar",
+      "Razapur Khurd",
+      "Rohini Sector 9",
+      "Rohini sector 16",
+      "Rohini sector 24",
+      "SULTANPUR",
+      "Safdarjung Development Area",
+      "Safdarjung Enclave",
+      "Sainik Farm",
+      "Saket",
+      "Sangam Vihar",
+      "Sarita Vihar",
+      "Sarvodaya Enclave",
+      "Sarvpriya Vihar",
+      "Sector 1 Dwarka",
+      "Sector 10 Dwarka",
+      "Sector 11 Dwarka",
+      "Sector 11 Rohini",
+      "Sector 12 Dwarka",
+      "Sector 13 Dwarka",
+      "Sector 13 Rohini",
+      "Sector 14 Dwarka",
+      "Sector 17 Dwarka",
+      "Sector 18A Dwarka",
+      "Sector 19 Dwarka",
+      "Sector 2 Dwarka",
+      "Sector 20 Rohini",
+      "Sector 21 Rohini",
+      "Sector 22 Dwarka",
+      "Sector 22 Rohini",
+      "Sector 23 Dwarka",
+      "Sector 23 Rohini",
+      "Sector 24 Rohini",
+      "Sector 25 Rohini",
+      "Sector 26 Rohini",
+      "Sector 28 Dwarka",
+      "Sector 28 Rohini",
+      "Sector 3 Dwarka",
+      "Sector 3 Rohini",
+      "Sector 4 Dwarka",
+      "Sector 4 Rohini",
+      "Sector 5 Dwarka",
+      "Sector 6 Dwarka",
+      "Sector 6 Rohini",
+      "Sector 7 Dwarka",
+      "Sector 8 Dwarka",
+      "Sector 8 Rohini",
+      "Sector 9 Dwarka",
+      "Sector 9 Rohini",
+      "Sector-17 Rohini",
+      "Sector-18 Dwarka",
+      "Sector-7 Rohini",
+      "Sewak Park",
+      "Shadipur",
+      "Shahdara",
+      "Shalimar Bagh",
+      "Shanti Niketan",
+      "Shanti Park Dwarka",
+      "Shastri Nagar",
+      "Sheikh Sarai",
+      "South Extension 2",
+      "Subhash Nagar",
+      "Sunder Nagar",
+      "Tanki Road",
+      "Tekhand Okhla Phase I",
+      "Tigri Colony",
+      "Tilak Nagar",
+      "Tughlakabad",
+      "Tughlaqabad Village",
+      "Tuglak Road",
+      "Uday Park",
+      "Uttam Nagar",
+      "Uttam Nagar west",
+      "Vasant Kunj",
+      "Vasant Vihar",
+      "Vikas Puri",
+      "Vrindavan Road",
+      "West End",
+      "dwarka sector 17",
+      "greater kailash Enclave 1",
+      "laxmi nagar",
+      "mayur vihar phase 1",
+      "rohini sector 5",
+      "vikaspuri"
+    ],
+    "Gurgaon": [
+      "Dlf Phase 1",
+      "Dlf Phase 2",
+      "Dlf Phase 3",
+      "Dlf Phase 4",
+      "Dlf Phase 5",
+      "Gwal Pahari",
+      "Malibu Town",
+      "Nirvana Country",
+      "Palam Vihar",
+      "Sector 102 Gurgaon",
+      "Sector 103 Gurgaon",
+      "Sector 104 Gurgaon",
+      "Sector 106 Gurgaon",
+      "Sector 107 Gurgaon",
+      "Sector 108 Gurgaon",
+      "Sector 109 Gurgaon",
+      "Sector 110 Gurgaon",
+      "Sector 111 Gurgaon",
+      "Sector 112 Gurgaon",
+      "Sector 113 Gurgaon",
+      "Sector 22 Gurgaon",
+      "Sector 28 Gurgaon",
+      "Sector 37C Gurgaon",
+      "Sector 37D Gurgaon",
+      "Sector 42 Gurgaon",
+      "Sector 43 Gurgaon",
+      "Sector 47 Gurgaon",
+      "Sector 48 Gurgaon",
+      "Sector 49 Gurgaon",
+      "Sector 50 Gurgaon",
+      "Sector 53 Gurgaon",
+      "Sector 54 Gurgaon",
+      "Sector 56 Gurgaon",
+      "Sector 57 Gurgaon",
+      "Sector 58 Gurgaon",
+      "Sector 59 Gurgaon",
+      "Sector 60 Gurgaon",
+      "Sector 61 Gurgaon",
+      "Sector 62 Gurgaon",
+      "Sector 63 Gurgaon",
+      "Sector 63A Gurgaon",
+      "Sector 65 Gurgaon",
+      "Sector 66 Gurgaon",
+      "Sector 67 Gurgaon",
+      "Sector 67A Gurgaon",
+      "Sector 68 Gurgaon",
+      "Sector 69 Gurgaon",
+      "Sector 70 Gurgaon",
+      "Sector 70A Gurgaon",
+      "Sector 71 Gurgaon",
+      "Sector 72 Gurgaon",
+      "Sector 74 Gurgaon",
+      "Sector 76 Gurgaon",
+      "Sector 77 Gurgaon",
+      "Sector 79 Gurgaon",
+      "Sector 81 Gurgaon",
+      "Sector 82 Gurgaon",
+      "Sector 83 Gurgaon",
+      "Sector 84 Gurgaon",
+      "Sector 85 Gurgaon",
+      "Sector 86 Gurgaon",
+      "Sector 90 Gurgaon",
+      "Sector 91 Gurgaon",
+      "Sector 92 Gurgaon",
+      "Sector 99 Gurgaon",
+      "Sector-33 Sohna",
+      "Sohna",
+      "South City 1",
+      "Sushant Lok Phase 1"
+    ],
+    "Hyderabad": [
+      "AS Rao Nagar",
+      "Abdullapurmet",
+      "Adarsh Nagar",
+      "Adibatla",
+      "Adikmet",
+      "Alair",
+      "Alwal",
+      "Amberpet",
+      "Ameenpur",
+      "Ameerpet",
+      "Aminpur",
+      "Appa Junction",
+      "Appa Junction Peerancheru",
+      "Ashok Nagar",
+      "Attapur",
+      "Aushapur",
+      "BHEL",
+      "Bachupally",
+      "Badangpet",
+      "Balaji Nagar",
+      "Balanagar",
+      "Balapur",
+      "Bandlaguda Jagir",
+      "Banjara Hills",
+      "Beeramguda",
+      "Begumpet",
+      "Bhanur",
+      "Bhongir",
+      "Bhuvanagiri",
+      "Bibinagar",
+      "Boduppal",
+      "Bolarum",
+      "Bollarum",
+      "Bongloor",
+      "Bowenpally",
+      "Bowrampet",
+      "Chanakyapuri",
+      "Chandanagar",
+      "Cheeriyal",
+      "Chengicherla",
+      "Cherlapalli",
+      "Chevella",
+      "Chinthal",
+      "Chitkul",
+      "Choutuppal",
+      "Dammaiguda",
+      "Defence Colony",
+      "Dilsukh Nagar",
+      "Dundigal",
+      "ECIL",
+      "East Marredpally",
+      "Erragadda",
+      "Friends Colony",
+      "Gachibowli",
+      "Gagillapur",
+      "Gajularamaram",
+      "Gajulramaram Kukatpally",
+      "Gandipet",
+      "Ghatkesar",
+      "Gopanpally",
+      "Green Park",
+      "Gundlapochampally",
+      "Habsiguda",
+      "Hafeezpet",
+      "Harshaguda",
+      "Hayathnagar",
+      "Himayat Nagar",
+      "Hitech City",
+      "Hyder Nagar",
+      "Ibrahimpatnam",
+      "Indira Nagar",
+      "Indra Nagar",
+      "Indresham",
+      "Isnapur",
+      "Jai Suryapatnam",
+      "Jeedimetla",
+      "Jubilee Hills",
+      "Kachiguda",
+      "Kadthal",
+      "Kandi",
+      "Kandukur",
+      "Kapra",
+      "Kavadiguda",
+      "Keesara",
+      "Khajaguda Nanakramguda Road",
+      "Kismatpur",
+      "Kistareddypet",
+      "Kokapet",
+      "Kollur",
+      "Kompally",
+      "Kondakal",
+      "Kondapur",
+      "Kothaguda",
+      "Kothapet",
+      "Kothur",
+      "Kowkur",
+      "Krishna Reddy Pet",
+      "Kukatpally",
+      "Kundanpally",
+      "Kushaiguda",
+      "LB Nagar",
+      "Lakdaram",
+      "Lakdikapul",
+      "Madhapur",
+      "Maheshwaram",
+      "Malakpet",
+      "Malkajgiri",
+      "Mallampet",
+      "Mallapur",
+      "Manchirevula",
+      "Manikonda",
+      "Mankhal",
+      "Manoharabad",
+      "Mansanpally",
+      "Masab Tank",
+      "Medchal",
+      "Meerkhanpet",
+      "Meerpet",
+      "Mehdipatnam",
+      "Mirkhanpet",
+      "Miyapur",
+      "Miyapur HMT Swarnapuri Colony",
+      "Moinabad",
+      "Mokila",
+      "Moosapet",
+      "Moti Nagar",
+      "Moula Ali",
+      "Mucherla",
+      "Nacharam",
+      "Nagaram",
+      "Nagole",
+      "Nallagandla Gachibowli",
+      "Nallakunta",
+      "Nanakramguda",
+      "Nandigam",
+      "Nandigama",
+      "Nandikandi",
+      "Nandiwanaparthy",
+      "Narapally",
+      "Narsingi",
+      "Neknampur",
+      "Neredmet",
+      "Netaji Nagar",
+      "Nizampet",
+      "Old Alwal",
+      "Old Bowenpally",
+      "Osman Nagar",
+      "Padmarao Nagar",
+      "Patancheru",
+      "Pati",
+      "Pedda Amberpet",
+      "Peddapur",
+      "Peerzadiguda",
+      "Pochampally",
+      "Pocharam",
+      "Pocharam Near Muthangi",
+      "Pragathi Nagar",
+      "Pragathi Nagar Kukatpally",
+      "Puppalaguda",
+      "Quthbullapur",
+      "Rajendra Nagar",
+      "Ramachandra Puram",
+      "Ramachandrapuram",
+      "Rameshwaram Banda",
+      "Ramoji Film city",
+      "Rampally",
+      "Red Hills",
+      "Rudraram",
+      "Sadashivpet",
+      "Safilguda",
+      "Saidabad",
+      "Sainikpuri",
+      "Saket",
+      "Sanath Nagar",
+      "Sangareddy",
+      "Sanjay Nagar",
+      "Saroor Nagar",
+      "Saroornagar",
+      "Serilingampally",
+      "Shadnagar",
+      "Shaikpet",
+      "Shamirpet",
+      "Shamshabad",
+      "Shankarpalli",
+      "Shankarpally Road",
+      "Sheriguda",
+      "Shivaji Nagar",
+      "Somajiguda",
+      "Sri Nagar Colony",
+      "Srisailam Highway",
+      "Subhash Nagar",
+      "Suchitra",
+      "Sultanpur",
+      "Suraram",
+      "Taramatipet",
+      "Tarnaka",
+      "Tellapur",
+      "Thimmapur",
+      "Tilak Nagar",
+      "Toli Chowki",
+      "Trimalgherry",
+      "Tukkuguda",
+      "Uppal",
+      "Uppal Kalan",
+      "Vanasthalipuram",
+      "Velimela",
+      "Wangapalli",
+      "Warangal Highway Aler",
+      "Warangal highway",
+      "West Marredpally",
+      "Whitefield",
+      "Yacharam",
+      "Yacharam Mandal",
+      "Yadagirigutta",
+      "Yapral",
+      "Zaheerabad",
+      "financial District",
+      "muthangi"
+    ],
+    "Kolkata": [
+      "Action Area I Newtown",
+      "Agarpara",
+      "Airport",
+      "Alipore",
+      "Amtala",
+      "Andul",
+      "Ashok Nagar",
+      "Baghajatin",
+      "Baguiati",
+      "Baguihati",
+      "Bally",
+      "Ballygunge",
+      "Bangur avenue",
+      "Bansdroni",
+      "Baranagar",
+      "Barasat",
+      "Barisha",
+      "Barisha Purba Para Road",
+      "Barrackpore",
+      "Baruipur",
+      "Behala",
+      "Belghoria",
+      "Beliaghata",
+      "Bhawanipur",
+      "Bhowanipore",
+      "Birati",
+      "Bramhapur",
+      "Cantonment",
+      "Chandannagar",
+      "Chinar Park",
+      "Chowhati",
+      "Cossipore",
+      "Dakshin Gobindopur",
+      "Dankuni",
+      "Dhapa",
+      "Duillya",
+      "Dum Dum",
+      "Dum Dum Cantonment",
+      "Dum Dum Park",
+      "Dunlop",
+      "Ganguly Bagan",
+      "Garia",
+      "Gariahat",
+      "Haltu",
+      "Hooghly Chinsurah",
+      "Howrah",
+      "Hridaypur",
+      "Hussainpur",
+      "Jadavpur",
+      "Jodhpur Park",
+      "Joka",
+      "Kaikhali",
+      "Kalighat",
+      "Kamalgazi",
+      "Kamarhati on BT Road",
+      "Kankurgachi",
+      "Kasba",
+      "Keshtopur",
+      "Khardah",
+      "Konnagar",
+      "Lake Gardens",
+      "Lake Town",
+      "Madhyamgram",
+      "Madurdaha Hussainpur",
+      "Maheshtala",
+      "Mankundu",
+      "Mukundapur",
+      "Nager Bazar",
+      "Narendrapur",
+      "Nayabad",
+      "Netaji Nagar",
+      "New Alipore",
+      "New Barrakpur",
+      "New Garia",
+      "New Town",
+      "North Dumdum",
+      "Pailan",
+      "Pancha Sayar",
+      "Panihati",
+      "Paschim Barisha",
+      "Paschim Putiary",
+      "Patuli",
+      "Phool Bagan",
+      "Picnic Garden",
+      "Ponmar",
+      "Purba Putiary",
+      "Rajanukunte",
+      "Rajarhat",
+      "Rajpur",
+      "Rasapunja",
+      "Salt Lake City",
+      "Sangareddy",
+      "Santoshpur",
+      "Sarsuna",
+      "Sealdah",
+      "Sector 22",
+      "Serampore",
+      "Shibpur",
+      "Shyamnagar",
+      "Sodepur",
+      "Sonarpur",
+      "Tagore Park",
+      "Tangra",
+      "Thakurpukur",
+      "Tollygunge",
+      "Topsia",
+      "Ultadanga",
+      "Uttar Gauripur",
+      "Uttarpara Kotrung",
+      "south dum dum"
+    ],
+    "Kolkata Central": [
+      "Unknown"
+    ],
+    "Kolkata East": [
+      "Unknown"
+    ],
+    "Kolkata North": [
+      "Unknown"
+    ],
+    "Kolkata South": [
+      "Unknown"
+    ],
+    "Kolkata West": [
+      "Unknown"
+    ],
+    "Lucknow": [
+      "2844 Sultanpur Lucknow Road",
+      "Aashiyana",
+      "Adarsh Nagar",
+      "Alambagh",
+      "Aliganj",
+      "Amausi",
+      "Amethiasalempur",
+      "Anora Kala",
+      "Ansal API",
+      "Ansal API Lucknow",
+      "Arjunganj",
+      "Asti Road",
+      "Babu Banarasi Das National Institute of Technology Management BBD",
+      "Bagiamau",
+      "Bakhshi Ka Talab",
+      "Bakkas",
+      "Bakshi Ka Talab",
+      "Bijnor",
+      "Canal Ring Road",
+      "Cantonment",
+      "Chand Saray",
+      "Charbagh",
+      "Chinhat",
+      "Chowk",
+      "Civil Lines",
+      "Daliganj",
+      "Deva Road",
+      "Dubagga",
+      "Ekana Road",
+      "Eldeco II",
+      "Faizabad Lucknow Road",
+      "Faizabad Road",
+      "Faizabad Satrikh Road",
+      "Gadia",
+      "Ganga Ganj Road",
+      "Gangaganj",
+      "Golf City",
+      "Gomati Nagar Vistaar",
+      "Gomti Nagar",
+      "Gomti Nagar Extension",
+      "Gomti Nagar Extention Road",
+      "Gomti Nagar Vistar",
+      "Gosainganj",
+      "Hazratganj",
+      "Husainganj",
+      "Huseria",
+      "IIM Road",
+      "Indira Nagar",
+      "Indra Nagar",
+      "Itaunja",
+      "Jankipuram",
+      "Jankipuram Extension",
+      "Juggaur",
+      "Kalli Pashchim",
+      "Kamta",
+      "Kamta Chinhut",
+      "Kanpur Lucknow Road",
+      "Krishna Nagar",
+      "Kursi Road",
+      "Lucknow Faizabad Road",
+      "Lucknow Kanpur Highway",
+      "Lucknow Road",
+      "Lucknow Sultanpur Road",
+      "Madiyava",
+      "Mahanagar",
+      "Malhaur Station Road",
+      "Matiyari",
+      "Mohanlalganj",
+      "Mohibullapur",
+      "Naubasta Kala",
+      "Neel Matha",
+      "New Jail Road",
+      "Nilmatha",
+      "Omaxe City",
+      "Polytechnic Chauraha",
+      "Purvanchal Expressway Under Construction",
+      "Raebareli Road",
+      "Rajajipuram",
+      "SGPGI Raibareli Road",
+      "Safedabad",
+      "Sahid Path",
+      "Sarojini Nagar",
+      "Shaheed Path",
+      "Sitapur Road",
+      "South City",
+      "Sultanpur Lucknow Road",
+      "Sultanpur Road",
+      "Sultanpur Village",
+      "Sushant Golf City",
+      "Telibagh",
+      "Tiwariganj",
+      "Uattardhona",
+      "Vasant Kunj",
+      "Vibhuti Khand",
+      "Vrindavan Road",
+      "Vrindavan Yojna",
+      "ahmamau",
+      "amar shaheed path lucknow",
+      "cantt Road",
+      "gossaiganj sultanpur road",
+      "jankipuram vistar",
+      "khargapur",
+      "nagram road",
+      "sultanpur road near shaheed pa",
+      "sushant golf city sultanpur road"
+    ],
+    "Mumbai": [
+      "Agripada",
+      "Airoli",
+      "Ambernath East",
+      "Ambernath West",
+      "Andheri East",
+      "Andheri West",
+      "Anjurdive",
+      "Asangaon",
+      "Badlapur East",
+      "Badlapur West",
+      "Bandra East",
+      "Bandra Kurla Complex",
+      "Bandra West",
+      "Belapur",
+      "Belondakhar",
+      "Bhandup East",
+      "Bhandup West",
+      "Bhayandar East",
+      "Bhayandar West",
+      "Bhiwandi",
+      "Boisar",
+      "Borivali East",
+      "Borivali West",
+      "Byculla",
+      "Chembur",
+      "Colaba",
+      "Dadar East",
+      "Dadar West",
+      "Dahisar",
+      "Dahisar East",
+      "Dahisar West",
+      "Deonar",
+      "Diva",
+      "Diva Gaon",
+      "Dombivali",
+      "Dombivali East",
+      "Dombivli (West)",
+      "Dronagiri",
+      "Ghansoli",
+      "Ghatkopar East",
+      "Ghatkopar West",
+      "Girgaon",
+      "Goregaon East",
+      "Goregaon West",
+      "Govandi",
+      "Greater Khanda",
+      "Hendre Pada",
+      "Hiranandani Estates",
+      "Jogeshwari East",
+      "Jogeshwari West",
+      "Juhu",
+      "Juhu Scheme",
+      "Kalamboli",
+      "Kalwa",
+      "Kalyan East",
+      "Kalyan West",
+      "Kamothe",
+      "Kandivali East",
+      "Kandivali West",
+      "Kanjurmarg",
+      "Kanjurmarg East",
+      "Karanjade",
+      "Karjat",
+      "Khar",
+      "Khar West",
+      "Kharghar",
+      "Khopoli",
+      "Koper Khairane",
+      "Koproli",
+      "Krishna Nagar",
+      "Kurla",
+      "Kurla East",
+      "Kurla West",
+      "Lower Parel",
+      "MATUNGA WEST",
+      "Mahalaxmi",
+      "Mahim",
+      "Malabar Hill",
+      "Malad East",
+      "Malad West",
+      "Marine Lines",
+      "Matunga",
+      "Mazagaon",
+      "Mazgaon",
+      "Mira Road East",
+      "Mulund East",
+      "Mulund West",
+      "Mumbra",
+      "Nahur East",
+      "Naigaon East",
+      "Naigaon West",
+      "Nala Sopara",
+      "Nalasopara East",
+      "Nalasopara West",
+      "Nandivali Gaon",
+      "Napeansea Road",
+      "Neral",
+      "Nerul",
+      "New Balaji Nagar",
+      "Nilje Gaon",
+      "Palava",
+      "Palghar",
+      "Panvel",
+      "Parel",
+      "Pisavli Village",
+      "Powai",
+      "Prabhadevi",
+      "Rabale",
+      "Ranjanpada Uran Panvel Road",
+      "Rasayani",
+      "Rohinjan",
+      "Sanpada",
+      "Santacruz East",
+      "Santacruz West",
+      "Santosh Nagar",
+      "Saphale",
+      "Sarde",
+      "Seawoods",
+      "Sewri",
+      "Shahapur",
+      "Shelu",
+      "Shil Phata",
+      "Shivaji Nagar",
+      "Sion",
+      "Sunder Nagar",
+      "Taloja",
+      "Taloje",
+      "Tardeo",
+      "Thakurli",
+      "Thane East",
+      "Thane West",
+      "Tilak Nagar",
+      "Titwala",
+      "Ulhasnagar",
+      "Ulwe",
+      "Umroli",
+      "Unknown",
+      "Uran",
+      "Vangani",
+      "Vasai",
+      "Vasai West",
+      "Vasai east",
+      "Vashi",
+      "Vichumbe",
+      "Vikhroli",
+      "Vikroli East",
+      "Ville Parle East",
+      "Ville Parle West",
+      "Virar",
+      "Virar East",
+      "Virar West",
+      "Wadala",
+      "Wadala East",
+      "Worli",
+      "kasaradavali thane west",
+      "khadakpada",
+      "matunga east",
+      "vile parle west"
+    ]
+  },
+  "location_coordinates": {
+    "Mira Road East": {
+      "lat": 19.28224373,
+      "lon": 72.8765564
+    },
+    "Thane West": {
+      "lat": 19.2308712,
+      "lon": 72.97322083
+    },
+    "Unknown": {
+      "lat": 13.06104565,
+      "lon": 77.62716675
+    },
+    "Dombivali": {
+      "lat": 19.18878937,
+      "lon": 73.0960083
+    },
+    "New Town": {
+      "lat": 22.57851791,
+      "lon": 88.47827911499999
+    },
+    "Kharghar": {
+      "lat": 19.06246376,
+      "lon": 73.07395935
+    },
+    "Kalyan West": {
+      "lat": 19.2570858,
+      "lon": 73.13053894
+    },
+    "Kandivali East": {
+      "lat": 19.20555115,
+      "lon": 72.87024689
+    },
+    "Dwarka Mor": {
+      "lat": 28.6241684,
+      "lon": 77.03330231
+    },
+    "Ulwe": {
+      "lat": 18.97344494,
+      "lon": 73.02560425
+    },
+    "Uttam Nagar": {
+      "lat": 28.61991501,
+      "lon": 77.05670929
+    },
+    "Virar": {
+      "lat": 19.46881485,
+      "lon": 72.80134583
+    },
+    "Rajarhat": {
+      "lat": 22.62770462,
+      "lon": 88.46517944
+    },
+    "Chembur": {
+      "lat": 19.05495071,
+      "lon": 72.89689636
+    },
+    "Andheri West": {
+      "lat": 19.13449478,
+      "lon": 72.82852936
+    },
+    "Panvel": {
+      "lat": 18.96840477,
+      "lon": 73.13047791
+    },
+    "Powai": {
+      "lat": 19.11657715,
+      "lon": 72.901706695
+    },
+    "Sultanpur Road": {
+      "lat": 26.80857849,
+      "lon": 80.98795319
+    },
+    "Malad West": {
+      "lat": 19.19096375,
+      "lon": 72.83477783
+    },
+    "Kandivali West": {
+      "lat": 19.20757294,
+      "lon": 72.83343506
+    },
+    "Avadi": {
+      "lat": 13.1132288,
+      "lon": 80.09976196
+    },
+    "Borivali West": {
+      "lat": 19.23309135,
+      "lon": 72.84664154
+    },
+    "Paschim Vihar": {
+      "lat": 28.66866684,
+      "lon": 77.10029602
+    },
+    "Andheri East": {
+      "lat": 19.11657524,
+      "lon": 72.87594604
+    },
+    "Bopal": {
+      "lat": 23.02147102,
+      "lon": 72.46945953
+    },
+    "Mulund West": {
+      "lat": 19.17177582,
+      "lon": 72.94526672
+    },
+    "Shela": {
+      "lat": 23.00381851,
+      "lon": 72.4589386
+    },
+    "Mirkhanpet": {
+      "lat": 17.0470314,
+      "lon": 78.57463074
+    },
+    "Meerkhanpet": {
+      "lat": 17.38504028,
+      "lon": 78.48667145
+    },
+    "Taloja": {
+      "lat": 19.0740509,
+      "lon": 73.10004425
+    },
+    "Krishnarajapura": {
+      "lat": 13.01280785,
+      "lon": 77.72258759
+    },
+    "Whitefield Hope Farm Junction": {
+      "lat": 12.98198891,
+      "lon": 77.74974823
+    },
+    "Borivali East": {
+      "lat": 19.22264481,
+      "lon": 72.86437988
+    },
+    "Malad East": {
+      "lat": 19.18238831,
+      "lon": 72.86137009
+    },
+    "Gosainganj": {
+      "lat": 26.77070427,
+      "lon": 81.09680939
+    },
+    "Thanisandra": {
+      "lat": 13.06327343,
+      "lon": 77.63284302
+    },
+    "Sholinganallur": {
+      "lat": 12.8941946,
+      "lon": 80.22545624
+    },
+    "Devanahalli": {
+      "lat": 13.24170017,
+      "lon": 77.70368958
+    },
+    "Joka": {
+      "lat": 22.45074081,
+      "lon": 88.29759216
+    },
+    "Kanjurmarg": {
+      "lat": 19.1317749,
+      "lon": 72.93227386
+    },
+    "Guduvancheri": {
+      "lat": 12.84094429,
+      "lon": 80.06285858
+    },
+    "Wadala": {
+      "lat": 19.02526665,
+      "lon": 72.875839235
+    },
+    "Ghatkopar East": {
+      "lat": 19.08026886,
+      "lon": 72.91046906
+    },
+    "Naigaon East": {
+      "lat": 19.35981178,
+      "lon": 72.8602066
+    },
+    "Arjunganj": {
+      "lat": 26.79869461,
+      "lon": 80.9903183
+    },
+    "Goregaon West": {
+      "lat": 19.160822865,
+      "lon": 72.84313965
+    },
+    "Miyapur": {
+      "lat": 17.50759315,
+      "lon": 78.3523407
+    },
+    "Gota": {
+      "lat": 23.10189819,
+      "lon": 72.54257202
+    },
+    "Vikhroli": {
+      "lat": 19.11308289,
+      "lon": 72.93241882
+    },
+    "Rohini sector 24": {
+      "lat": 28.72890472,
+      "lon": 77.0876236
+    },
+    "Goregaon East": {
+      "lat": 19.16803932,
+      "lon": 72.87014008
+    },
+    "Chandapura Anekal Road": {
+      "lat": 12.79847145,
+      "lon": 77.7060318
+    },
+    "Bhandup West": {
+      "lat": 19.15326309,
+      "lon": 72.93312836
+    },
+    "Bachupally": {
+      "lat": 17.54804993,
+      "lon": 78.37525177
+    },
+    "Sarjapur": {
+      "lat": 12.85534286,
+      "lon": 77.78667068499999
+    },
+    "Bhayandar East": {
+      "lat": 19.29522705,
+      "lon": 72.8704071
+    },
+    "Srisailam Highway": {
+      "lat": 17.34218025,
+      "lon": 78.54678345
+    },
+    "Dahisar": {
+      "lat": 19.25235367,
+      "lon": 72.86646652499999
+    },
+    "Chattarpur": {
+      "lat": 28.49946976,
+      "lon": 77.186710355
+    },
+    "Badlapur East": {
+      "lat": 19.1558075,
+      "lon": 73.2354126
+    },
+    "Perungalathur": {
+      "lat": 12.90267944,
+      "lon": 80.09902954
+    },
+    "Kamothe": {
+      "lat": 19.017233845,
+      "lon": 73.09322357
+    },
+    "Neral": {
+      "lat": 19.02305603,
+      "lon": 73.32422638
+    },
+    "Tollygunge": {
+      "lat": 22.49380302,
+      "lon": 88.34592438
+    },
+    "Kondapur": {
+      "lat": 17.46459389,
+      "lon": 78.35764313
+    },
+    "Vasai": {
+      "lat": 19.40458679,
+      "lon": 72.84296417
+    },
+    "Jakkur": {
+      "lat": 13.06922913,
+      "lon": 77.60636902
+    },
+    "Bhiwandi": {
+      "lat": 19.2714653,
+      "lon": 73.07109833
+    },
+    "Ghansoli": {
+      "lat": 19.12290764,
+      "lon": 72.99739074499999
+    },
+    "Ambernath East": {
+      "lat": 19.19078445,
+      "lon": 73.18636322
+    },
+    "Gomti Nagar": {
+      "lat": 26.84024239,
+      "lon": 81.02089691
+    },
+    "Madhyamgram": {
+      "lat": 22.69085121,
+      "lon": 88.4720993
+    },
+    "Medavakkam": {
+      "lat": 12.919157505,
+      "lon": 80.18598938
+    },
+    "Veppampattu": {
+      "lat": 13.13830471,
+      "lon": 80.00567627
+    },
+    "Sultanpur Lucknow Road": {
+      "lat": 26.77073479,
+      "lon": 81.11066437
+    },
+    "Shadnagar": {
+      "lat": 17.070069314999998,
+      "lon": 78.2120285
+    },
+    "Garia": {
+      "lat": 22.46372414,
+      "lon": 88.3885498
+    },
+    "Kollur": {
+      "lat": 17.44281387,
+      "lon": 78.24060059
+    },
+    "tambaram west": {
+      "lat": 12.92486668,
+      "lon": 80.11161804
+    },
+    "Dombivali East": {
+      "lat": 19.20657921,
+      "lon": 73.10357666
+    },
+    "ahmamau": {
+      "lat": 26.8465004,
+      "lon": 80.94670105
+    },
+    "Sushant Golf City": {
+      "lat": 26.78181267,
+      "lon": 81.00164795
+    },
+    "Whitefield": {
+      "lat": 12.9698,
+      "lon": 77.74994659
+    },
+    "Tukkuguda": {
+      "lat": 17.2091713,
+      "lon": 78.47730255
+    },
+    "Poonamallee": {
+      "lat": 13.046079160000001,
+      "lon": 80.09698486
+    },
+    "Chandapura": {
+      "lat": 12.79345322,
+      "lon": 77.71195984
+    },
+    "Keshtopur": {
+      "lat": 22.59686852,
+      "lon": 88.43514252
+    },
+    "Madipakkam": {
+      "lat": 12.96486759,
+      "lon": 80.198669435
+    },
+    "Yelahanka": {
+      "lat": 13.12415314,
+      "lon": 77.58139801
+    },
+    "Thirunindravur": {
+      "lat": 13.11671734,
+      "lon": 80.03390503
+    },
+    "Patancheru": {
+      "lat": 17.5291481,
+      "lon": 78.25946045
+    },
+    "Maheshwaram": {
+      "lat": 17.15728188,
+      "lon": 78.4485321
+    },
+    "Jogeshwari West": {
+      "lat": 19.14194489,
+      "lon": 72.84140778
+    },
+    "Mogappair": {
+      "lat": 13.07526398,
+      "lon": 80.17062378
+    },
+    "Begur": {
+      "lat": 12.86701965,
+      "lon": 77.62564087
+    },
+    "Greater kailash 1": {
+      "lat": 28.55175018,
+      "lon": 77.23581696
+    },
+    "Greater Kailash": {
+      "lat": 28.53728676,
+      "lon": 77.24250031
+    },
+    "Nala Sopara": {
+      "lat": 19.43016434,
+      "lon": 72.81201172
+    },
+    "Varthur": {
+      "lat": 12.9357996,
+      "lon": 77.73965835499999
+    },
+    "Kolathur": {
+      "lat": 13.12822533,
+      "lon": 80.20769501
+    },
+    "Kalyan East": {
+      "lat": 19.22638321,
+      "lon": 73.13528442
+    },
+    "Koper Khairane": {
+      "lat": 19.10024071,
+      "lon": 73.00896454
+    },
+    "Selaiyur": {
+      "lat": 12.90552616,
+      "lon": 80.13990021
+    },
+    "Electronic City Phase 1": {
+      "lat": 12.83455181,
+      "lon": 77.66120148
+    },
+    "Santacruz East": {
+      "lat": 19.07809639,
+      "lon": 72.85626221
+    },
+    "Kelambakkam": {
+      "lat": 12.78833199,
+      "lon": 80.21785736
+    },
+    "Gomti Nagar Extension": {
+      "lat": 26.83148766,
+      "lon": 81.00762939
+    },
+    "Padianallur": {
+      "lat": 13.1932497,
+      "lon": 80.19197845
+    },
+    "Porur": {
+      "lat": 13.0381918,
+      "lon": 80.15571594
+    },
+    "Tangra": {
+      "lat": 22.54959488,
+      "lon": 88.38877869
+    },
+    "Ameenpur": {
+      "lat": 17.52780914,
+      "lon": 78.33118439
+    },
+    "Vasant Kunj": {
+      "lat": 28.52631378,
+      "lon": 77.14914703
+    },
+    "Narendrapur": {
+      "lat": 22.432848935,
+      "lon": 88.39885712
+    },
+    "Kukatpally": {
+      "lat": 17.48802376,
+      "lon": 78.39846039
+    },
+    "Gachibowli": {
+      "lat": 17.44017029,
+      "lon": 78.33996582
+    },
+    "Airoli": {
+      "lat": 19.15737343,
+      "lon": 72.99347687
+    },
+    "Manikonda": {
+      "lat": 17.40276909,
+      "lon": 78.37574005
+    },
+    "Chandkheda": {
+      "lat": 23.11599541,
+      "lon": 72.5800705
+    },
+    "Kompally": {
+      "lat": 17.5390892,
+      "lon": 78.48291779
+    },
+    "Cantonment": {
+      "lat": 26.81356812,
+      "lon": 80.95077515
+    },
+    "Seawoods": {
+      "lat": 19.01296425,
+      "lon": 73.01650238
+    },
+    "Chengalpattu": {
+      "lat": 12.68399525,
+      "lon": 79.98334503
+    },
+    "Ambattur": {
+      "lat": 13.11493206,
+      "lon": 80.15155029
+    },
+    "Sector 6 Dwarka": {
+      "lat": 28.59289169,
+      "lon": 77.06489563
+    },
+    "Sadashivpet": {
+      "lat": 17.61829948,
+      "lon": 77.95285034
+    },
+    "Sion": {
+      "lat": 19.04106522,
+      "lon": 72.869174955
+    },
+    "Budigere Cross": {
+      "lat": 13.06328392,
+      "lon": 77.74479675
+    },
+    "Navallur": {
+      "lat": 12.8466711,
+      "lon": 80.22477722
+    },
+    "Bandra West": {
+      "lat": 19.05635643,
+      "lon": 72.8288269
+    },
+    "Ville Parle East": {
+      "lat": 19.096196175000003,
+      "lon": 72.85112
+    },
+    "Vasant Vihar": {
+      "lat": 28.55988312,
+      "lon": 77.15867615
+    },
+    "Sector 19 Dwarka": {
+      "lat": 28.57611275,
+      "lon": 77.0454483
+    },
+    "Sector 12 Dwarka": {
+      "lat": 28.59424019,
+      "lon": 77.04004669
+    },
+    "Sonarpur": {
+      "lat": 22.40738297,
+      "lon": 88.41373444
+    },
+    "Purvanchal Expressway Under Construction": {
+      "lat": 26.71658897,
+      "lon": 81.14429474
+    },
+    "Urapakkam": {
+      "lat": 12.86455727,
+      "lon": 80.07435608
+    },
+    "Marsur": {
+      "lat": 12.76801491,
+      "lon": 77.70331573
+    },
+    "sultanpur road near shaheed pa": {
+      "lat": 26.80229759,
+      "lon": 81.00055695
+    },
+    "Badlapur West": {
+      "lat": 19.17531967,
+      "lon": 73.24530029
+    },
+    "Tellapur": {
+      "lat": 17.46217155,
+      "lon": 78.2852478
+    },
+    "Talaghattapura": {
+      "lat": 12.86668777,
+      "lon": 77.54008484
+    },
+    "Siruseri": {
+      "lat": 12.82979679,
+      "lon": 80.20626068
+    },
+    "Lower Parel": {
+      "lat": 18.99922371,
+      "lon": 72.82813263
+    },
+    "Saket": {
+      "lat": 28.52354813,
+      "lon": 77.20558166500001
+    },
+    "Thaltej": {
+      "lat": 23.05334663,
+      "lon": 72.50067139
+    },
+    "Chandanagar": {
+      "lat": 17.49526787,
+      "lon": 78.32665253
+    },
+    "Juhu": {
+      "lat": 19.10852814,
+      "lon": 72.8320694
+    },
+    "Sahid Path": {
+      "lat": 26.85068703,
+      "lon": 81.00792694
+    },
+    "Khanpur": {
+      "lat": 28.50930977,
+      "lon": 77.23092651
+    },
+    "Sector 22 Dwarka": {
+      "lat": 28.55948448,
+      "lon": 77.05931091
+    },
+    "Sector 4 Dwarka": {
+      "lat": 28.60176086,
+      "lon": 77.04882812
+    },
+    "Behala": {
+      "lat": 22.49686623,
+      "lon": 88.31080627
+    },
+    "Perungudi": {
+      "lat": 12.96604347,
+      "lon": 80.24474335
+    },
+    "Sector 10 Dwarka": {
+      "lat": 28.58594322,
+      "lon": 77.05815887
+    },
+    "Defence Colony": {
+      "lat": 28.57246208,
+      "lon": 77.23251343
+    },
+    "Sector 23 Rohini": {
+      "lat": 28.72143745,
+      "lon": 77.08004761
+    },
+    "Narsingi": {
+      "lat": 17.39074135,
+      "lon": 78.35870361
+    },
+    "Horamavu": {
+      "lat": 13.03219128,
+      "lon": 77.66162109
+    },
+    "Safdarjung Enclave": {
+      "lat": 28.56374741,
+      "lon": 77.19334412
+    },
+    "Dombivli (West)": {
+      "lat": 19.22112465,
+      "lon": 73.07662201
+    },
+    "Perumbakkam": {
+      "lat": 12.89638138,
+      "lon": 80.19915771
+    },
+    "Anekal City": {
+      "lat": 12.72284031,
+      "lon": 77.67967224
+    },
+    "Bagaluru Near Yelahanka": {
+      "lat": 13.14430618,
+      "lon": 77.64663696
+    },
+    "Mansanpally": {
+      "lat": 17.13878632,
+      "lon": 78.39276886
+    },
+    "Subramanyapura": {
+      "lat": 12.89396954,
+      "lon": 77.53910446
+    },
+    "West Tambaram": {
+      "lat": 12.92683601,
+      "lon": 80.09794617
+    },
+    "Bandra East": {
+      "lat": 19.059271815000002,
+      "lon": 72.84825896999999
+    },
+    "Worli": {
+      "lat": 19.00169182,
+      "lon": 72.81874847
+    },
+    "Nerul": {
+      "lat": 19.03456879,
+      "lon": 73.01940918
+    },
+    "Electronic City Phase 2": {
+      "lat": 12.84437466,
+      "lon": 77.68116760000001
+    },
+    "Vrindavan Yojna": {
+      "lat": 26.76517105,
+      "lon": 80.95910645
+    },
+    "Burari": {
+      "lat": 28.756513595,
+      "lon": 77.19564819
+    },
+    "Hauz Khas": {
+      "lat": 28.55542183,
+      "lon": 77.20988464
+    },
+    "Electronics City": {
+      "lat": 12.836011885000001,
+      "lon": 77.65953445
+    },
+    "Sector 25 Rohini": {
+      "lat": 28.73556519,
+      "lon": 77.0954895
+    },
+    "Kannamangala": {
+      "lat": 13.02512836,
+      "lon": 77.7620163
+    },
+    "Kokapet": {
+      "lat": 17.39547539,
+      "lon": 78.33821106
+    },
+    "gossaiganj sultanpur road": {
+      "lat": 26.52582359,
+      "lon": 81.4948349
+    },
+    "vikaspuri": {
+      "lat": 28.63875389,
+      "lon": 77.07380676
+    },
+    "Pitampura": {
+      "lat": 28.6989975,
+      "lon": 77.1384201
+    },
+    "Bhuvanagiri": {
+      "lat": 17.53804588,
+      "lon": 78.905159
+    },
+    "Pallavaram": {
+      "lat": 12.9558382,
+      "lon": 80.1583252
+    },
+    "Padur": {
+      "lat": 12.807418344999999,
+      "lon": 80.21968842
+    },
+    "Yacharam": {
+      "lat": 17.04535484,
+      "lon": 78.66168213
+    },
+    "Singaperumal Koil": {
+      "lat": 12.75963211,
+      "lon": 80.00237274
+    },
+    "Rajajinagar": {
+      "lat": 12.99333,
+      "lon": 77.5535965
+    },
+    "RR Nagar": {
+      "lat": 12.92383671,
+      "lon": 77.52218628
+    },
+    "Sodepur": {
+      "lat": 22.70112991,
+      "lon": 88.383987425
+    },
+    "Sector 11 Rohini": {
+      "lat": 28.73029709,
+      "lon": 77.10800934
+    },
+    "Lake Town": {
+      "lat": 22.60361862,
+      "lon": 88.39958954
+    },
+    "Sriperumbudur": {
+      "lat": 12.96081638,
+      "lon": 79.90743256
+    },
+    "Parel": {
+      "lat": 19.002256395,
+      "lon": 72.84693909
+    },
+    "Bodakdev": {
+      "lat": 23.03907204,
+      "lon": 72.51350403
+    },
+    "Kundrathur": {
+      "lat": 12.99287796,
+      "lon": 80.09859467
+    },
+    "Kadthal": {
+      "lat": 16.98469734,
+      "lon": 78.48548889
+    },
+    "New Friends Colony": {
+      "lat": 28.56705093,
+      "lon": 77.27355957
+    },
+    "Chromepet": {
+      "lat": 12.94988537,
+      "lon": 80.14597321
+    },
+    "Manapakkam": {
+      "lat": 13.01435375,
+      "lon": 80.17098236
+    },
+    "Sanpada": {
+      "lat": 19.05994034,
+      "lon": 73.010128025
+    },
+    "Lucknow Sultanpur Road": {
+      "lat": 26.82004547,
+      "lon": 80.96907806
+    },
+    "Pragathi Nagar Kukatpally": {
+      "lat": 17.51844406,
+      "lon": 78.39766693
+    },
+    "Kandukur": {
+      "lat": 17.27356148,
+      "lon": 78.47553253
+    },
+    "Sangareddy": {
+      "lat": 17.60816956,
+      "lon": 78.08282471
+    },
+    "Vashi": {
+      "lat": 19.07613373,
+      "lon": 73.00008392
+    },
+    "Sector 8 Dwarka": {
+      "lat": 28.57110023,
+      "lon": 77.07225037
+    },
+    "Aminpur": {
+      "lat": 17.52761459,
+      "lon": 78.33043671
+    },
+    "Mulund East": {
+      "lat": 19.164230345,
+      "lon": 72.96209717
+    },
+    "Sector 11 Dwarka": {
+      "lat": 28.58954048,
+      "lon": 77.04999542
+    },
+    "Kurla": {
+      "lat": 19.06495476,
+      "lon": 72.88372803
+    },
+    "Byculla": {
+      "lat": 18.9780407,
+      "lon": 72.83912659
+    },
+    "Maraimalai Nagar": {
+      "lat": 12.78166103,
+      "lon": 80.02677917
+    },
+    "Hebbal": {
+      "lat": 13.04240513,
+      "lon": 77.60195923
+    },
+    "Jor bagh": {
+      "lat": 28.67728996,
+      "lon": 77.15930176
+    },
+    "Shamirpet": {
+      "lat": 17.59177017,
+      "lon": 78.58418274
+    },
+    "Govindpuri": {
+      "lat": 28.53511238,
+      "lon": 77.26423645
+    },
+    "Santacruz West": {
+      "lat": 19.08121395,
+      "lon": 72.83628082
+    },
+    "Faizabad Road": {
+      "lat": 26.87401962,
+      "lon": 81.01866913
+    },
+    "Nanakramguda": {
+      "lat": 17.4196682,
+      "lon": 78.3467865
+    },
+    "South Bopal": {
+      "lat": 23.02147102,
+      "lon": 72.46968842
+    },
+    "J. P. Nagar": {
+      "lat": 12.88989925,
+      "lon": 77.57981873
+    },
+    "Thirumazhisai": {
+      "lat": 13.04910183,
+      "lon": 80.05634308
+    },
+    "Pallikaranai": {
+      "lat": 12.93844986,
+      "lon": 80.21076202
+    },
+    "Salt Lake City": {
+      "lat": 22.57115936,
+      "lon": 88.44591522
+    },
+    "Jigani": {
+      "lat": 12.78269672,
+      "lon": 77.64389801
+    },
+    "Tiruvallur": {
+      "lat": 13.1407814,
+      "lon": 79.91917419
+    },
+    "Velachery": {
+      "lat": 12.97597122,
+      "lon": 80.22120667
+    },
+    "Madhavaram": {
+      "lat": 13.15056801,
+      "lon": 80.23220062
+    },
+    "Kovilambakkam": {
+      "lat": 12.94464207,
+      "lon": 80.18893433
+    },
+    "Ayapakkam": {
+      "lat": 13.09536457,
+      "lon": 80.1355896
+    },
+    "Gulmohar park": {
+      "lat": 28.55765915,
+      "lon": 77.21248627
+    },
+    "Medchal": {
+      "lat": 17.6450634,
+      "lon": 78.48677063
+    },
+    "Shilaj": {
+      "lat": 23.05555153,
+      "lon": 72.47273254
+    },
+    "Boisar": {
+      "lat": 19.79577637,
+      "lon": 72.75804138
+    },
+    "Mukundapur": {
+      "lat": 22.49295044,
+      "lon": 88.40776825
+    },
+    "Sector-18 Dwarka": {
+      "lat": 28.58725357,
+      "lon": 77.03544617
+    },
+    "Panchsheel Park": {
+      "lat": 28.54154015,
+      "lon": 77.21611786
+    },
+    "Mahadevapura": {
+      "lat": 12.99444866,
+      "lon": 77.68926239
+    },
+    "Serilingampally": {
+      "lat": 17.48114395,
+      "lon": 78.31915283
+    },
+    "Shahdara": {
+      "lat": 28.68389511,
+      "lon": 77.28445435
+    },
+    "Ghatkopar West": {
+      "lat": 19.095011715,
+      "lon": 72.90876389
+    },
+    "Nizampet": {
+      "lat": 17.52259827,
+      "lon": 78.38018036
+    },
+    "Dadar West": {
+      "lat": 19.02109528,
+      "lon": 72.83779144
+    },
+    "Mucherla": {
+      "lat": 17.01493835,
+      "lon": 78.51531982
+    },
+    "Shaikpet": {
+      "lat": 17.40601158,
+      "lon": 78.39133453
+    },
+    "Yeshwantpur": {
+      "lat": 13.024652955,
+      "lon": 77.54645538
+    },
+    "Neelankarai": {
+      "lat": 12.94916916,
+      "lon": 80.25458527
+    },
+    "Madambakkam": {
+      "lat": 12.89927006,
+      "lon": 80.15653992
+    },
+    "Kogilu": {
+      "lat": 13.10297108,
+      "lon": 77.60655212
+    },
+    "Gottigere": {
+      "lat": 12.85819054,
+      "lon": 77.59033203
+    },
+    "Ramamurthy Nagar": {
+      "lat": 13.01826763,
+      "lon": 77.67860413
+    },
+    "Howrah": {
+      "lat": 22.59563255,
+      "lon": 88.28781891
+    },
+    "Thaiyur": {
+      "lat": 12.759813785,
+      "lon": 80.2040596
+    },
+    "Kandigai": {
+      "lat": 12.85079384,
+      "lon": 80.14620972
+    },
+    "HSR Layout": {
+      "lat": 12.90934086,
+      "lon": 77.64704132
+    },
+    "Thoraipakkam OMR": {
+      "lat": 12.94297409,
+      "lon": 80.23871613
+    },
+    "Anand Niketan": {
+      "lat": 28.57893944,
+      "lon": 77.16504669
+    },
+    "Green Park": {
+      "lat": 28.55761909,
+      "lon": 77.20458984
+    },
+    "Battarahalli": {
+      "lat": 13.02270508,
+      "lon": 77.70149231
+    },
+    "Ambernath West": {
+      "lat": 19.21662712,
+      "lon": 73.2028656
+    },
+    "Sector 5 Dwarka": {
+      "lat": 28.59808731,
+      "lon": 77.05679321
+    },
+    "Karjat": {
+      "lat": 18.91262627,
+      "lon": 73.33352661
+    },
+    "Shamshabad": {
+      "lat": 17.25958061,
+      "lon": 78.42157745
+    },
+    "Banashankari": {
+      "lat": 12.92805958,
+      "lon": 77.55012512
+    },
+    "Mohanlalganj": {
+      "lat": 26.68878746,
+      "lon": 80.98750305
+    },
+    "Prabhadevi": {
+      "lat": 19.01498032,
+      "lon": 72.83040619
+    },
+    "Ghatkesar": {
+      "lat": 17.4535675,
+      "lon": 78.6860199
+    },
+    "Ghuma": {
+      "lat": 23.02743912,
+      "lon": 72.45063782
+    },
+    "Shanti Niketan": {
+      "lat": 28.57792091,
+      "lon": 77.16937256
+    },
+    "Sector 23 Dwarka": {
+      "lat": 28.56310081,
+      "lon": 77.05092621
+    },
+    "Kalamboli": {
+      "lat": 19.03822327,
+      "lon": 73.09500885
+    },
+    "Karanjade": {
+      "lat": 18.97758865,
+      "lon": 73.10082245
+    },
+    "Bannerghatta Main Road": {
+      "lat": 12.87394238,
+      "lon": 77.59456635
+    },
+    "Hitech City": {
+      "lat": 17.45313072,
+      "lon": 78.37630462499999
+    },
+    "Belapur": {
+      "lat": 19.01575851,
+      "lon": 73.03511047
+    },
+    "LB Nagar": {
+      "lat": 17.35421181,
+      "lon": 78.55187988
+    },
+    "Sector 7 Dwarka": {
+      "lat": 28.58750153,
+      "lon": 77.07143402
+    },
+    "Sanand": {
+      "lat": 22.99683952,
+      "lon": 72.37613678
+    },
+    "Hoskote": {
+      "lat": 13.07095051,
+      "lon": 77.79499817
+    },
+    "Virar West": {
+      "lat": 19.46188164,
+      "lon": 72.79965973
+    },
+    "Ambli": {
+      "lat": 23.02697945,
+      "lon": 72.48384857
+    },
+    "Hulimavu": {
+      "lat": 12.87572956,
+      "lon": 77.60349274
+    },
+    "Pammal": {
+      "lat": 12.97299576,
+      "lon": 80.13244629
+    },
+    "Bibinagar": {
+      "lat": 17.47067451,
+      "lon": 78.79463959
+    },
+    "Kalkaji": {
+      "lat": 28.5351696,
+      "lon": 77.25987244
+    },
+    "Niti Bagh": {
+      "lat": 28.55949974,
+      "lon": 77.21679688
+    },
+    "Greater Kailash II": {
+      "lat": 28.53174019,
+      "lon": 77.24913788
+    },
+    "Narayanapura on Hennur Main Road": {
+      "lat": 13.06025982,
+      "lon": 77.66054535
+    },
+    "Chikkanayakanahalli at Off Sarjapur": {
+      "lat": 12.8915987,
+      "lon": 77.70491028
+    },
+    "Konnagar": {
+      "lat": 22.70042992,
+      "lon": 88.34208679
+    },
+    "Kadugodi": {
+      "lat": 12.995077134999999,
+      "lon": 77.75665664499999
+    },
+    "Dum Dum": {
+      "lat": 22.6284523,
+      "lon": 88.41139221
+    },
+    "Barasat": {
+      "lat": 22.7268486,
+      "lon": 88.4809494
+    },
+    "Lajpat Nagar": {
+      "lat": 28.56980896,
+      "lon": 77.24238586
+    },
+    "Kothur": {
+      "lat": 17.14864159,
+      "lon": 78.29058838
+    },
+    "Palghar": {
+      "lat": 19.6939888,
+      "lon": 72.75627899
+    },
+    "Mangadu": {
+      "lat": 13.02746201,
+      "lon": 80.11375427
+    },
+    "Bakshi Ka Talab": {
+      "lat": 26.98343849,
+      "lon": 80.92353821
+    },
+    "Shankarpalli": {
+      "lat": 17.4574852,
+      "lon": 78.13124847
+    },
+    "Vastral": {
+      "lat": 22.99906921,
+      "lon": 72.66628265
+    },
+    "Kengeri": {
+      "lat": 12.90757942,
+      "lon": 77.48636627
+    },
+    "Bellandur": {
+      "lat": 12.92765903,
+      "lon": 77.68167114
+    },
+    "Nagarbhavi": {
+      "lat": 12.96889114,
+      "lon": 77.51194763
+    },
+    "Marathahalli": {
+      "lat": 12.94952202,
+      "lon": 77.70409011999999
+    },
+    "Kalwa": {
+      "lat": 19.2050457,
+      "lon": 73.00266266
+    },
+    "Sector 22 Rohini": {
+      "lat": 28.7185688,
+      "lon": 77.06091309
+    },
+    "Kovur": {
+      "lat": 13.01071835,
+      "lon": 80.11151886
+    },
+    "Bandlaguda Jagir": {
+      "lat": 17.35573006,
+      "lon": 78.39322662
+    },
+    "Rathinamangalam": {
+      "lat": 12.86301994,
+      "lon": 80.143013
+    },
+    "Kumbalgodu": {
+      "lat": 12.88700104,
+      "lon": 77.45249939
+    },
+    "Vidyaranyapura": {
+      "lat": 13.08431339,
+      "lon": 77.5588913
+    },
+    "Chand Saray": {
+      "lat": 26.77214813,
+      "lon": 81.08966064
+    },
+    "Telibagh": {
+      "lat": 26.78171921,
+      "lon": 80.94151306
+    },
+    "Chinhat": {
+      "lat": 26.89034843,
+      "lon": 81.05548859
+    },
+    "Valasaravakkam": {
+      "lat": 13.04651928,
+      "lon": 80.17837524
+    },
+    "Golf Links": {
+      "lat": 28.59763908,
+      "lon": 77.23332977
+    },
+    "Sector 65 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Thirumullaivoyal": {
+      "lat": 13.13166142,
+      "lon": 80.13509369
+    },
+    "Hennur": {
+      "lat": 13.03803062,
+      "lon": 77.64045715
+    },
+    "Chamrajpet": {
+      "lat": 12.96565533,
+      "lon": 77.55982971
+    },
+    "Sahakar Nagar": {
+      "lat": 13.07052708,
+      "lon": 77.59008789
+    },
+    "Sector 9 Dwarka": {
+      "lat": 28.57918358,
+      "lon": 77.06639862
+    },
+    "Hafeezpet": {
+      "lat": 17.48532867,
+      "lon": 78.36029053
+    },
+    "Ibrahimpatnam": {
+      "lat": 17.19088173,
+      "lon": 78.64816284
+    },
+    "Alambagh": {
+      "lat": 26.81269646,
+      "lon": 80.89987946
+    },
+    "Anjurdive": {
+      "lat": 19.23998642,
+      "lon": 73.04623413
+    },
+    "Kamta": {
+      "lat": 26.88130379,
+      "lon": 81.01473236
+    },
+    "Kodigehalli": {
+      "lat": 13.05283928,
+      "lon": 77.57554626
+    },
+    "Hosa Road": {
+      "lat": 12.88152885,
+      "lon": 77.67018127
+    },
+    "Uttarpara Kotrung": {
+      "lat": 22.677775385,
+      "lon": 88.34401703
+    },
+    "Shil Phata": {
+      "lat": 19.14843559,
+      "lon": 73.05146027
+    },
+    "Oragadam": {
+      "lat": 12.85083961,
+      "lon": 79.94509125
+    },
+    "Bindapur": {
+      "lat": 28.60990334,
+      "lon": 77.07619476
+    },
+    "Sarjapur Road Post Railway Crossing": {
+      "lat": 12.90472221,
+      "lon": 77.71936035
+    },
+    "Kasba": {
+      "lat": 22.51975632,
+      "lon": 88.38336182
+    },
+    "Karapakkam": {
+      "lat": 12.91455555,
+      "lon": 80.22714996
+    },
+    "Bommasandra": {
+      "lat": 12.80890274,
+      "lon": 77.67221832
+    },
+    "Maharani Bagh": {
+      "lat": 28.57262039,
+      "lon": 77.26422119
+    },
+    "Sector 13 Dwarka": {
+      "lat": 28.60112953,
+      "lon": 77.03928375
+    },
+    "Panchsheel Enclave": {
+      "lat": 28.54351997,
+      "lon": 77.22973633
+    },
+    "Punjabi Bagh": {
+      "lat": 28.67023087,
+      "lon": 77.12733459
+    },
+    "Ghitorni": {
+      "lat": 28.49571991,
+      "lon": 77.13581085
+    },
+    "Sector 21 Rohini": {
+      "lat": 28.7141819,
+      "lon": 77.06755066
+    },
+    "Koramangala": {
+      "lat": 12.93127346,
+      "lon": 77.62756729
+    },
+    "Nava Naroda": {
+      "lat": 23.07305527,
+      "lon": 72.67608643
+    },
+    "Thane East": {
+      "lat": 19.23200035,
+      "lon": 72.98709869
+    },
+    "Dasarahalli on Tumkur Road": {
+      "lat": 13.05325985,
+      "lon": 77.48799133
+    },
+    "Sainik Farm": {
+      "lat": 28.50527763,
+      "lon": 77.20741272
+    },
+    "Mahavir Enclave": {
+      "lat": 28.60112762,
+      "lon": 77.07874298
+    },
+    "Near Nirma University On SG Highway": {
+      "lat": 23.11833572,
+      "lon": 72.5489502
+    },
+    "Dronagiri": {
+      "lat": 18.88411522,
+      "lon": 72.96522522
+    },
+    "Mokila": {
+      "lat": 17.44001579,
+      "lon": 78.18797302
+    },
+    "Pudupakkam": {
+      "lat": 12.8008852,
+      "lon": 80.20336914
+    },
+    "Vanagaram": {
+      "lat": 13.06089115,
+      "lon": 80.1478653
+    },
+    "Iyyappanthangal": {
+      "lat": 13.03655338,
+      "lon": 80.13570404
+    },
+    "Gerugambakkam": {
+      "lat": 13.01321125,
+      "lon": 80.13767242
+    },
+    "Alwal": {
+      "lat": 17.50697517,
+      "lon": 78.5036087
+    },
+    "Nikol": {
+      "lat": 23.04784966,
+      "lon": 72.66911316
+    },
+    "Sarvodaya Enclave": {
+      "lat": 28.5376606,
+      "lon": 77.20207214
+    },
+    "Sector 102 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Nallagandla Gachibowli": {
+      "lat": 17.46571732,
+      "lon": 78.30644989
+    },
+    "Taloje": {
+      "lat": 19.07433319,
+      "lon": 73.11612701
+    },
+    "Mahim": {
+      "lat": 19.0357132,
+      "lon": 72.84221649
+    },
+    "Adibatla": {
+      "lat": 17.22748375,
+      "lon": 78.54555511
+    },
+    "Jogeshwari East": {
+      "lat": 19.13458061,
+      "lon": 72.85903931
+    },
+    "Attibele": {
+      "lat": 12.78665066,
+      "lon": 77.77168274
+    },
+    "Puppalaguda": {
+      "lat": 17.39547729,
+      "lon": 78.37001800499999
+    },
+    "cantt Road": {
+      "lat": 26.83605576,
+      "lon": 80.93952942
+    },
+    "Kursi Road": {
+      "lat": 26.96689034,
+      "lon": 81.00509644
+    },
+    "Gangaganj": {
+      "lat": 26.72347832,
+      "lon": 81.19780731
+    },
+    "Ballygunge": {
+      "lat": 22.52890968,
+      "lon": 88.36238098
+    },
+    "Banjara Hills": {
+      "lat": 17.4146328,
+      "lon": 78.43876648
+    },
+    "Thiruvanmiyur": {
+      "lat": 12.98268604,
+      "lon": 80.26016235
+    },
+    "Adyar": {
+      "lat": 13.00117683,
+      "lon": 80.25649261
+    },
+    "Geetanjali Enclave": {
+      "lat": 28.53087997,
+      "lon": 77.20243073
+    },
+    "Belghoria": {
+      "lat": 22.66398811,
+      "lon": 88.38725281
+    },
+    "Sector 54 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Peerakankaranai": {
+      "lat": 12.8886528,
+      "lon": 80.08030701
+    },
+    "Vikroli East": {
+      "lat": 19.08768082,
+      "lon": 72.9397583
+    },
+    "Bagalur": {
+      "lat": 13.12122345,
+      "lon": 77.75520325
+    },
+    "New Alipore": {
+      "lat": 22.50893974,
+      "lon": 88.32952118
+    },
+    "kasaradavali thane west": {
+      "lat": 19.26977539,
+      "lon": 72.96767426
+    },
+    "Prahlad Nagar": {
+      "lat": 23.01096725,
+      "lon": 72.51075745
+    },
+    "Dadar East": {
+      "lat": 19.014925,
+      "lon": 72.84698486
+    },
+    "Uttarahalli": {
+      "lat": 12.90761948,
+      "lon": 77.54881287
+    },
+    "Cholavaram": {
+      "lat": 13.23683929,
+      "lon": 80.16791534
+    },
+    "Sector 3 Dwarka": {
+      "lat": 28.60484886,
+      "lon": 77.04111481
+    },
+    "Sunder Nagar": {
+      "lat": 28.61843681,
+      "lon": 76.96178436
+    },
+    "Vastrapur": {
+      "lat": 23.036076545,
+      "lon": 72.53035736
+    },
+    "Jankipuram": {
+      "lat": 26.94266319,
+      "lon": 80.94725037
+    },
+    "Mugalivakkam": {
+      "lat": 13.01968002,
+      "lon": 80.16249084
+    },
+    "south dum dum": {
+      "lat": 22.61929798,
+      "lon": 88.40645599
+    },
+    "Rudraram": {
+      "lat": 17.55396461,
+      "lon": 78.16176605
+    },
+    "Friends Colony": {
+      "lat": 28.56834984,
+      "lon": 77.27211761
+    },
+    "Kannur on Thanisandra Main Road": {
+      "lat": 13.08241081,
+      "lon": 77.63873291
+    },
+    "Barrackpore": {
+      "lat": 22.75817108,
+      "lon": 88.3770752
+    },
+    "Korattur": {
+      "lat": 13.1184082,
+      "lon": 80.18237305
+    },
+    "Chittaranjan Park": {
+      "lat": 28.53881073,
+      "lon": 77.2489624
+    },
+    "Yadagirigutta": {
+      "lat": 17.58901405,
+      "lon": 78.94448853
+    },
+    "Ghatlodiya": {
+      "lat": 23.06768036,
+      "lon": 72.54121399
+    },
+    "Baranagar": {
+      "lat": 22.6471138,
+      "lon": 88.38386536
+    },
+    "Navjeevan Vihar": {
+      "lat": 28.53347588,
+      "lon": 77.19955444
+    },
+    "Sarvpriya Vihar": {
+      "lat": 28.54276657,
+      "lon": 77.20674133
+    },
+    "Sembakkam": {
+      "lat": 12.92466068,
+      "lon": 80.16082764
+    },
+    "Kapra": {
+      "lat": 17.48818398,
+      "lon": 78.57263184
+    },
+    "Choutuppal": {
+      "lat": 17.24981117,
+      "lon": 78.89641571
+    },
+    "Satellite": {
+      "lat": 23.02747536,
+      "lon": 72.51828003
+    },
+    "Mehrauli": {
+      "lat": 28.52120781,
+      "lon": 77.1789856
+    },
+    "Harlur": {
+      "lat": 12.90153408,
+      "lon": 77.6663208
+    },
+    "Perambur": {
+      "lat": 13.113353255,
+      "lon": 80.241977695
+    },
+    "Nandiwanaparthy": {
+      "lat": 17.02646255,
+      "lon": 78.62649536
+    },
+    "Mogappair East": {
+      "lat": 13.078372,
+      "lon": 80.1740799
+    },
+    "Isnapur": {
+      "lat": 17.54957962,
+      "lon": 78.20491791
+    },
+    "Sainikpuri": {
+      "lat": 17.49277496,
+      "lon": 78.55352783
+    },
+    "Indira Nagar": {
+      "lat": 26.87945747,
+      "lon": 80.96688843
+    },
+    "Bansdroni": {
+      "lat": 22.46912384,
+      "lon": 88.36235809
+    },
+    "Kalyan Nagar": {
+      "lat": 13.021849155,
+      "lon": 77.64398193
+    },
+    "Madhapur": {
+      "lat": 17.44359589,
+      "lon": 78.38983154
+    },
+    "T Nagar": {
+      "lat": 13.04271221,
+      "lon": 80.23751831
+    },
+    "Janakpuri": {
+      "lat": 28.62119293,
+      "lon": 77.09102631
+    },
+    "Ambattur INDUSTRIAL ESTATE": {
+      "lat": 13.08059788,
+      "lon": 80.16876984
+    },
+    "Uday Park": {
+      "lat": 28.56010056,
+      "lon": 77.2193222
+    },
+    "Jayanagar": {
+      "lat": 12.92915344,
+      "lon": 77.58530426
+    },
+    "Science City": {
+      "lat": 23.07230759,
+      "lon": 72.50531006
+    },
+    "Vejalpur": {
+      "lat": 23.00390434,
+      "lon": 72.51834869
+    },
+    "Bhayandar West": {
+      "lat": 19.301899910000003,
+      "lon": 72.84430313
+    },
+    "Hayathnagar": {
+      "lat": 17.32968903,
+      "lon": 78.60220337
+    },
+    "East of Kailash": {
+      "lat": 28.55804062,
+      "lon": 77.24828339
+    },
+    "Mevalurkuppam": {
+      "lat": 13.03052902,
+      "lon": 80.03804779
+    },
+    "Ansal API": {
+      "lat": 26.78138542,
+      "lon": 80.99332428
+    },
+    "Palava": {
+      "lat": 19.16990089,
+      "lon": 73.11317444
+    },
+    "Thakurli": {
+      "lat": 19.22584534,
+      "lon": 73.09985352
+    },
+    "Virar East": {
+      "lat": 19.46089935,
+      "lon": 72.81815338
+    },
+    "Rajanukunte": {
+      "lat": 13.17528534,
+      "lon": 77.55558777
+    },
+    "Velimela": {
+      "lat": 17.47122574,
+      "lon": 78.22786713
+    },
+    "Thalambur": {
+      "lat": 12.84155083,
+      "lon": 80.21359253
+    },
+    "Avalahalli Off Sarjapur Road": {
+      "lat": 12.86818123,
+      "lon": 77.69045258
+    },
+    "Thakurpukur": {
+      "lat": 22.46050453,
+      "lon": 88.31718445
+    },
+    "Choolaimedu": {
+      "lat": 13.05994511,
+      "lon": 80.22366333
+    },
+    "Ambavadi": {
+      "lat": 23.01908112,
+      "lon": 72.54315948
+    },
+    "Sector 48 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Beliaghata": {
+      "lat": 22.55989838,
+      "lon": 88.39374542
+    },
+    "Sector 81 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Haltu": {
+      "lat": 22.50373077,
+      "lon": 88.394737245
+    },
+    "Sithalapakkam": {
+      "lat": 12.88547039,
+      "lon": 80.18818665
+    },
+    "Rohini sector 16": {
+      "lat": 28.7373333,
+      "lon": 77.12332153
+    },
+    "Kovilpathagai": {
+      "lat": 13.13927364,
+      "lon": 80.10925293
+    },
+    "Sector 26 Rohini": {
+      "lat": 28.74276161,
+      "lon": 77.09423065
+    },
+    "Serampore": {
+      "lat": 22.73753166,
+      "lon": 88.35150909
+    },
+    "Sector 92 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Rajakilpakkam": {
+      "lat": 12.91702843,
+      "lon": 80.15630341
+    },
+    "Banaswadi": {
+      "lat": 13.01010609,
+      "lon": 77.65046692
+    },
+    "Anna Nagar": {
+      "lat": 13.088431360000001,
+      "lon": 80.20780945
+    },
+    "Vandalur": {
+      "lat": 12.889843460000002,
+      "lon": 80.068561555
+    },
+    "Jodhpur": {
+      "lat": 23.02710342,
+      "lon": 72.51622009
+    },
+    "Shaheed Path": {
+      "lat": 26.77107239,
+      "lon": 80.95362854
+    },
+    "Yapral": {
+      "lat": 17.50676346,
+      "lon": 78.54098511
+    },
+    "Thiruninravur": {
+      "lat": 13.1195097,
+      "lon": 80.07038879
+    },
+    "Picnic Garden": {
+      "lat": 22.52766418,
+      "lon": 88.38986969
+    },
+    "Dahisar East": {
+      "lat": 19.25150871,
+      "lon": 72.86724854
+    },
+    "Uppal Kalan": {
+      "lat": 17.405983925,
+      "lon": 78.56130219
+    },
+    "Padapai": {
+      "lat": 12.88568878,
+      "lon": 80.02327728
+    },
+    "Dammaiguda": {
+      "lat": 17.50620651,
+      "lon": 78.5970993
+    },
+    "Ramoji Film city": {
+      "lat": 17.25283813,
+      "lon": 78.6804657
+    },
+    "Vasai West": {
+      "lat": 19.37060547,
+      "lon": 72.80923462
+    },
+    "Kattankulathur": {
+      "lat": 12.82089615,
+      "lon": 80.03764343
+    },
+    "Rampally": {
+      "lat": 17.46712685,
+      "lon": 78.63504028
+    },
+    "JP Nagar Phase 7": {
+      "lat": 12.88807297,
+      "lon": 77.58551788
+    },
+    "Moti Nagar": {
+      "lat": 17.45472527,
+      "lon": 78.41933441
+    },
+    "Sector 85 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Shastri Nagar": {
+      "lat": 28.67461967,
+      "lon": 77.18017578
+    },
+    "Hazratganj": {
+      "lat": 26.85293007,
+      "lon": 80.94717407
+    },
+    "Shankarpally Road": {
+      "lat": 17.4648037,
+      "lon": 78.09804535
+    },
+    "Sector 113 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Kotivakkam": {
+      "lat": 12.93814945,
+      "lon": 80.23806763
+    },
+    "Sector 28 Rohini": {
+      "lat": 28.75549126,
+      "lon": 77.09937286
+    },
+    "Malkajgiri": {
+      "lat": 17.443731305,
+      "lon": 78.528900145
+    },
+    "Kuvempu Layout on Hennur Main Road": {
+      "lat": 13.068668365,
+      "lon": 77.6517334
+    },
+    "Nayabad": {
+      "lat": 22.48335457,
+      "lon": 88.41378784
+    },
+    "Chinar Park": {
+      "lat": 22.62438965,
+      "lon": 88.43882751
+    },
+    "Anakaputhur": {
+      "lat": 12.97916317,
+      "lon": 80.12531281
+    },
+    "Gomti Nagar Vistar": {
+      "lat": 26.86233711,
+      "lon": 81.0199585
+    },
+    "Singasandra": {
+      "lat": 12.88152409,
+      "lon": 77.6491394
+    },
+    "Boduppal": {
+      "lat": 17.41877556,
+      "lon": 78.58485413
+    },
+    "New Ashok Nagar": {
+      "lat": 28.59229279,
+      "lon": 77.30554962
+    },
+    "Kattupakkam": {
+      "lat": 13.040556435,
+      "lon": 80.124477385
+    },
+    "Bommanahalli": {
+      "lat": 12.89812279,
+      "lon": 77.62005615
+    },
+    "Akshayanagar": {
+      "lat": 12.86758804,
+      "lon": 77.61577606
+    },
+    "East Tambaram": {
+      "lat": 12.91093922,
+      "lon": 80.12877655
+    },
+    "Pedda Amberpet": {
+      "lat": 17.32136726,
+      "lon": 78.64545441
+    },
+    "Gajularamaram": {
+      "lat": 17.53820038,
+      "lon": 78.40950012
+    },
+    "Sector 79 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Sarjapur Road Wipro To Railway Crossing": {
+      "lat": 12.90494061,
+      "lon": 77.69836426
+    },
+    "Golf City": {
+      "lat": 26.77767563,
+      "lon": 81.00782013
+    },
+    "Cossipore": {
+      "lat": 22.62185287,
+      "lon": 88.38047791
+    },
+    "Iyappanthangal": {
+      "lat": 13.03810024,
+      "lon": 80.13539886
+    },
+    "Sector 62 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Attapur": {
+      "lat": 17.366250035,
+      "lon": 78.42093658
+    },
+    "Malviya Nagar": {
+      "lat": 28.5332737,
+      "lon": 77.20761871
+    },
+    "Sector 104 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Khar West": {
+      "lat": 19.07024956,
+      "lon": 72.8334198
+    },
+    "Ottiyabakkam": {
+      "lat": 12.85458469,
+      "lon": 80.17197418
+    },
+    "Konanakunte": {
+      "lat": 12.8825779,
+      "lon": 77.56407928
+    },
+    "AS Rao Nagar": {
+      "lat": 17.47605991,
+      "lon": 78.54823303
+    },
+    "Kaggadasapura": {
+      "lat": 12.97705555,
+      "lon": 77.67553711
+    },
+    "Adambakam": {
+      "lat": 12.98124123,
+      "lon": 80.20835114
+    },
+    "Vanasthalipuram": {
+      "lat": 17.32635307,
+      "lon": 78.57513428
+    },
+    "Hosakerehalli": {
+      "lat": 12.92095375,
+      "lon": 77.53636169
+    },
+    "Pattabiram": {
+      "lat": 13.12584496,
+      "lon": 80.06341553
+    },
+    "Aliganj": {
+      "lat": 26.91143417,
+      "lon": 80.93569946
+    },
+    "Ekana Road": {
+      "lat": 26.81035042,
+      "lon": 81.00872803
+    },
+    "Mannivakkam": {
+      "lat": 12.88611984,
+      "lon": 80.06242371
+    },
+    "Asti Road": {
+      "lat": 26.98419762,
+      "lon": 80.92471313
+    },
+    "Jubilee Hills": {
+      "lat": 17.42892265,
+      "lon": 78.40731812
+    },
+    "Nandigama": {
+      "lat": 17.50895691,
+      "lon": 78.19989014
+    },
+    "Jalahalli": {
+      "lat": 13.0513382,
+      "lon": 77.53326416
+    },
+    "Injambakkam": {
+      "lat": 12.91270924,
+      "lon": 80.24681091
+    },
+    "Navrangpura": {
+      "lat": 23.0365448,
+      "lon": 72.56082153
+    },
+    "Kaikhali": {
+      "lat": 22.63129425,
+      "lon": 88.43404388
+    },
+    "Ashok Vihar": {
+      "lat": 28.69131851,
+      "lon": 77.17541504
+    },
+    "sushant golf city sultanpur road": {
+      "lat": 26.79401588,
+      "lon": 81.01548767
+    },
+    "Sector 106 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Chikkagubbi on Hennur Main Road": {
+      "lat": 13.08075714,
+      "lon": 77.65791321
+    },
+    "Bowrampet": {
+      "lat": 17.57170105,
+      "lon": 78.39051819
+    },
+    "Kolapakkam": {
+      "lat": 13.0077858,
+      "lon": 80.14424896
+    },
+    "Baruipur": {
+      "lat": 22.36447906,
+      "lon": 88.4363327
+    },
+    "Sector 67 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Nawada": {
+      "lat": 28.62300682,
+      "lon": 77.04353333
+    },
+    "Thiruverkadu": {
+      "lat": 13.07108879,
+      "lon": 80.12390137
+    },
+    "Thiruporur": {
+      "lat": 12.73013115,
+      "lon": 80.19624329
+    },
+    "Makarba": {
+      "lat": 22.99912262,
+      "lon": 72.50458527
+    },
+    "Mahalaxmi": {
+      "lat": 18.98297501,
+      "lon": 72.82655334
+    },
+    "Kamarhati on BT Road": {
+      "lat": 22.68486023,
+      "lon": 88.37547302
+    },
+    "Sector 108 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Chitlapakkam": {
+      "lat": 12.93285084,
+      "lon": 80.14279938
+    },
+    "New Barrakpur": {
+      "lat": 22.68574333,
+      "lon": 88.44112396
+    },
+    "Shelu": {
+      "lat": 19.06434822,
+      "lon": 73.31691742
+    },
+    "Maninagar": {
+      "lat": 22.99617004,
+      "lon": 72.60424805
+    },
+    "South Extension 2": {
+      "lat": 28.56525612,
+      "lon": 77.22035217
+    },
+    "Sector 13 Rohini": {
+      "lat": 28.722348215,
+      "lon": 77.12776184
+    },
+    "Deonar": {
+      "lat": 19.04896355,
+      "lon": 72.91609955
+    },
+    "Naraina": {
+      "lat": 28.62810516,
+      "lon": 77.14019012
+    },
+    "Basaveswarnagar": {
+      "lat": 12.99130344,
+      "lon": 77.53881836
+    },
+    "Matunga": {
+      "lat": 19.02724838,
+      "lon": 72.85224152
+    },
+    "Sarojini Nagar": {
+      "lat": 26.74878502,
+      "lon": 80.86302948
+    },
+    "Uppal": {
+      "lat": 17.39837646,
+      "lon": 78.55826569
+    },
+    "Sector 59 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Alipore": {
+      "lat": 22.52048111,
+      "lon": 88.32711792
+    },
+    "Nungambakkam": {
+      "lat": 13.05953693,
+      "lon": 80.24247742
+    },
+    "Bhanur": {
+      "lat": 17.47543716,
+      "lon": 78.17694855
+    },
+    "Kanakapura": {
+      "lat": 12.54640293,
+      "lon": 77.41943359
+    },
+    "Agaramthen": {
+      "lat": 12.84496784,
+      "lon": 80.13220215
+    },
+    "Titwala": {
+      "lat": 19.29609871,
+      "lon": 73.20870209
+    },
+    "Medahalli": {
+      "lat": 13.02663517,
+      "lon": 77.7164917
+    },
+    "Dr Mukherji Nagar": {
+      "lat": 28.70603943,
+      "lon": 77.20685959
+    },
+    "Garhi": {
+      "lat": 28.55780602,
+      "lon": 77.25098419
+    },
+    "Vasai east": {
+      "lat": 19.39285278,
+      "lon": 72.86553955
+    },
+    "Nanmangalam": {
+      "lat": 12.93852425,
+      "lon": 80.1785202
+    },
+    "Motera": {
+      "lat": 23.10360527,
+      "lon": 72.60240173
+    },
+    "Sector 2 Dwarka": {
+      "lat": 28.596990585,
+      "lon": 77.06973267
+    },
+    "Jamia Nagar": {
+      "lat": 28.56687355,
+      "lon": 77.28934479
+    },
+    "Kalkere": {
+      "lat": 13.02949333,
+      "lon": 77.67279816
+    },
+    "Nilmatha": {
+      "lat": 26.79066277,
+      "lon": 80.96894073
+    },
+    "Vignana Kendra": {
+      "lat": 12.9192152,
+      "lon": 77.67350006
+    },
+    "Sitapur Road": {
+      "lat": 26.91440582,
+      "lon": 80.9378891
+    },
+    "Nelamangala": {
+      "lat": 13.10274029,
+      "lon": 77.41555023
+    },
+    "Rajouri Garden": {
+      "lat": 28.64152908,
+      "lon": 77.12091064
+    },
+    "Rajinder Nagar": {
+      "lat": 28.63493347,
+      "lon": 77.17928314
+    },
+    "Hoodi": {
+      "lat": 12.98949909,
+      "lon": 77.71617126
+    },
+    "Kasavanahalli": {
+      "lat": 12.90584564,
+      "lon": 77.67584991
+    },
+    "Rajajipuram": {
+      "lat": 26.84416962,
+      "lon": 80.86061096
+    },
+    "Ranip": {
+      "lat": 23.08473396,
+      "lon": 72.56128693
+    },
+    "Sector 22": {
+      "lat": 28.50890732,
+      "lon": 77.0664978
+    },
+    "Sector-33 Sohna": {
+      "lat": null,
+      "lon": null
+    },
+    "Ramachandra Puram": {
+      "lat": 17.518398285,
+      "lon": 78.30166626
+    },
+    "Kanakapura Road Beyond Nice Ring Road": {
+      "lat": 12.81417084,
+      "lon": 77.5102005
+    },
+    "Jeedimetla": {
+      "lat": 17.516197205,
+      "lon": 78.4594574
+    },
+    "muthangi": {
+      "lat": 17.53736305,
+      "lon": 78.22652435
+    },
+    "Mansa Ram Park": {
+      "lat": 28.61807823,
+      "lon": 77.04087067
+    },
+    "Dum Dum Park": {
+      "lat": 22.60915565,
+      "lon": 88.41570282
+    },
+    "Uttarahalli Hobli": {
+      "lat": 12.90693665,
+      "lon": 77.54959106
+    },
+    "West End": {
+      "lat": 28.57475853,
+      "lon": 77.16284179499999
+    },
+    "Paschim Putiary": {
+      "lat": 22.47689629,
+      "lon": 88.33533478
+    },
+    "Puzhal": {
+      "lat": 13.15755463,
+      "lon": 80.19540405
+    },
+    "Rasayani": {
+      "lat": 18.89176941,
+      "lon": 73.16992188
+    },
+    "Koproli": {
+      "lat": 19.01322174,
+      "lon": 73.15904999
+    },
+    "Pozhichalur": {
+      "lat": 12.98834038,
+      "lon": 80.14279938
+    },
+    "Gopanpally": {
+      "lat": 17.45165443,
+      "lon": 78.29738617
+    },
+    "amar shaheed path lucknow": {
+      "lat": 26.82093048,
+      "lon": 81.01262665
+    },
+    "Kengeri Satellite Town": {
+      "lat": 12.91999817,
+      "lon": 77.47845459
+    },
+    "Karanodai": {
+      "lat": 13.24644375,
+      "lon": 80.15229797
+    },
+    "Nagole": {
+      "lat": 17.37152863,
+      "lon": 78.56755829
+    },
+    "Hari Nagar": {
+      "lat": 28.62570953,
+      "lon": 77.11000824
+    },
+    "Paldi": {
+      "lat": 23.01321793,
+      "lon": 72.56213379
+    },
+    "Barisha Purba Para Road": {
+      "lat": 22.47807121,
+      "lon": 88.31141663
+    },
+    "Nanganallur": {
+      "lat": 12.98065472,
+      "lon": 80.1882019
+    },
+    "Sector 70 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Dahisar West": {
+      "lat": 19.257533074999998,
+      "lon": 72.85068512000001
+    },
+    "Sector 3 Rohini": {
+      "lat": 28.70173645,
+      "lon": 77.10909271
+    },
+    "Nirvana Country": {
+      "lat": null,
+      "lon": null
+    },
+    "Agripada": {
+      "lat": 18.977226254999998,
+      "lon": 72.82616425
+    },
+    "Bettadasanapura": {
+      "lat": 12.86814117,
+      "lon": 77.6171875
+    },
+    "Volagerekallahalli": {
+      "lat": 12.88851738,
+      "lon": 77.76931
+    },
+    "Baguiati": {
+      "lat": 22.61577606,
+      "lon": 88.4278183
+    },
+    "Vijayanagar": {
+      "lat": 12.97165298,
+      "lon": 77.53225708
+    },
+    "Sector 37D Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Kurla East": {
+      "lat": 19.06423187,
+      "lon": 72.8844986
+    },
+    "Rajendra Nagar": {
+      "lat": 17.31678772,
+      "lon": 78.40998077
+    },
+    "Charbagh": {
+      "lat": 26.83638382,
+      "lon": 80.92035675
+    },
+    "Ayanambakkam": {
+      "lat": 13.07616043,
+      "lon": 80.15114594
+    },
+    "Bhongir": {
+      "lat": 17.38504028,
+      "lon": 78.48667145
+    },
+    "Sector 66 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Vadapalani": {
+      "lat": 13.049021244999999,
+      "lon": 80.20557404
+    },
+    "Sector 9 Rohini": {
+      "lat": 28.71512604,
+      "lon": 77.1235733
+    },
+    "Semmancheri": {
+      "lat": 12.85411072,
+      "lon": 80.20729828
+    },
+    "Koyambedu": {
+      "lat": 13.06540203,
+      "lon": 80.18228149
+    },
+    "Matiala": {
+      "lat": 28.609146115,
+      "lon": 77.05580902
+    },
+    "Sola": {
+      "lat": 23.07541275,
+      "lon": 72.51121521
+    },
+    "Vengambakkam": {
+      "lat": 12.87147522,
+      "lon": 80.13000488
+    },
+    "Mahindra World City": {
+      "lat": 12.73110485,
+      "lon": 80.01291656
+    },
+    "Chikballapur": {
+      "lat": 13.42990685,
+      "lon": 77.73120117
+    },
+    "Uattardhona": {
+      "lat": 26.89409828,
+      "lon": 81.07301331
+    },
+    "Vadaperumbakkam": {
+      "lat": 13.17675781,
+      "lon": 80.22207642
+    },
+    "Pocharam": {
+      "lat": 17.42834282,
+      "lon": 78.65022278
+    },
+    "New Jail Road": {
+      "lat": 26.80261993,
+      "lon": 80.92303467
+    },
+    "Near Vaishno Devi Circle On SG Highway": {
+      "lat": 23.13841438,
+      "lon": 72.54420471
+    },
+    "Amausi": {
+      "lat": 26.7700367,
+      "lon": 80.9020462
+    },
+    "Keesara": {
+      "lat": 17.52468109,
+      "lon": 78.65911865
+    },
+    "CV Raman Nagar": {
+      "lat": 12.98132133,
+      "lon": 77.66586304
+    },
+    "Indresham": {
+      "lat": 17.57478905,
+      "lon": 78.25489807
+    },
+    "Richmond Town": {
+      "lat": 12.96437836,
+      "lon": 77.59545898
+    },
+    "Sector 20 Rohini": {
+      "lat": 28.70992851,
+      "lon": 77.07266998
+    },
+    "Memnagar": {
+      "lat": 23.05241394,
+      "lon": 72.53487396
+    },
+    "Nilje Gaon": {
+      "lat": 19.15650749,
+      "lon": 73.07858276
+    },
+    "laxmi nagar": {
+      "lat": 28.63550949,
+      "lon": 77.26966095
+    },
+    "Moolacheri": {
+      "lat": 12.84718037,
+      "lon": 80.1782608
+    },
+    "Bannerughatta": {
+      "lat": 12.80524635,
+      "lon": 77.57878113
+    },
+    "Sewri": {
+      "lat": 18.99291992,
+      "lon": 72.85025787
+    },
+    "Jyothi Nagar": {
+      "lat": 13.09866905,
+      "lon": 77.40227509
+    },
+    "Keelkattalai": {
+      "lat": 12.95559978,
+      "lon": 80.18689728
+    },
+    "Safedabad": {
+      "lat": 26.8465004,
+      "lon": 80.94670105
+    },
+    "Himayat Nagar": {
+      "lat": 17.40361977,
+      "lon": 78.48469162
+    },
+    "Sangam Vihar": {
+      "lat": 28.498909,
+      "lon": 77.23899841
+    },
+    "vile parle west": {
+      "lat": 19.10355759,
+      "lon": 72.84113312
+    },
+    "Kanpur Lucknow Road": {
+      "lat": 26.78940201,
+      "lon": 80.88908386
+    },
+    "Pisavli Village": {
+      "lat": 19.21355438,
+      "lon": 73.12350464
+    },
+    "Kurla West": {
+      "lat": 19.07642365,
+      "lon": 72.88147736
+    },
+    "Margondanahalli": {
+      "lat": 13.03223801,
+      "lon": 77.69592285
+    },
+    "Bramhapur": {
+      "lat": 22.45866394,
+      "lon": 88.36621094
+    },
+    "Oragadam Industrial Corridor": {
+      "lat": 12.8562851,
+      "lon": 79.94512177
+    },
+    "Sector 90 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "rohini sector 5": {
+      "lat": 28.71444893,
+      "lon": 77.09804535
+    },
+    "Badarpur": {
+      "lat": 28.49289131,
+      "lon": 77.32382965
+    },
+    "Nalasopara West": {
+      "lat": 19.4112854,
+      "lon": 72.78408813
+    },
+    "Patel Nagar": {
+      "lat": 28.64599609,
+      "lon": 77.1697464
+    },
+    "Matiyari": {
+      "lat": 26.8848896,
+      "lon": 81.03697968
+    },
+    "Sompura": {
+      "lat": 12.8658638,
+      "lon": 77.77098846
+    },
+    "Nallambakkam": {
+      "lat": 12.86586761,
+      "lon": 80.13985443
+    },
+    "Manchirevula": {
+      "lat": 17.37457275,
+      "lon": 78.34840393
+    },
+    "Agarpara": {
+      "lat": 22.68453789,
+      "lon": 88.38485718
+    },
+    "Sector 24 Rohini": {
+      "lat": 28.7297554,
+      "lon": 77.08448792
+    },
+    "Ennaikaran": {
+      "lat": 12.82754993,
+      "lon": 79.71337128
+    },
+    "Khar": {
+      "lat": 19.07068062,
+      "lon": 72.83457947
+    },
+    "Kodambakkam": {
+      "lat": 13.04973698,
+      "lon": 80.22351837
+    },
+    "Kil Ayanambakkam": {
+      "lat": 13.07810116,
+      "lon": 80.1479187
+    },
+    "Kumaraswamy Layout": {
+      "lat": 12.90233135,
+      "lon": 77.56430054
+    },
+    "dwarka sector 17": {
+      "lat": 28.59263611,
+      "lon": 77.02740479
+    },
+    "Mallampet": {
+      "lat": 17.5529747,
+      "lon": 78.34671783
+    },
+    "Kasturi Nagar": {
+      "lat": 13.00609207,
+      "lon": 77.65953827
+    },
+    "Gajulramaram Kukatpally": {
+      "lat": 17.53359604,
+      "lon": 78.42243195
+    },
+    "Brookefield": {
+      "lat": 12.96647835,
+      "lon": 77.72421265
+    },
+    "Sector 103 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Omaxe City": {
+      "lat": 26.7572937,
+      "lon": 80.92491913
+    },
+    "Sector 83 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Khopoli": {
+      "lat": 18.79086494,
+      "lon": 73.283638
+    },
+    "Shalimar Bagh": {
+      "lat": 28.71339226,
+      "lon": 77.15860748
+    },
+    "Hendre Pada": {
+      "lat": 19.17020416,
+      "lon": 73.25138855
+    },
+    "Panathur": {
+      "lat": 12.86436939,
+      "lon": 77.76687622
+    },
+    "Red Hills": {
+      "lat": 13.18617916,
+      "lon": 80.19901276
+    },
+    "Faizabad Lucknow Road": {
+      "lat": 27.37322426,
+      "lon": 80.44316101
+    },
+    "Jagatpur": {
+      "lat": 23.11238861,
+      "lon": 72.54834747
+    },
+    "Chevella": {
+      "lat": 17.31155968,
+      "lon": 78.13726044
+    },
+    "Karampura": {
+      "lat": 28.66576004,
+      "lon": 77.15023041
+    },
+    "Kottivakkam": {
+      "lat": 12.9711256,
+      "lon": 80.25946045
+    },
+    "Jadavpur": {
+      "lat": 22.49611664,
+      "lon": 88.36818695
+    },
+    "Baguihati": {
+      "lat": 22.61445618,
+      "lon": 88.42922211
+    },
+    "Nandigam": {
+      "lat": 17.50827026,
+      "lon": 78.20311737
+    },
+    "Kilkattalai": {
+      "lat": 12.95771694,
+      "lon": 80.18444061
+    },
+    "Dlf Phase 5": {
+      "lat": null,
+      "lon": null
+    },
+    "Bolarum": {
+      "lat": 17.52403831,
+      "lon": 78.50947952000001
+    },
+    "Vengaivasal": {
+      "lat": 12.903492925,
+      "lon": 80.18315887
+    },
+    "Toli Chowki": {
+      "lat": 17.40128708,
+      "lon": 78.40921783499999
+    },
+    "Begumpet": {
+      "lat": 17.44219208,
+      "lon": 78.46637726
+    },
+    "Ponneri": {
+      "lat": 13.32339954,
+      "lon": 80.17525482
+    },
+    "Basavanagudi": {
+      "lat": 12.94075394,
+      "lon": 77.57193756
+    },
+    "SGPGI Raibareli Road": {
+      "lat": 26.75016594,
+      "lon": 80.97027588
+    },
+    "West Marredpally": {
+      "lat": 17.45001984,
+      "lon": 78.50337219
+    },
+    "Raja Annamalai Puram": {
+      "lat": 13.02195454,
+      "lon": 80.26342392000001
+    },
+    "Patuli": {
+      "lat": 22.47330856,
+      "lon": 88.38628387
+    },
+    "Vasna": {
+      "lat": 23.00392151,
+      "lon": 72.54560852
+    },
+    "Hyder Nagar": {
+      "lat": 17.50350761,
+      "lon": 78.38741302
+    },
+    "Electronic City Phase II": {
+      "lat": 12.84604454,
+      "lon": 77.68170166
+    },
+    "Hosur": {
+      "lat": 12.7540617,
+      "lon": 77.89264679
+    },
+    "Ashok Nagar": {
+      "lat": 13.03880215,
+      "lon": 80.21269226
+    },
+    "Airport": {
+      "lat": 22.64191246,
+      "lon": 88.42937469
+    },
+    "Ponmar": {
+      "lat": 12.85641956,
+      "lon": 80.17118835
+    },
+    "Santosh Nagar": {
+      "lat": 19.223032,
+      "lon": 73.13436127
+    },
+    "New Ranip": {
+      "lat": 23.0916996,
+      "lon": 72.56050873
+    },
+    "Ameerpet": {
+      "lat": 17.43753433,
+      "lon": 78.44883728
+    },
+    "Nagaram": {
+      "lat": 17.48317909,
+      "lon": 78.61008453
+    },
+    "Kilpauk": {
+      "lat": 13.08453846,
+      "lon": 80.23839569
+    },
+    "Nalasopara East": {
+      "lat": 19.43111038,
+      "lon": 72.83897781499999
+    },
+    "Raebareli Road": {
+      "lat": 26.76791573,
+      "lon": 80.94567871
+    },
+    "Uttar Gauripur": {
+      "lat": 22.45361137,
+      "lon": 88.29823303
+    },
+    "Nedunkundram": {
+      "lat": 12.87908173,
+      "lon": 80.10443878
+    },
+    "Topsia": {
+      "lat": 22.5375824,
+      "lon": 88.39482117
+    },
+    "Doddaballapur": {
+      "lat": 13.22857761,
+      "lon": 77.54802704
+    },
+    "Santoshpur": {
+      "lat": 22.49136543,
+      "lon": 88.39035415500001
+    },
+    "Kismatpur": {
+      "lat": 17.33655167,
+      "lon": 78.38398743
+    },
+    "Naranpuraa": {
+      "lat": 23.05519295,
+      "lon": 72.5585022
+    },
+    "Palam": {
+      "lat": 28.58393478,
+      "lon": 77.08248901
+    },
+    "Manipur": {
+      "lat": 23.03453064,
+      "lon": 72.42778015
+    },
+    "Dundigal": {
+      "lat": 17.62616539,
+      "lon": 78.40612793
+    },
+    "Bhandup East": {
+      "lat": 19.14850998,
+      "lon": 72.94708252
+    },
+    "Sanath Nagar": {
+      "lat": 17.4575901,
+      "lon": 78.44347382
+    },
+    "Gunjur": {
+      "lat": 12.91531944,
+      "lon": 77.70955658
+    },
+    "Itaunja": {
+      "lat": 27.06265068,
+      "lon": 80.90381622
+    },
+    "HBR Layout": {
+      "lat": 13.03543663,
+      "lon": 77.63037872
+    },
+    "Hiranandani Estates": {
+      "lat": 19.25733566,
+      "lon": 72.98529816
+    },
+    "Sarita Vihar": {
+      "lat": 28.53453064,
+      "lon": 77.29367065
+    },
+    "Sector 53 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Pati": {
+      "lat": 17.49242592,
+      "lon": 78.23820496
+    },
+    "Annapurneshwari Nagar": {
+      "lat": 12.97100639,
+      "lon": 77.49230194
+    },
+    "Prithviraj Road": {
+      "lat": 28.6001606,
+      "lon": 77.22097778
+    },
+    "Alwarpet": {
+      "lat": 13.03364277,
+      "lon": 80.2505188
+    },
+    "Sector 86 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Dubagga": {
+      "lat": 26.87404442,
+      "lon": 80.85529327
+    },
+    "Kothapet": {
+      "lat": 17.37216759,
+      "lon": 78.54579926
+    },
+    "Bilekahalli": {
+      "lat": 12.89565945,
+      "lon": 77.605896
+    },
+    "Abdullapurmet": {
+      "lat": 17.31009483,
+      "lon": 78.68614197
+    },
+    "bannerghatta road": {
+      "lat": 12.97159958,
+      "lon": 77.59459686
+    },
+    "Narapally": {
+      "lat": 17.43023682,
+      "lon": 78.61981964
+    },
+    "BHEL": {
+      "lat": 17.49311829,
+      "lon": 78.29541779
+    },
+    "Sohna": {
+      "lat": null,
+      "lon": null
+    },
+    "Nayandahalli": {
+      "lat": 12.94031906,
+      "lon": 77.52520752
+    },
+    "Egmore": {
+      "lat": 13.07322598,
+      "lon": 80.25784302
+    },
+    "Balanagar": {
+      "lat": 17.4747963,
+      "lon": 78.45014191
+    },
+    "Minjur": {
+      "lat": 13.3015604,
+      "lon": 80.21665192
+    },
+    "Sector 84 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Marine Lines": {
+      "lat": 18.94594574,
+      "lon": 72.82582855
+    },
+    "Mehdipatnam": {
+      "lat": 17.39163589,
+      "lon": 78.43780518
+    },
+    "Potheri": {
+      "lat": 12.82588863,
+      "lon": 80.03952026
+    },
+    "Kotturpuram": {
+      "lat": 13.02281094,
+      "lon": 80.24590302
+    },
+    "Saroor Nagar": {
+      "lat": 17.350632670000003,
+      "lon": 78.53275299
+    },
+    "Naroda": {
+      "lat": 23.06858635,
+      "lon": 72.65359497
+    },
+    "Bandra Kurla Complex": {
+      "lat": 19.06706429,
+      "lon": 72.85186768
+    },
+    "Dum Dum Cantonment": {
+      "lat": 22.63515472,
+      "lon": 88.42115784
+    },
+    "Thimmapur": {
+      "lat": 17.16949272,
+      "lon": 78.29099274
+    },
+    "Moosapet": {
+      "lat": 17.46779633,
+      "lon": 78.42527771
+    },
+    "Green Park Extension": {
+      "lat": 28.55970383,
+      "lon": 77.20386505
+    },
+    "Vandalur Kelambakkam Road": {
+      "lat": 12.85071564,
+      "lon": 80.14066315
+    },
+    "Belondakhar": {
+      "lat": 18.92637444,
+      "lon": 73.03093719
+    },
+    "Kamta Chinhut": {
+      "lat": 26.88130379,
+      "lon": 81.01335907
+    },
+    "Bakkas": {
+      "lat": 26.77209663,
+      "lon": 81.05604553
+    },
+    "Nallakunta": {
+      "lat": 17.39905739,
+      "lon": 78.50790405
+    },
+    "Nandivali Gaon": {
+      "lat": 19.21196365,
+      "lon": 73.12853241
+    },
+    "Dlf Phase 2": {
+      "lat": null,
+      "lon": null
+    },
+    "Model Town": {
+      "lat": 28.71108246,
+      "lon": 77.187294005
+    },
+    "Sector 49 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Lucknow Kanpur Highway": {
+      "lat": 26.85132027,
+      "lon": 80.91680145
+    },
+    "BTM Layout": {
+      "lat": 12.91657639,
+      "lon": 77.60942841
+    },
+    "Chikkalasandra": {
+      "lat": 12.91233635,
+      "lon": 77.54293823
+    },
+    "Besant Nagar": {
+      "lat": 12.99995518,
+      "lon": 80.26683807
+    },
+    "Habsiguda": {
+      "lat": 17.40844917,
+      "lon": 78.54507446
+    },
+    "Vichumbe": {
+      "lat": 18.98605347,
+      "lon": 73.13777161
+    },
+    "Andul": {
+      "lat": 22.58731461,
+      "lon": 88.23588562
+    },
+    "Bagaluru": {
+      "lat": 13.132864,
+      "lon": 77.66780853
+    },
+    "Osman Nagar": {
+      "lat": 17.441608425,
+      "lon": 78.28167725
+    },
+    "Malleswaram": {
+      "lat": 13.00730991,
+      "lon": 77.56815338
+    },
+    "Chowhati": {
+      "lat": 22.40437126,
+      "lon": 88.41282654
+    },
+    "Ranjanpada Uran Panvel Road": {
+      "lat": 18.92067719,
+      "lon": 73.019104
+    },
+    "Deva Road": {
+      "lat": 26.89678955,
+      "lon": 81.04558563
+    },
+    "Kolapakkam Vandalur": {
+      "lat": 12.87333679,
+      "lon": 80.11238098
+    },
+    "Sultanpur": {
+      "lat": 17.55550575,
+      "lon": 78.30870819
+    },
+    "Uthandi": {
+      "lat": 12.8675499,
+      "lon": 80.24504089
+    },
+    "Krishna Reddy Pet": {
+      "lat": 17.53848648,
+      "lon": 78.28970337
+    },
+    "Pakkam": {
+      "lat": 12.51223946,
+      "lon": 80.03533173
+    },
+    "Sector 70A Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "NRI Layout": {
+      "lat": 13.03159714,
+      "lon": 77.6800766
+    },
+    "Badangpet": {
+      "lat": 17.30119514,
+      "lon": 78.53058624
+    },
+    "Vikas Puri": {
+      "lat": 28.64002609,
+      "lon": 77.0684967
+    },
+    "JP Nagar Phase 3": {
+      "lat": 12.86082077,
+      "lon": 77.57030487
+    },
+    "Tragad": {
+      "lat": 23.12459946,
+      "lon": 72.5606308
+    },
+    "Ramohalli": {
+      "lat": 12.90564346,
+      "lon": 77.42297363
+    },
+    "RedHill": {
+      "lat": 13.20868397,
+      "lon": 80.17006683
+    },
+    "Sector 111 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Ottiyambakkam": {
+      "lat": 12.86334705,
+      "lon": 80.19720459
+    },
+    "Jodhpur Village": {
+      "lat": 23.016716,
+      "lon": 72.52102661
+    },
+    "Baghajatin": {
+      "lat": 22.48436737,
+      "lon": 88.37915802
+    },
+    "Trimalgherry": {
+      "lat": 17.47510719,
+      "lon": 78.50919342
+    },
+    "Sarjapur Road": {
+      "lat": 12.84849834,
+      "lon": 77.72590637
+    },
+    "Mylapore": {
+      "lat": 13.03509521,
+      "lon": 80.2666626
+    },
+    "Old Bowenpally": {
+      "lat": 17.47642517,
+      "lon": 78.48069763
+    },
+    "Sector 56 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Kanjurmarg East": {
+      "lat": 19.13225174,
+      "lon": 72.93518829
+    },
+    "Anagalapura Near Hennur Main Road": {
+      "lat": 13.05249119,
+      "lon": 77.67754364
+    },
+    "Iggalur": {
+      "lat": 12.78404331,
+      "lon": 77.70182037
+    },
+    "Tarnaka": {
+      "lat": 17.42927933,
+      "lon": 78.5373764
+    },
+    "Sector 4 Rohini": {
+      "lat": 28.71098518,
+      "lon": 77.09851074
+    },
+    "Jasola": {
+      "lat": 28.54251099,
+      "lon": 77.29434967
+    },
+    "Maduravoyal": {
+      "lat": 13.0637598,
+      "lon": 80.16077423
+    },
+    "Phool Bagan": {
+      "lat": 22.57103157,
+      "lon": 88.39827728
+    },
+    "Guindy": {
+      "lat": 13.002589225000001,
+      "lon": 80.21329498
+    },
+    "Kirti Nagar": {
+      "lat": 28.64817238,
+      "lon": 77.14144897
+    },
+    "Jaitpur": {
+      "lat": 28.4932766,
+      "lon": 77.33401489
+    },
+    "Kankurgachi": {
+      "lat": 22.57930756,
+      "lon": 88.39356995
+    },
+    "Kannathur Reddy Kuppam": {
+      "lat": 12.80631256,
+      "lon": 80.22171783
+    },
+    "Dilsukh Nagar": {
+      "lat": 17.36873245,
+      "lon": 78.52850342
+    },
+    "Palam Vihar": {
+      "lat": null,
+      "lon": null
+    },
+    "Tardeo": {
+      "lat": 18.96616173,
+      "lon": 72.810798645
+    },
+    "JP Nagar Phase 9": {
+      "lat": 12.87314987,
+      "lon": 77.56697083
+    },
+    "Polytechnic Chauraha": {
+      "lat": 26.87299156,
+      "lon": 80.99577332
+    },
+    "Bowenpally": {
+      "lat": 17.47469711,
+      "lon": 78.48318481
+    },
+    "ITPL": {
+      "lat": 12.98680305,
+      "lon": 77.71233368
+    },
+    "Sector 42 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Palavakkam": {
+      "lat": 12.96172047,
+      "lon": 80.25725555
+    },
+    "Mambakkam": {
+      "lat": 12.83850002,
+      "lon": 80.16970062
+    },
+    "Colaba": {
+      "lat": 18.91302872,
+      "lon": 72.82126998999999
+    },
+    "Chanakyapuri": {
+      "lat": 23.07801628,
+      "lon": 72.53334045
+    },
+    "Doddathoguru": {
+      "lat": 12.83934498,
+      "lon": 77.64720917
+    },
+    "Sector 63A Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Sector 72 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Jankipuram Extension": {
+      "lat": 26.94365692,
+      "lon": 80.94012451
+    },
+    "Sekkadu": {
+      "lat": 13.10294724,
+      "lon": 80.0943985
+    },
+    "Sector 109 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Gariahat": {
+      "lat": 22.51761246,
+      "lon": 88.36551666
+    },
+    "Okhla": {
+      "lat": 28.53135681,
+      "lon": 77.27716064
+    },
+    "Sector 60 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Dhapa": {
+      "lat": 22.56251335,
+      "lon": 88.43309021
+    },
+    "North Dumdum": {
+      "lat": 22.64927673,
+      "lon": 88.41446686
+    },
+    "Saligramam": {
+      "lat": 13.05460453,
+      "lon": 80.20061493
+    },
+    "Sector 57 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Narolgam": {
+      "lat": 22.95773697,
+      "lon": 72.5917244
+    },
+    "Taramatipet": {
+      "lat": 17.35610008,
+      "lon": 78.67816925
+    },
+    "Miyapur HMT Swarnapuri Colony": {
+      "lat": 17.51672173,
+      "lon": 78.34191132
+    },
+    "Mazgaon": {
+      "lat": 18.95751572,
+      "lon": 72.84280396
+    },
+    "Doddanekundi": {
+      "lat": 12.965660575000001,
+      "lon": 77.67755890000001
+    },
+    "Nahur East": {
+      "lat": 19.15777397,
+      "lon": 72.95135498
+    },
+    "Kanathur Reddikuppam": {
+      "lat": 12.84940815,
+      "lon": 80.23657227
+    },
+    "Malcha Marg": {
+      "lat": 28.60173035,
+      "lon": 77.18534088
+    },
+    "Gandipet": {
+      "lat": 17.3835392,
+      "lon": 78.32447815
+    },
+    "Mambakam": {
+      "lat": 12.82710838,
+      "lon": 80.16277313
+    },
+    "Diva": {
+      "lat": 19.18354416,
+      "lon": 73.04633331
+    },
+    "Frazer Town": {
+      "lat": 12.99715042,
+      "lon": 77.61425781
+    },
+    "Sector 112 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Greater Khanda": {
+      "lat": 19.00743675,
+      "lon": 73.10850525
+    },
+    "Alandur": {
+      "lat": 12.99686432,
+      "lon": 80.20037079
+    },
+    "Gujranwala Town": {
+      "lat": 28.70001602,
+      "lon": 77.19010162
+    },
+    "Sarde": {
+      "lat": 18.8490715,
+      "lon": 73.00953674
+    },
+    "bidrahalli": {
+      "lat": 13.06091309,
+      "lon": 77.7158432
+    },
+    "Mankhal": {
+      "lat": 17.20137215,
+      "lon": 78.46809387
+    },
+    "Royapettah": {
+      "lat": 13.05979824,
+      "lon": 80.26495361
+    },
+    "Chowk": {
+      "lat": 26.85943985,
+      "lon": 80.90142059
+    },
+    "Virugambakkam": {
+      "lat": 13.05279255,
+      "lon": 80.19313049
+    },
+    "Kalighat": {
+      "lat": 22.51781654,
+      "lon": 88.348350525
+    },
+    "Amberpet": {
+      "lat": 17.3998909,
+      "lon": 78.52194214
+    },
+    "Suchitra": {
+      "lat": 17.50553513,
+      "lon": 78.47247314500001
+    },
+    "Ulsoor": {
+      "lat": 12.97563171,
+      "lon": 77.62329865
+    },
+    "Sector 82 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Ellisbridge": {
+      "lat": 23.02420044,
+      "lon": 72.56054306
+    },
+    "Tiwariganj": {
+      "lat": 26.89133263,
+      "lon": 81.06468201
+    },
+    "Huskuru": {
+      "lat": 13.06303883,
+      "lon": 77.75609589
+    },
+    "Sheikh Sarai": {
+      "lat": 28.53747177,
+      "lon": 77.21471405
+    },
+    "Alair": {
+      "lat": 17.64331055,
+      "lon": 79.03694916
+    },
+    "Carmelaram": {
+      "lat": 12.897995,
+      "lon": 77.70595551
+    },
+    "Sakthi Nagar": {
+      "lat": 13.33168983,
+      "lon": 80.20105743
+    },
+    "Pallavan Nagar": {
+      "lat": 12.91978359,
+      "lon": 80.25112152
+    },
+    "Sector 76 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Acharapakkam": {
+      "lat": 12.40538406,
+      "lon": 79.80563354
+    },
+    "Sector 71 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Sai Baba Ashram": {
+      "lat": 13.01118088,
+      "lon": 77.75975037
+    },
+    "JP Nagar Phase 5": {
+      "lat": 12.901656625000001,
+      "lon": 77.58571625
+    },
+    "Peerzadiguda": {
+      "lat": 17.4076767,
+      "lon": 78.60251617
+    },
+    "Padappai": {
+      "lat": 12.88103962,
+      "lon": 80.02656555
+    },
+    "Aavalahalli": {
+      "lat": 13.03525352,
+      "lon": 77.73458862
+    },
+    "Sector 18A Dwarka": {
+      "lat": 28.58610916,
+      "lon": 77.02997589
+    },
+    "Yacharam Mandal": {
+      "lat": 17.38504028,
+      "lon": 78.48667145
+    },
+    "Munnekollal": {
+      "lat": 12.95152855,
+      "lon": 77.71124268
+    },
+    "Bongloor": {
+      "lat": 17.233893395000003,
+      "lon": 78.6003952
+    },
+    "Rohini Sector 9": {
+      "lat": 28.71484947,
+      "lon": 77.12371063
+    },
+    "Wangapalli": {
+      "lat": 17.57544518,
+      "lon": 78.98201752
+    },
+    "jankipuram vistar": {
+      "lat": 26.94214249,
+      "lon": 80.93854523
+    },
+    "Shyamnagar": {
+      "lat": 22.82228661,
+      "lon": 88.38525391
+    },
+    "Cooke Town": {
+      "lat": 13.00248432,
+      "lon": 77.62272644
+    },
+    "Khardah": {
+      "lat": 22.719534875,
+      "lon": 88.37134552
+    },
+    "Tilak Nagar": {
+      "lat": 28.6390686,
+      "lon": 77.08677673
+    },
+    "Diva Gaon": {
+      "lat": 19.18997192,
+      "lon": 73.0427475
+    },
+    "Ultadanga": {
+      "lat": 22.59320641,
+      "lon": 88.38838959
+    },
+    "Maduranthakam": {
+      "lat": 12.51021671,
+      "lon": 79.88493347
+    },
+    "New Balaji Nagar": {
+      "lat": 19.20903015,
+      "lon": 73.2028656
+    },
+    "K K Nagar": {
+      "lat": 13.04041767,
+      "lon": 80.20065308
+    },
+    "Om Nagar": {
+      "lat": 28.4949913,
+      "lon": 77.33592224
+    },
+    "Sector 68 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Hooghly Chinsurah": {
+      "lat": 22.89401436,
+      "lon": 88.383255
+    },
+    "Sunnambu Kolathur S Kolathur": {
+      "lat": 12.94871902,
+      "lon": 80.1982193
+    },
+    "Sanathal": {
+      "lat": 22.97578621,
+      "lon": 72.45833588
+    },
+    "JP Nagar Phase 8": {
+      "lat": 12.87245178,
+      "lon": 77.58085251
+    },
+    "Tiruporur Near Kelambakkam": {
+      "lat": 12.71437836,
+      "lon": 80.13955688
+    },
+    "Nager Bazar": {
+      "lat": 22.62979126,
+      "lon": 88.41208649
+    },
+    "Bannerghatta": {
+      "lat": 12.82683659,
+      "lon": 77.59402466
+    },
+    "Aurungzeb Road": {
+      "lat": 28.60279655,
+      "lon": 77.21968079
+    },
+    "West Mambalam": {
+      "lat": 13.03847599,
+      "lon": 80.22310638
+    },
+    "Mallapur": {
+      "lat": 17.44440651,
+      "lon": 78.57413864
+    },
+    "Canal Ring Road": {
+      "lat": 26.78114891,
+      "lon": 80.93825531
+    },
+    "Sheriguda": {
+      "lat": 17.4435997,
+      "lon": 78.25090027
+    },
+    "Kovalam": {
+      "lat": 12.78983879,
+      "lon": 80.24971771
+    },
+    "Kithaganur Colony": {
+      "lat": 13.032354835,
+      "lon": 77.69588852
+    },
+    "Dlf Phase 1": {
+      "lat": null,
+      "lon": null
+    },
+    "greater kailash Enclave 1": {
+      "lat": 28.52679062,
+      "lon": 77.24984741
+    },
+    "Jnana Ganga Nagar": {
+      "lat": 12.95626736,
+      "lon": 77.48946381
+    },
+    "Ponniammanmedu": {
+      "lat": 13.13389969,
+      "lon": 80.22519684
+    },
+    "Mansarover Garden": {
+      "lat": 28.64325905,
+      "lon": 77.13282776
+    },
+    "Hussainpur": {
+      "lat": 22.5035553,
+      "lon": 88.40609741
+    },
+    "Moinabad": {
+      "lat": 17.3284111,
+      "lon": 78.27433777
+    },
+    "Maheshtala": {
+      "lat": 22.493548394999998,
+      "lon": 88.21456146
+    },
+    "Girgaon": {
+      "lat": 18.95711136,
+      "lon": 72.8215332
+    },
+    "Junnasandra": {
+      "lat": 12.89659977,
+      "lon": 77.67819977
+    },
+    "KR Puram Old Madras Road": {
+      "lat": 13.02184772,
+      "lon": 77.7129364
+    },
+    "nagram road": {
+      "lat": 26.59882545,
+      "lon": 81.08036041
+    },
+    "SULTANPUR": {
+      "lat": 28.49676323,
+      "lon": 77.16267395
+    },
+    "tambaram east": {
+      "lat": 12.92082596,
+      "lon": 80.13063049
+    },
+    "Safdarjung Development Area": {
+      "lat": 28.55068588,
+      "lon": 77.20052338
+    },
+    "Hastsal": {
+      "lat": 28.62867928,
+      "lon": 77.05110168
+    },
+    "Amraiwadi": {
+      "lat": 22.99959946,
+      "lon": 72.6328125
+    },
+    "Jodhpur Park": {
+      "lat": 22.50587273,
+      "lon": 88.36333466
+    },
+    "Sector 107 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Vatva": {
+      "lat": 22.94981956,
+      "lon": 72.6149826
+    },
+    "Kushaiguda": {
+      "lat": 17.480830195000003,
+      "lon": 78.56967926
+    },
+    "Vinayakanagar": {
+      "lat": 12.7194252,
+      "lon": 77.7022934
+    },
+    "Gulbai Tekra": {
+      "lat": 23.02813339,
+      "lon": 72.55058289
+    },
+    "Chandlodia": {
+      "lat": 23.08753967,
+      "lon": 72.55047607
+    },
+    "Quthbullapur": {
+      "lat": 17.49703217,
+      "lon": 78.46282959
+    },
+    "Sector 61 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Beeramguda": {
+      "lat": 17.51846886,
+      "lon": 78.30384827
+    },
+    "Krishna Nagar": {
+      "lat": 28.64846611,
+      "lon": 77.29027557
+    },
+    "Sector 74 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Manimangalam": {
+      "lat": 12.91367626,
+      "lon": 80.02967834
+    },
+    "Sector 37C Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Malakpet": {
+      "lat": 17.37285042,
+      "lon": 78.49777985
+    },
+    "Ramesh Nagar": {
+      "lat": 28.64922142,
+      "lon": 77.13320923
+    },
+    "Nacharam": {
+      "lat": 17.43188286,
+      "lon": 78.5581665
+    },
+    "Ghodsar": {
+      "lat": 22.98392677,
+      "lon": 72.61023712
+    },
+    "Bidadi": {
+      "lat": 12.79216671,
+      "lon": 77.38170624
+    },
+    "Budigere": {
+      "lat": 13.1342802,
+      "lon": 77.74664307
+    },
+    "Yelachanayakanapura": {
+      "lat": 13.09663296,
+      "lon": 77.81077576
+    },
+    "Padmarao Nagar": {
+      "lat": 17.42312241,
+      "lon": 78.51181793
+    },
+    "Appa Junction": {
+      "lat": 17.34447289,
+      "lon": 78.36640167
+    },
+    "Kowkur": {
+      "lat": 17.53034592,
+      "lon": 78.53955841
+    },
+    "JP Nagar Phase 4": {
+      "lat": 12.90198994,
+      "lon": 77.59745026
+    },
+    "Sector 77 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "SMV Layout": {
+      "lat": 12.93643856,
+      "lon": 77.47516632
+    },
+    "Aashiyana": {
+      "lat": 26.79316711,
+      "lon": 80.91398621
+    },
+    "New Maninagar": {
+      "lat": 22.98350716,
+      "lon": 72.64185333
+    },
+    "Ganguly Bagan": {
+      "lat": 22.47999573,
+      "lon": 88.37252808
+    },
+    "Sector-7 Rohini": {
+      "lat": 28.70743752,
+      "lon": 77.11759949
+    },
+    "Sector 6 Rohini": {
+      "lat": 28.71189117,
+      "lon": 77.11112976
+    },
+    "Kamalgazi": {
+      "lat": 22.44946289,
+      "lon": 88.39569855
+    },
+    "Madurdaha Hussainpur": {
+      "lat": 22.51211166,
+      "lon": 88.4096756
+    },
+    "Sector 47 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Saphale": {
+      "lat": 19.57612991,
+      "lon": 72.82815552
+    },
+    "Netaji Nagar": {
+      "lat": 22.4796257,
+      "lon": 88.36142731
+    },
+    "Tambaram Sanatoruim": {
+      "lat": 12.93966293,
+      "lon": 80.13092804
+    },
+    "Dabri": {
+      "lat": 28.60993385,
+      "lon": 77.08944702
+    },
+    "Sector 8 Rohini": {
+      "lat": 28.70309067,
+      "lon": 77.12400818
+    },
+    "Sultanpur Village": {
+      "lat": 26.92687416,
+      "lon": 80.9397583
+    },
+    "Purba Putiary": {
+      "lat": 22.4677887,
+      "lon": 88.34406281
+    },
+    "Meerpet": {
+      "lat": 17.32300186,
+      "lon": 78.53153229
+    },
+    "Gomti Nagar Extention Road": {
+      "lat": 26.84455872,
+      "lon": 80.99732971
+    },
+    "Preet Vihar": {
+      "lat": 28.6364193,
+      "lon": 77.29275513
+    },
+    "Yelahanka New Town": {
+      "lat": 13.10387707,
+      "lon": 77.56974792
+    },
+    "Nagawara": {
+      "lat": 13.03855515,
+      "lon": 77.61613464
+    },
+    "Sarsuna": {
+      "lat": 22.48079872,
+      "lon": 88.28682709
+    },
+    "Cherlapalli": {
+      "lat": 17.46434784,
+      "lon": 78.57927704
+    },
+    "Nandikandi": {
+      "lat": 17.61258316,
+      "lon": 77.99377441
+    },
+    "Sushant Lok Phase 1": {
+      "lat": null,
+      "lon": null
+    },
+    "Kattigenahalli": {
+      "lat": 13.11876869,
+      "lon": 77.62862396
+    },
+    "Ville Parle West": {
+      "lat": 19.10568047,
+      "lon": 72.84142685
+    },
+    "Kandi": {
+      "lat": 17.58373642,
+      "lon": 78.10955048
+    },
+    "Guduvancherry": {
+      "lat": 12.93988895,
+      "lon": 80.17843628
+    },
+    "seegehalli": {
+      "lat": 13.01692009,
+      "lon": 77.71802521
+    },
+    "Doddaballapura": {
+      "lat": 13.2972374,
+      "lon": 77.55867767
+    },
+    "Melmaruvathur1": {
+      "lat": 12.43229961,
+      "lon": 79.82700348
+    },
+    "Rayasandra": {
+      "lat": 12.86634922,
+      "lon": 77.67036438
+    },
+    "Ramagondanahalli": {
+      "lat": 12.95431137,
+      "lon": 77.72090912
+    },
+    "Kadugodi Industrial Area": {
+      "lat": 12.99225426,
+      "lon": 77.75410461
+    },
+    "Najafgarh": {
+      "lat": 28.60752487,
+      "lon": 76.98127747
+    },
+    "Lal Bahadur Shastri Nagar": {
+      "lat": 12.85548973,
+      "lon": 77.56715393
+    },
+    "Thirumalashettyhally": {
+      "lat": 12.98464584,
+      "lon": 77.79146576
+    },
+    "Gundlapochampally": {
+      "lat": 17.56751156,
+      "lon": 78.47776794
+    },
+    "Juggaur": {
+      "lat": 26.87420082,
+      "lon": 81.07899475
+    },
+    "Paruthipattu Road": {
+      "lat": 13.08662605,
+      "lon": 80.11599731
+    },
+    "Odhav": {
+      "lat": 23.02254295,
+      "lon": 72.67332458
+    },
+    "Amruthahalli": {
+      "lat": 13.06692123,
+      "lon": 77.60258484
+    },
+    "Gagillapur": {
+      "lat": 17.61102867,
+      "lon": 78.38217926
+    },
+    "Aushapur": {
+      "lat": 17.46122169,
+      "lon": 78.7353363
+    },
+    "Duillya": {
+      "lat": 22.57867241,
+      "lon": 88.24331665
+    },
+    "Ghatlodia": {
+      "lat": 23.07518005,
+      "lon": 72.53452301
+    },
+    "mayur vihar phase 1": {
+      "lat": 28.60080338,
+      "lon": 77.28636932
+    },
+    "Karol Bagh": {
+      "lat": 28.65771103,
+      "lon": 77.19289398
+    },
+    "Bommenahalli": {
+      "lat": 13.08168697,
+      "lon": 77.73755646
+    },
+    "Rabale": {
+      "lat": 19.14357758,
+      "lon": 73.00984955
+    },
+    "Badarpur Border": {
+      "lat": 28.49321556,
+      "lon": 77.3030014
+    },
+    "Uran": {
+      "lat": 18.87594032,
+      "lon": 72.93328857
+    },
+    "Mahabalipuram": {
+      "lat": 12.6207571,
+      "lon": 80.19302368
+    },
+    "Gantiganahalli": {
+      "lat": 13.14097023,
+      "lon": 77.58222961
+    },
+    "Balapur": {
+      "lat": 17.30037117,
+      "lon": 78.50279999
+    },
+    "Sector 1 Dwarka": {
+      "lat": 28.5984993,
+      "lon": 77.07554626
+    },
+    "Pocharam Near Muthangi": {
+      "lat": 17.45818329,
+      "lon": 78.12248993
+    },
+    "Safilguda": {
+      "lat": 17.46356201,
+      "lon": 78.54077148
+    },
+    "Ansal API Lucknow": {
+      "lat": 26.78138542,
+      "lon": 80.99332428
+    },
+    "Kada Agrahara": {
+      "lat": 12.864488600000001,
+      "lon": 77.76899719
+    },
+    "Chikka Tirupathi": {
+      "lat": 12.89440632,
+      "lon": 77.86182404
+    },
+    "R T  Nagar": {
+      "lat": 13.02357864,
+      "lon": 77.59667206
+    },
+    "Mankundu": {
+      "lat": 22.847527505000002,
+      "lon": 88.34458923
+    },
+    "Husainganj": {
+      "lat": 26.8465004,
+      "lon": 80.94670105
+    },
+    "IIM Road": {
+      "lat": 26.93074989,
+      "lon": 80.92569733
+    },
+    "South City": {
+      "lat": 26.760642054999998,
+      "lon": 80.92002106
+    },
+    "Old Alwal": {
+      "lat": 17.50680923,
+      "lon": 78.5014801
+    },
+    "Umroli": {
+      "lat": 19.75469208,
+      "lon": 72.75984955
+    },
+    "Thirukkazhukundram": {
+      "lat": 12.60828495,
+      "lon": 80.06466675
+    },
+    "Shahapur": {
+      "lat": 19.45267677,
+      "lon": 73.32067108
+    },
+    "Tagore Park": {
+      "lat": 22.52231979,
+      "lon": 88.39443207
+    },
+    "Hosur Main Road": {
+      "lat": 12.89012527,
+      "lon": 77.63890839
+    },
+    "Okhla Village": {
+      "lat": 28.56027985,
+      "lon": 77.29132843
+    },
+    "Sector 28 Dwarka": {
+      "lat": 28.54460526,
+      "lon": 77.03501892
+    },
+    "Babu Banarasi Das National Institute of Technology Management BBD": {
+      "lat": 26.88768768,
+      "lon": 81.05718231
+    },
+    "Warangal Highway Aler": {
+      "lat": 17.64536476,
+      "lon": 79.04772949
+    },
+    "Sannatammanahalli": {
+      "lat": 13.04827595,
+      "lon": 77.76364899
+    },
+    "Govindpuri Extension": {
+      "lat": 28.53482056,
+      "lon": 77.25739288
+    },
+    "Kudlu Gate": {
+      "lat": 12.89098358,
+      "lon": 77.64000702
+    },
+    "Mohibullapur": {
+      "lat": 26.90628242,
+      "lon": 80.93860626
+    },
+    "Mudichur": {
+      "lat": 12.91081619,
+      "lon": 80.07267761
+    },
+    "Gadia": {
+      "lat": 26.90896416,
+      "lon": 81.13523102
+    },
+    "Mundka": {
+      "lat": 28.68301964,
+      "lon": 77.02339935
+    },
+    "Godhavi": {
+      "lat": 23.02314949,
+      "lon": 72.40879822
+    },
+    "Suraram": {
+      "lat": 17.54376411,
+      "lon": 78.43816376
+    },
+    "Ramachandrapuram": {
+      "lat": 17.51626778,
+      "lon": 78.29739380000001
+    },
+    "Nellikuppam": {
+      "lat": 12.75383854,
+      "lon": 80.10826111
+    },
+    "Mandakini Enclave": {
+      "lat": 28.63530922,
+      "lon": 77.22496033
+    },
+    "Kudasan": {
+      "lat": 23.17518806,
+      "lon": 72.63266754
+    },
+    "J Nagar": {
+      "lat": 12.88909817,
+      "lon": 80.24655151
+    },
+    "Mahanagar": {
+      "lat": 26.88051033,
+      "lon": 80.95671082
+    },
+    "Dakshin Gobindopur": {
+      "lat": 22.38721848,
+      "lon": 88.42152405
+    },
+    "Rancharda": {
+      "lat": 23.06866074,
+      "lon": 72.44116211
+    },
+    "Sector 67A Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Anand Vihar": {
+      "lat": 28.65214539,
+      "lon": 77.30855942
+    },
+    "Dlf Phase 4": {
+      "lat": null,
+      "lon": null
+    },
+    "Khajaguda Nanakramguda Road": {
+      "lat": 17.41462517,
+      "lon": 78.36221313
+    },
+    "Nemilicheri": {
+      "lat": 13.11497211,
+      "lon": 80.04950714
+    },
+    "Appa Junction Peerancheru": {
+      "lat": 17.35681534,
+      "lon": 78.37140656
+    },
+    "Ulhasnagar": {
+      "lat": 19.24324226,
+      "lon": 73.16555786
+    },
+    "Abbigere": {
+      "lat": 12.89613438,
+      "lon": 77.64878845
+    },
+    "Paschim Barisha": {
+      "lat": 22.47513962,
+      "lon": 88.30656433
+    },
+    "matunga east": {
+      "lat": 19.02869606,
+      "lon": 72.85298157
+    },
+    "Pragathi Nagar": {
+      "lat": 17.39300728,
+      "lon": 78.54232025
+    },
+    "Badarpur Village": {
+      "lat": 28.50360489,
+      "lon": 77.30271149
+    },
+    "Bangur avenue": {
+      "lat": 22.60772705,
+      "lon": 88.40553284
+    },
+    "Amtala": {
+      "lat": 22.36686325,
+      "lon": 88.277111055
+    },
+    "Chandannagar": {
+      "lat": 22.86082649,
+      "lon": 88.36447906
+    },
+    "Shanti Park Dwarka": {
+      "lat": 28.61820602,
+      "lon": 77.03482819
+    },
+    "Isanpur": {
+      "lat": 22.97825813,
+      "lon": 72.60022736
+    },
+    "Madanpur Khadar": {
+      "lat": 28.5299778,
+      "lon": 77.31336975
+    },
+    "Tughlakabad": {
+      "lat": 28.50488472,
+      "lon": 77.27394104
+    },
+    "Action Area I Newtown": {
+      "lat": 22.57976913,
+      "lon": 88.46218872
+    },
+    "Vangani": {
+      "lat": 19.09329033,
+      "lon": 73.29938507
+    },
+    "Daliganj": {
+      "lat": 26.87279892,
+      "lon": 80.92759705
+    },
+    "Huseria": {
+      "lat": 26.84479713,
+      "lon": 81.01079559
+    },
+    "Bapunagar": {
+      "lat": 23.03869629,
+      "lon": 72.63075256
+    },
+    "Sector 22 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Sector 63 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Jaitpur Extension": {
+      "lat": 28.50506783,
+      "lon": 77.33099365
+    },
+    "Birati": {
+      "lat": 22.66736603,
+      "lon": 88.4253006
+    },
+    "Indra Nagar": {
+      "lat": 26.53258896,
+      "lon": 80.48000336
+    },
+    "Thiruneermalai": {
+      "lat": 12.988993165,
+      "lon": 80.114089965
+    },
+    "Cheemasandra": {
+      "lat": 13.05481529,
+      "lon": 77.72612
+    },
+    "Kistareddypet": {
+      "lat": 17.5444355,
+      "lon": 78.29417419
+    },
+    "Mallathahalli": {
+      "lat": 12.96254253,
+      "lon": 77.49752045
+    },
+    "Sector 91 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Mumbra": {
+      "lat": 19.16955376,
+      "lon": 73.02279663
+    },
+    "Mithapur Extension": {
+      "lat": 28.48973083,
+      "lon": 77.32264709
+    },
+    "Anjanapura": {
+      "lat": 12.85733604,
+      "lon": 77.55638885
+    },
+    "Sector 110 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Erragadda": {
+      "lat": 17.45636177,
+      "lon": 78.42835236
+    },
+    "Anora Kala": {
+      "lat": 26.89809227,
+      "lon": 81.08610535
+    },
+    "Civil Lines": {
+      "lat": 26.85217476,
+      "lon": 80.95156097
+    },
+    "Gomati Nagar Vistaar": {
+      "lat": 26.84962082,
+      "lon": 81.00721741
+    },
+    "Sector 69 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Wadala East": {
+      "lat": 19.02526665,
+      "lon": 72.87575531
+    },
+    "Somajiguda": {
+      "lat": 17.42346764,
+      "lon": 78.45863342
+    },
+    "Adikmet": {
+      "lat": 17.409139635000002,
+      "lon": 78.51420212
+    },
+    "Lakdikapul": {
+      "lat": 17.39889717,
+      "lon": 78.46316528
+    },
+    "Adarsh Nagar": {
+      "lat": 28.71925926,
+      "lon": 77.17358398
+    },
+    "Kaushambi": {
+      "lat": 28.64315033,
+      "lon": 77.32295227
+    },
+    "Kundanpally": {
+      "lat": 17.49908829,
+      "lon": 78.62900543
+    },
+    "Saidapet": {
+      "lat": 13.02083111,
+      "lon": 80.22264099
+    },
+    "Kalli Pashchim": {
+      "lat": 26.73090363,
+      "lon": 80.94763184
+    },
+    "Juhu Scheme": {
+      "lat": 19.10780334,
+      "lon": 72.82821655
+    },
+    "Padmanabha Nagar": {
+      "lat": 12.91778374,
+      "lon": 77.55523682
+    },
+    "Sector 99 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Bavla": {
+      "lat": 22.82600784,
+      "lon": 72.29611969
+    },
+    "Babarpur": {
+      "lat": 28.68506432,
+      "lon": 77.2842865
+    },
+    "Moula Ali": {
+      "lat": 17.46263695,
+      "lon": 78.56329345500001
+    },
+    "Sector 28 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Dasanapura": {
+      "lat": 13.07214928,
+      "lon": 77.44555664
+    },
+    "Vibhuti Khand": {
+      "lat": 26.86618042,
+      "lon": 81.00643921
+    },
+    "Sir M V Nagar": {
+      "lat": 13.01556492,
+      "lon": 77.67729187
+    },
+    "Veppampatttu": {
+      "lat": 13.13830471,
+      "lon": 80.00567627
+    },
+    "R.K. Hegde Nagar": {
+      "lat": 13.07009602,
+      "lon": 77.630588535
+    },
+    "Kudlu": {
+      "lat": 12.88821316,
+      "lon": 77.64776611
+    },
+    "Oragadam Village Ambattur Talu": {
+      "lat": 13.13445854,
+      "lon": 80.1516571
+    },
+    "Lucknow Faizabad Road": {
+      "lat": 26.87897682,
+      "lon": 81.03556824
+    },
+    "Pothur": {
+      "lat": 13.16030884,
+      "lon": 80.1491394
+    },
+    "Iyyapa Nagar": {
+      "lat": 12.8059206,
+      "lon": 80.07442474
+    },
+    "Warangal highway": {
+      "lat": 17.71878052,
+      "lon": 79.16278076
+    },
+    "Arakere": {
+      "lat": 12.88484859,
+      "lon": 77.59771729
+    },
+    "Annanagar West": {
+      "lat": 13.08292484,
+      "lon": 80.19381714
+    },
+    "Lake Gardens": {
+      "lat": 22.50548172,
+      "lon": 88.35598755
+    },
+    "Rattinamangalam": {
+      "lat": 12.84808254,
+      "lon": 80.134700775
+    },
+    "byatarayanapura": {
+      "lat": 13.06234169,
+      "lon": 77.5871048
+    },
+    "Bollarum": {
+      "lat": 17.52176094,
+      "lon": 78.51096344
+    },
+    "Dunlop": {
+      "lat": 22.65193367,
+      "lon": 88.37937164
+    },
+    "Ganga Ganj Road": {
+      "lat": 26.62240791,
+      "lon": 81.14762878
+    },
+    "Sector 50 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Saidabad": {
+      "lat": 17.35736084,
+      "lon": 78.51197052
+    },
+    "Razapur Khurd": {
+      "lat": 28.63355827,
+      "lon": 77.03561401
+    },
+    "khargapur": {
+      "lat": 26.84343529,
+      "lon": 81.02248383
+    },
+    "Napeansea Road": {
+      "lat": 18.94462967,
+      "lon": 72.79460144
+    },
+    "Neredmet": {
+      "lat": 17.469244,
+      "lon": 78.53286743
+    },
+    "Harohalli": {
+      "lat": 13.13405704,
+      "lon": 77.58222961
+    },
+    "Neeti Bagh": {
+      "lat": 28.5592308,
+      "lon": 77.21634674
+    },
+    "Ullagaram": {
+      "lat": 12.945287705,
+      "lon": 80.18430710000001
+    },
+    "Camp Road": {
+      "lat": 12.91193008,
+      "lon": 80.13864899
+    },
+    "MATUNGA WEST": {
+      "lat": 19.02820587,
+      "lon": 72.84375763
+    },
+    "Sector-17 Rohini": {
+      "lat": 28.74168015,
+      "lon": 77.11260223
+    },
+    "Dlf Phase 3": {
+      "lat": null,
+      "lon": null
+    },
+    "Tuglak Road": {
+      "lat": 28.59545326,
+      "lon": 77.21033478
+    },
+    "Dargajogihalli": {
+      "lat": 13.29683018,
+      "lon": 77.53060913
+    },
+    "Peddapur": {
+      "lat": 17.6046257,
+      "lon": 78.01940155
+    },
+    "Bally": {
+      "lat": 22.65440178,
+      "lon": 88.32918549
+    },
+    "Venkatamangalam": {
+      "lat": 12.86537361,
+      "lon": 80.16082764
+    },
+    "Naigaon West": {
+      "lat": 19.11169052,
+      "lon": 72.92162323
+    },
+    "Jamia Nagar Batla House": {
+      "lat": 28.56919479,
+      "lon": 77.28864288
+    },
+    "Gurukul": {
+      "lat": 23.04461861,
+      "lon": 72.52792358
+    },
+    "Kammmanhalli": {
+      "lat": 13.01694679,
+      "lon": 77.63721466
+    },
+    "Sanjay Nagar": {
+      "lat": 13.03646374,
+      "lon": 77.57675934
+    },
+    "Lucknow Road": {
+      "lat": 26.75211143,
+      "lon": 80.96897125
+    },
+    "Bhawanipur": {
+      "lat": 22.53280449,
+      "lon": 88.34599304
+    },
+    "Mithapur": {
+      "lat": 28.49338722,
+      "lon": 77.32409668
+    },
+    "Egattur": {
+      "lat": 12.83745193,
+      "lon": 80.23271179
+    },
+    "Madiyava": {
+      "lat": 26.93295479,
+      "lon": 80.91077423
+    },
+    "Gwal Pahari": {
+      "lat": null,
+      "lon": null
+    },
+    "Subhash Nagar": {
+      "lat": 28.63766098,
+      "lon": 77.11206818
+    },
+    "Nagavara": {
+      "lat": 13.041752815,
+      "lon": 77.61470795
+    },
+    "Kaggalipura": {
+      "lat": 12.80344868,
+      "lon": 77.50644684
+    },
+    "Bijnor": {
+      "lat": 26.72901917,
+      "lon": 80.88330841
+    },
+    "Sola Village": {
+      "lat": 23.08569336,
+      "lon": 72.51345825
+    },
+    "Muttukadu": {
+      "lat": 12.8247776,
+      "lon": 80.24317932
+    },
+    "Bhowanipore": {
+      "lat": 22.53378105,
+      "lon": 88.34594727
+    },
+    "Bagiamau": {
+      "lat": 26.79648399,
+      "lon": 81.0018158
+    },
+    "Dilshad Garden": {
+      "lat": 28.68589211,
+      "lon": 77.31620025500001
+    },
+    "Faizabad Satrikh Road": {
+      "lat": 26.87407875,
+      "lon": 81.03675079
+    },
+    "Tigri Colony": {
+      "lat": 28.51196098,
+      "lon": 77.23653412
+    },
+    "Tekhand Okhla Phase I": {
+      "lat": 28.52171898,
+      "lon": 77.28720856
+    },
+    "Chitkul": {
+      "lat": 17.56061172,
+      "lon": 78.21768188
+    },
+    "JP Nagar Phase 1": {
+      "lat": 12.910177234999999,
+      "lon": 77.57624054
+    },
+    "Dholera": {
+      "lat": 22.278245925,
+      "lon": 72.210990905
+    },
+    "Rameshwaram Banda": {
+      "lat": 17.56163406,
+      "lon": 78.28174591
+    },
+    "Sector 43 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "Vasanth Nagar": {
+      "lat": 12.99073267,
+      "lon": 77.5904541
+    },
+    "Bannerghatta Road Jigani": {
+      "lat": 12.78033543,
+      "lon": 77.63642883
+    },
+    "Kachiguda": {
+      "lat": 17.39185143,
+      "lon": 78.496974945
+    },
+    "Harshaguda": {
+      "lat": 17.18683815,
+      "lon": 78.43789673
+    },
+    "Jangpura": {
+      "lat": 28.58156013,
+      "lon": 77.24850464
+    },
+    "Pochampally": {
+      "lat": 17.31613922,
+      "lon": 78.74391937
+    },
+    "Chengicherla": {
+      "lat": 17.44206429,
+      "lon": 78.60445404
+    },
+    "Panihati": {
+      "lat": 22.69734955,
+      "lon": 88.37666321
+    },
+    "Cholambedu": {
+      "lat": 13.11845016,
+      "lon": 80.12462616
+    },
+    "Nava Vadaj": {
+      "lat": 23.06591034,
+      "lon": 72.564136505
+    },
+    "TC Palya Road": {
+      "lat": 13.02139378,
+      "lon": 77.71705627
+    },
+    "Asangaon": {
+      "lat": 19.43373299,
+      "lon": 73.3032074
+    },
+    "Sector 14 Dwarka": {
+      "lat": 28.60216141,
+      "lon": 77.02814484
+    },
+    "Rasapunja": {
+      "lat": 22.42924309,
+      "lon": 88.26277161
+    },
+    "Uttam Nagar west": {
+      "lat": 28.62127113,
+      "lon": 77.06132507
+    },
+    "Saroornagar": {
+      "lat": 17.35333252,
+      "lon": 78.53149414
+    },
+    "Sri Nagar Colony": {
+      "lat": 17.4289484,
+      "lon": 78.43881226
+    },
+    "Govandi": {
+      "lat": 19.052806855,
+      "lon": 72.91756439
+    },
+    "Malhaur Station Road": {
+      "lat": 26.87094879,
+      "lon": 81.03190613
+    },
+    "Pancha Sayar": {
+      "lat": 22.47613335,
+      "lon": 88.40364075
+    },
+    "judicial layout": {
+      "lat": 13.07783985,
+      "lon": 77.58698273
+    },
+    "Khirki Extension": {
+      "lat": 28.53256607,
+      "lon": 77.21789551
+    },
+    "Shahibaug": {
+      "lat": 23.05555344,
+      "lon": 72.5941925
+    },
+    "New Garia": {
+      "lat": 22.47053719,
+      "lon": 88.39500427
+    },
+    "Malabar Hill": {
+      "lat": 18.95428085,
+      "lon": 72.8026123
+    },
+    "KPC Layout": {
+      "lat": 12.90861225,
+      "lon": 77.678539275
+    },
+    "East Marredpally": {
+      "lat": 17.44379425,
+      "lon": 78.51073456
+    },
+    "Patparganj": {
+      "lat": 28.62396431,
+      "lon": 77.30012512
+    },
+    "Dankuni": {
+      "lat": 22.6916008,
+      "lon": 88.33599854
+    },
+    "Kothaguda": {
+      "lat": 17.4650135,
+      "lon": 78.37701416
+    },
+    "Neb Sarai": {
+      "lat": 28.50135422,
+      "lon": 77.20719147
+    },
+    "Balaji Nagar": {
+      "lat": 13.19861603,
+      "lon": 80.18118286
+    },
+    "Neknampur": {
+      "lat": 17.39166069,
+      "lon": 78.37497711
+    },
+    "K C Krishna Reddy Layout": {
+      "lat": 13.03958035,
+      "lon": 77.69592285
+    },
+    "Shadipur": {
+      "lat": 28.65413666,
+      "lon": 77.15267944
+    },
+    "Shibpur": {
+      "lat": 22.57158089,
+      "lon": 88.31390381
+    },
+    "Tiruvottiyur": {
+      "lat": 13.16472244,
+      "lon": 80.297294615
+    },
+    "East Patel Nagar": {
+      "lat": 28.63008308,
+      "lon": 77.1733017
+    },
+    "Sanjaynagar": {
+      "lat": 13.03330898,
+      "lon": 77.57447052
+    },
+    "Chettipunyam": {
+      "lat": 12.73920727,
+      "lon": 79.98631287
+    },
+    "Lakdaram": {
+      "lat": 17.57879257,
+      "lon": 78.21055603
+    },
+    "Shahibuag": {
+      "lat": 23.05682564,
+      "lon": 72.59356689
+    },
+    "Rohinjan": {
+      "lat": 19.08660126,
+      "lon": 73.07303619
+    },
+    "Malibu Town": {
+      "lat": null,
+      "lon": null
+    },
+    "Shivaji Nagar": {
+      "lat": 12.99475288,
+      "lon": 77.60385895
+    },
+    "Pailan": {
+      "lat": 22.43100929,
+      "lon": 88.30554962
+    },
+    "ChandapuraAnekal Road": {
+      "lat": 12.79727459,
+      "lon": 77.70639038
+    },
+    "Hemmigepura": {
+      "lat": 12.88908958,
+      "lon": 77.49251556
+    },
+    "Manali": {
+      "lat": 13.17455006,
+      "lon": 80.26049805
+    },
+    "Teynampet": {
+      "lat": 13.04145622,
+      "lon": 80.25201416
+    },
+    "Jai Suryapatnam": {
+      "lat": 17.28028488,
+      "lon": 78.55414581
+    },
+    "Balagere": {
+      "lat": 12.93835163,
+      "lon": 77.72607422
+    },
+    "Barisha": {
+      "lat": 22.48529434,
+      "lon": 88.32065582
+    },
+    "Amethiasalempur": {
+      "lat": 26.88861275,
+      "lon": 80.8602829
+    },
+    "South City 1": {
+      "lat": null,
+      "lon": null
+    },
+    "Vengadamangalam": {
+      "lat": 12.8306303,
+      "lon": 80.14107513
+    },
+    "Kumaran Nagar": {
+      "lat": 13.12029362,
+      "lon": 79.96668243
+    },
+    "financial District": {
+      "lat": 17.41079712,
+      "lon": 78.34155273
+    },
+    "Changodar": {
+      "lat": 22.920032505000002,
+      "lon": 72.43939209
+    },
+    "Batla House Jamia Nagar": {
+      "lat": 28.56919479,
+      "lon": 77.28864288
+    },
+    "Naubasta Kala": {
+      "lat": 26.90705109,
+      "lon": 81.04056549
+    },
+    "Chinthal": {
+      "lat": 17.49804688,
+      "lon": 78.44956207
+    },
+    "Manoharabad": {
+      "lat": 17.76675224,
+      "lon": 78.4679718
+    },
+    "Manali New Town": {
+      "lat": 13.19328308,
+      "lon": 80.27079773
+    },
+    "Cheeriyal": {
+      "lat": 17.52974129,
+      "lon": 78.65709686
+    },
+    "Bakhshi Ka Talab": {
+      "lat": 26.93963051,
+      "lon": 80.96302032
+    },
+    "Thoraipakkam": {
+      "lat": 12.938779355000001,
+      "lon": 80.236450195
+    },
+    "hebbal kempapura": {
+      "lat": 13.04896164,
+      "lon": 77.59541321
+    },
+    "Eldeco II": {
+      "lat": 26.76396751,
+      "lon": 80.94226074
+    },
+    "Padi": {
+      "lat": 13.09990311,
+      "lon": 80.18904114
+    },
+    "Neel Matha": {
+      "lat": 26.78995514,
+      "lon": 80.9693222
+    },
+    "Sewak Park": {
+      "lat": 28.61663628,
+      "lon": 77.03444672
+    },
+    "Sector 58 Gurgaon": {
+      "lat": null,
+      "lon": null
+    },
+    "ECIL": {
+      "lat": 17.46396255,
+      "lon": 78.57885742
+    },
+    "Periyapalayam": {
+      "lat": 13.29036713,
+      "lon": 80.06938934
+    },
+    "Vrindavan Road": {
+      "lat": 28.59925652,
+      "lon": 77.0786438
+    },
+    "Ramapuram": {
+      "lat": 13.029420375,
+      "lon": 80.17608261000001
+    },
+    "Thiruvidandhai": {
+      "lat": 12.78794861,
+      "lon": 80.24628448
+    },
+    "Mazagaon": {
+      "lat": 18.96768761,
+      "lon": 72.83726501
+    },
+    "Kanchipuram": {
+      "lat": 12.82813072,
+      "lon": 79.69367218
+    },
+    "2844 Sultanpur Lucknow Road": {
+      "lat": 26.82004547,
+      "lon": 80.96907806
+    },
+    "Bidaraguppe": {
+      "lat": 12.80422497,
+      "lon": 77.7926712
+    },
+    "Nandambakkam": {
+      "lat": 13.01542854,
+      "lon": 80.188243865
+    },
+    "Rajpur": {
+      "lat": 22.411077499999998,
+      "lon": 88.402965545
+    },
+    "Kavadiguda": {
+      "lat": 17.41403008,
+      "lon": 78.491436005
+    },
+    "Sathnur Village": {
+      "lat": 13.13055134,
+      "lon": 77.63604736
+    },
+    "Masab Tank": {
+      "lat": 17.39990234,
+      "lon": 78.44756317
+    },
+    "Villivakkam": {
+      "lat": 13.10773373,
+      "lon": 80.20472717
+    },
+    "Hridaypur": {
+      "lat": 22.70269585,
+      "lon": 88.4697876
+    },
+    "Triplicane": {
+      "lat": 13.05825043,
+      "lon": 80.27415466
+    },
+    "Gowrivakkam": {
+      "lat": 12.92073345,
+      "lon": 80.15630341
+    },
+    "Tughlaqabad Village": {
+      "lat": 28.51464844,
+      "lon": 77.26854706
+    },
+    "Nirnay Nagar": {
+      "lat": 23.06927872,
+      "lon": 72.55326843
+    },
+    "Binnipete": {
+      "lat": 12.97544098,
+      "lon": 77.56039429
+    },
+    "Kothanur": {
+      "lat": 13.05664635,
+      "lon": 77.642898555
+    },
+    "Thol": {
+      "lat": 23.13171959,
+      "lon": 72.3741684
+    },
+    "Narayanaghatta": {
+      "lat": 12.84274292,
+      "lon": 77.72820282
+    },
+    "Perungavur": {
+      "lat": 13.1926384,
+      "lon": 80.22142029
+    },
+    "khadakpada": {
+      "lat": 19.25329018,
+      "lon": 73.13663483
+    },
+    "Adugodi": {
+      "lat": 12.93865299,
+      "lon": 77.60951996
+    },
+    "Zaheerabad": {
+      "lat": 17.67471123,
+      "lon": 77.61537933
+    },
+    "Thandalam": {
+      "lat": 12.99422264,
+      "lon": 80.11314392
+    },
+    "Kartik Nagar": {
+      "lat": 12.973323345,
+      "lon": 77.68920898
+    },
+    "Sector 17 Dwarka": {
+      "lat": 28.5936985,
+      "lon": 77.02737427
+    },
+    "Medavakkam Mambakkam Main Road": {
+      "lat": 12.90501881,
+      "lon": 80.18802643
+    },
+    "Sealdah": {
+      "lat": 22.57155037,
+      "lon": 88.37324524
+    },
+    "Adhanur": {
+      "lat": 12.86112309,
+      "lon": 80.05619049
+    },
+    "Jaitpur Extension Part II Khadda Colony": {
+      "lat": 28.51092148,
+      "lon": 77.3370285
+    },
+    "Tanki Road": {
+      "lat": 28.50027275,
+      "lon": 77.32405853
+    },
+    "Sunguvachatram": {
+      "lat": 13.06042004,
+      "lon": 80.24958038
+    },
+    "Kodungaiyur West": {
+      "lat": 13.13803673,
+      "lon": 80.24684906
+    },
+    "Rampura": {
+      "lat": 13.0528059,
+      "lon": 77.69120789
+    },
+    "Dommasandra Village": {
+      "lat": 12.87915611,
+      "lon": 77.75057983
+    },
+    "Veerapuram": {
+      "lat": 13.1834631,
+      "lon": 80.08255005
+    },
+    "Kodihalli on Old Airport Road": {
+      "lat": 12.96045589,
+      "lon": 77.64782333
+    },
+    "Kondakal": {
+      "lat": 17.46589279,
+      "lon": 78.19696045
+    },
+    "Inderpuri": {
+      "lat": 28.63199997,
+      "lon": 77.14509583
+    }
+  },
+  "global_coordinate_medians": {
+    "Latitude": 19.1383934,
+    "Longitude": 77.56486511
+  },
+  "cities": [
+    "Ahmedabad",
+    "Bangalore",
+    "Chennai",
+    "Delhi",
+    "Gurgaon",
+    "Hyderabad",
+    "Kolkata",
+    "Kolkata Central",
+    "Kolkata East",
+    "Kolkata North",
+    "Kolkata South",
+    "Kolkata West",
+    "Lucknow",
+    "Mumbai"
+  ],
+  "valid_location_count": 1294,
+  "city_count": 14
+}

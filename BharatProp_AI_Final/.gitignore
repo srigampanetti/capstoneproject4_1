@@ -1,0 +1,56 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & editor settings
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Large local backups & phase checkpoints (keep locally, exclude from GitHub deploy repo)
+backup_before_redesign/
+checkpoints/
+
+# Raw, staging & large intermediate datasets
+data/raw/
+data/staging/
+data/processed/master_properties.csv
+data/processed/makaan_cleaned.csv
+data/processed/master_properties_deduplicated.csv
+data/processed/master_properties_clean.csv
+data/processed/master_properties_price_clean.csv
+data/processed/master_properties_area_clean.csv
+data/processed/master_properties_categorical_clean.csv
+data/processed/master_properties_clean_final.csv
+data/processed/baseline_features.csv
+data/processed/baseline_features_imputed.csv
+data/processed/master_properties_ml_ready.csv
+data/phase3b_v1/*.csv
+
+# Legacy large model bundles (>200 MB RF artifacts exceed GitHub 100 MB file limit)
+models/rf_baseline_bundle.joblib
+models/lightgbm_baseline_bundle.joblib
+models/lightgbm_tuned_bundle.joblib
+models/phase3b_v1/rf_baseline_bundle.joblib
+models/phase3b_v1/lightgbm_baseline_bundle.joblib
+
+# Temporary research scratch files
+extracted_paper_*.txt
+paper_copy.pdf
+paper_data.txt
+*.log

@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-12-22T13:09:54.223600",
+  "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "pandas": "2.3.3",
+  "numpy": "2.0.2",
+  "joblib": "1.5.3"
+}

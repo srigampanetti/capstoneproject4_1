@@ -1,0 +1,11 @@
+{
+  "plots": [
+    "01_actual_vs_predicted.html",
+    "02_residual_distribution.html",
+    "03_model_performance_comparison.html",
+    "04_error_by_city.html",
+    "05_error_by_price_band.html",
+    "06_feature_importance.html",
+    "07_before_vs_after_leakage.html"
+  ]
+}

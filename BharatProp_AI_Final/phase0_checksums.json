@@ -1,0 +1,146 @@
+{
+  "models/lightgbm_baseline_bundle.joblib": {
+    "size_bytes": 1569787,
+    "sha256": "27d8471d502806841b14bd1a0ed2106dac4ad20d50ef59b3e29ea6561b13c14c"
+  },
+  "models/lightgbm_tuned_bundle.joblib": {
+    "size_bytes": 38037357,
+    "sha256": "9f94d61a827aafbb9a8ca4b6f0428f8495907079c00c51514bc1ab18a7962b8a"
+  },
+  "models/rf_baseline_bundle.joblib": {
+    "size_bytes": 248676193,
+    "sha256": "031bce0e8cdab303cef8e71958ef921f5361e54ca34e929ab259af1a6ca930ac"
+  },
+  "data/processed/baseline_features.csv": {
+    "size_bytes": 35885940,
+    "sha256": "50703c81fc9d9268a47532b70ef65b6a430e9cb82f6d6a61b72d34855ed2bf67"
+  },
+  "data/processed/baseline_features_imputed.csv": {
+    "size_bytes": 37597623,
+    "sha256": "23a6b43c8833a3f99a92b9845f8ed64aec77bb1e0c066e05eb66a13dec9136cc"
+  },
+  "data/processed/featured_properties_sample.csv": {
+    "size_bytes": 125181,
+    "sha256": "46ca7308480e8e6e164f948750fee4837a69cbab5f792403734dcc88ecd80fee"
+  },
+  "data/processed/master_properties.csv": {
+    "size_bytes": 64073765,
+    "sha256": "1c32e9bf4568adb773eb5730d523e0062445669bfec9e27261763885b02073bf"
+  },
+  "data/processed/master_properties_area_clean.csv": {
+    "size_bytes": 55695935,
+    "sha256": "f9224253a380cc664e6eb81b21831dface9ae3fd4aafdc155641f39cf10f05e3"
+  },
+  "data/processed/master_properties_categorical_clean.csv": {
+    "size_bytes": 55686698,
+    "sha256": "5e2e9b33e1d187e5f63390beccbb06b98f2ef5dce9fa7ab2f4509b3200c363be"
+  },
+  "data/processed/master_properties_clean.csv": {
+    "size_bytes": 55698213,
+    "sha256": "68fd87e43e1be869f958034c7c06f5b5f897f3ed1e0452af77c8ad9173876de7"
+  },
+  "data/processed/master_properties_clean_final.csv": {
+    "size_bytes": 55677886,
+    "sha256": "a78a79ad9fa4cbf2f8baba9ce6d69a799d8e8ee084f5f8026f7a32f5007a959c"
+  },
+  "data/processed/master_properties_deduplicated.csv": {
+    "size_bytes": 55698398,
+    "sha256": "b4cf497fe5b643e1ae2237d7cfcc1da1c2127919f02f571dcba5dc8edbc1be26"
+  },
+  "data/processed/master_properties_ml_ready.csv": {
+    "size_bytes": 55718289,
+    "sha256": "f5b48744bf80ca70ae28343fb034f15257f3cb6186f28783e97acfa32f1ef19b"
+  },
+  "data/processed/master_properties_price_clean.csv": {
+    "size_bytes": 55698213,
+    "sha256": "68fd87e43e1be869f958034c7c06f5b5f897f3ed1e0452af77c8ad9173876de7"
+  },
+  "data/processed/model_error_analysis.csv": {
+    "size_bytes": 11052608,
+    "sha256": "0d5890b8c6236e313eeaf9704cb4b4c71167d090bc20ece16d1c6ca960cf3593"
+  },
+  "data/raw/Makaan_Properties_Buy.csv": {
+    "size_bytes": 180322326,
+    "sha256": "5acf3f5ac75a74ced6d8086ecc92d87fec0756ef7131dac1006d36cf4a1be576"
+  },
+  "data/raw/RE_Combined_Data.xlsx": {
+    "size_bytes": 4900909,
+    "sha256": "c76458e2f7fe2bf11fdd9619bc4846edc6b9a214d028a836e13ae07328edd881"
+  },
+  "data/staging/makaan_cleaned.csv": {
+    "size_bytes": 59338906,
+    "sha256": "3cc207d6c1561964ba60888c9e9d5e5340d10b9e37569d87ac5b1b8da0d21542"
+  },
+  "data/staging/re_cleaned.csv": {
+    "size_bytes": 1339440,
+    "sha256": "461a1886c69802381b31f6ac405dfbaf215c9d6010334e94fdd4da4b6605655c"
+  },
+  "results/final_model_comparison.csv": {
+    "size_bytes": 618,
+    "sha256": "b1ac2e339812fc0998a4cf5ae4de238124747ebae31ac8b4c50dcac75f158376"
+  },
+  "results/lightgbm_baseline_metrics.json": {
+    "size_bytes": 1154,
+    "sha256": "63475394597ebbd0dfaf34dcd19dacbdbbf4c235d623d3db7c33830509ae8d1d"
+  },
+  "results/lightgbm_best_params.json": {
+    "size_bytes": 463,
+    "sha256": "4b5f22260c606cb99a1f2c6885c804fb7502e58eb17f2e1b1f70d318b87c1090"
+  },
+  "results/lightgbm_error_by_city.csv": {
+    "size_bytes": 1546,
+    "sha256": "8ff682fd017ac4adeb687e4b36c6a43bef95aab2dd02431ca20324261b327f9c"
+  },
+  "results/lightgbm_error_by_price_band.csv": {
+    "size_bytes": 693,
+    "sha256": "c79b389a6d77fa732374871d0bf81834822ecac6ba19b90f38192ebd96eaf5a1"
+  },
+  "results/lightgbm_error_by_property_type.csv": {
+    "size_bytes": 962,
+    "sha256": "654d506c84ae03ca554d1e792c70bfcb72879d8bf8926e6682da0bf7ef30f22a"
+  },
+  "results/lightgbm_feature_importance.csv": {
+    "size_bytes": 33476,
+    "sha256": "d6e300f7c3d5276b34358969441cac7abc31775c4448469bf1979c0dfec201a2"
+  },
+  "results/lightgbm_test_predictions.csv": {
+    "size_bytes": 10806079,
+    "sha256": "bb3ca1d8405a5fbf1d8c74fd6ea457eb36970ebdb32b6547d6872ad4fa8302f2"
+  },
+  "results/lightgbm_tuned_feature_importance.csv": {
+    "size_bytes": 34676,
+    "sha256": "736574ed9cdfa0e23fde82559c8e9b6445f90a09125db39d656266a2f9c7224e"
+  },
+  "results/lightgbm_tuned_metrics.json": {
+    "size_bytes": 1065,
+    "sha256": "be5d27c26a26b016395ecddecbfdcf8db2a3728a109f7093dc82ef5c2e2089a2"
+  },
+  "results/lightgbm_tuned_test_predictions.csv": {
+    "size_bytes": 10806821,
+    "sha256": "33f1d0d4a8617b0804bc06cead45e3172c28a7cd373f51c0fdecf7e5fdbaecbe"
+  },
+  "results/lightgbm_tuning_trials.csv": {
+    "size_bytes": 3063,
+    "sha256": "1e93e3e172e19ce39b8b4efaf65d63772e9458a7d122e51722f5d009f3b93ae8"
+  },
+  "results/locality_intelligence.json": {
+    "size_bytes": 2698719,
+    "sha256": "14e9838a84e5c5fd38e8bfe167a053e5dc70f844af3a6c487931df0c3e0227a5"
+  },
+  "results/location_metadata.json": {
+    "size_bytes": 139036,
+    "sha256": "a4988ff90776563f00f0aedfe632aeec1f721c8c8c2d3fed58113fe6d86617a7"
+  },
+  "results/model_comparison.csv": {
+    "size_bytes": 514,
+    "sha256": "80bf3c333f106f53ee459a7ad1a048bab004721534a94e9b4305b4d3f7edfa61"
+  },
+  "results/rf_baseline_metrics.json": {
+    "size_bytes": 1072,
+    "sha256": "cae54f9f8173bec610741b01edda6654cd3b01f5f5235023a80d83dc298eae1c"
+  },
+  "results/rf_test_predictions.csv": {
+    "size_bytes": 10808451,
+    "sha256": "4245dfafeaddd6c2d7fbd8fc0de3d95afcba998a8496076c21856decf3ddf530"
+  }
+}

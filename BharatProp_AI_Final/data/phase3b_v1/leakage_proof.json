@@ -1,0 +1,19 @@
+{
+  "train_rows": 164281,
+  "val_rows": 41337,
+  "test_rows": 51366,
+  "total_cleaned_rows": 256984,
+  "exact_row_overlap_train_test": 0,
+  "exact_row_overlap_train_val": 0,
+  "exact_row_overlap_val_test": 0,
+  "feature_tuple_overlap_train_test": 0,
+  "feature_tuple_overlap_train_val": 0,
+  "feature_tuple_overlap_val_test": 0,
+  "unique_feature_groups_total": 197772,
+  "retained_conflicting_price_groups": 25951,
+  "retained_conflicting_price_rows": 85163,
+  "property_id_overlap_dev_test": 6889,
+  "random_state": 42,
+  "split_strategy": "GroupShuffleSplit grouped by exact 14-feature tuple hash (dev/test=80/20, train/val=64/16)",
+  "why_not_group_by_property_id": "In master_properties_ml_ready.csv, some builders reuse a single property_id across up to 197 distinct unit configurations/localities. Grouping by 14-feature tuple strictly guarantees zero identical-feature and zero exact-duplicate leakage while preserving honest cross-configuration variance."
+}

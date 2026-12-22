@@ -1,0 +1,101 @@
+{
+  "created_at": "2026-12-22T12:33:53.245544",
+  "source_baseline": "C:\\Users\\MANOGNA\\Downloads\\Real Estate Analyzer (Random Forest Model)\\Real Estate Analyzer REDESIGN\\data\\processed\\baseline_features_imputed.csv",
+  "source_master": "C:\\Users\\MANOGNA\\Downloads\\Real Estate Analyzer (Random Forest Model)\\Real Estate Analyzer REDESIGN\\data\\processed\\master_properties_ml_ready.csv",
+  "output_dataset": "C:\\Users\\MANOGNA\\Downloads\\Real Estate Analyzer (Random Forest Model)\\Real Estate Analyzer REDESIGN\\data\\phase3b_v1\\cleaned_dedup_dataset.csv",
+  "cleaning_steps": [
+    {
+      "step": "0. Baseline loaded",
+      "rows_before": 295549,
+      "rows_after": 295549,
+      "rows_removed": 0,
+      "pct_removed": 0.0,
+      "justification": "Loaded baseline_features_imputed.csv unchanged."
+    },
+    {
+      "step": "1. Minimum price >= Rs 1,00,000",
+      "rows_before": 295549,
+      "rows_after": 295529,
+      "rows_removed": 20,
+      "pct_removed": 0.0068,
+      "justification": "Removes 20 clearly erroneous/rental-misclassified values (< Rs 1L, min was Rs 3,000). Preserves all affordable homes/plots."
+    },
+    {
+      "step": "2. Area bounds 100 <= area_sqft <= 50,000",
+      "rows_before": 295529,
+      "rows_after": 295466,
+      "rows_removed": 63,
+      "pct_removed": 0.0213,
+      "justification": "Removes physically impossible tiny areas (< 100 sq.ft, min 14) and massive non-residential land tracts (> 50,000 sq.ft, max 3.92M)."
+    },
+    {
+      "step": "3. Unit rate bounds Rs 100-200,000 / sq.ft",
+      "rows_before": 295466,
+      "rows_after": 295377,
+      "rows_removed": 89,
+      "pct_removed": 0.0301,
+      "justification": "Removes extreme data-entry ratio errors (< Rs 100/sq.ft or > Rs 200,000/sq.ft, max was Rs 307,017/sq.ft) while retaining low-cost residential plots."
+    },
+    {
+      "step": "4. Exact (features + price) deduplication",
+      "rows_before": 295377,
+      "rows_after": 256984,
+      "rows_removed": 38393,
+      "pct_removed": 12.998,
+      "justification": "Removes exact duplicate listing records that caused 10,395 test rows (17.59%) to appear verbatim in train."
+    }
+  ],
+  "outside_india_coords_nulled": 0,
+  "cleaned_price_stats_inr": {
+    "min": 100000.0,
+    "p25": 3700041.0,
+    "median": 7000000.0,
+    "mean": 17956049.229687452,
+    "p75": 15000000.0,
+    "max": 898959595.0
+  },
+  "cleaned_area_stats_sqft": {
+    "min": 100.0,
+    "median": 1166.0,
+    "max": 34560.0
+  },
+  "city_counts": {
+    "Mumbai": 78309,
+    "Chennai": 33716,
+    "Delhi": 33159,
+    "Bangalore": 31839,
+    "Hyderabad": 30902,
+    "Kolkata": 18983,
+    "Ahmedabad": 10897,
+    "Lucknow": 10250,
+    "Gurgaon": 5068,
+    "Kolkata South": 1662,
+    "Kolkata East": 1139,
+    "Kolkata North": 914,
+    "Kolkata West": 113,
+    "Kolkata Central": 33
+  },
+  "source_counts": {
+    "Makaan": 248055,
+    "RE_Combined": 8929
+  },
+  "leakage_proof": {
+    "train_rows": 164281,
+    "val_rows": 41337,
+    "test_rows": 51366,
+    "total_cleaned_rows": 256984,
+    "exact_row_overlap_train_test": 0,
+    "exact_row_overlap_train_val": 0,
+    "exact_row_overlap_val_test": 0,
+    "feature_tuple_overlap_train_test": 0,
+    "feature_tuple_overlap_train_val": 0,
+    "feature_tuple_overlap_val_test": 0,
+    "unique_feature_groups_total": 197772,
+    "retained_conflicting_price_groups": 25951,
+    "retained_conflicting_price_rows": 85163,
+    "property_id_overlap_dev_test": 6889,
+    "random_state": 42,
+    "split_strategy": "GroupShuffleSplit grouped by exact 14-feature tuple hash (dev/test=80/20, train/val=64/16)",
+    "why_not_group_by_property_id": "In master_properties_ml_ready.csv, some builders reuse a single property_id across up to 197 distinct unit configurations/localities. Grouping by 14-feature tuple strictly guarantees zero identical-feature and zero exact-duplicate leakage while preserving honest cross-configuration variance."
+  }
+}

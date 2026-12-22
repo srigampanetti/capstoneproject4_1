@@ -1,0 +1,29 @@
+{
+  "model": "LGBMRegressor (baseline)",
+  "sklearn_version": "1.6.1",
+  "lightgbm_version": "4.6.0",
+  "train_rows": 205618,
+  "test_rows": 51366,
+  "encoded_feature_count": 1265,
+  "training_time_seconds": 12.32,
+  "inference_time_seconds": 1.3826,
+  "model_size_mb": 0.5,
+  "metrics": {
+    "raw": {
+      "MAE": 4560450.860305071,
+      "Median_AE": 1449648.657794083,
+      "RMSE": 16280459.191591848,
+      "R2": 0.8906555073035112,
+      "negative_predictions": 32,
+      "below_1l_predictions": 35,
+      "max_absolute_error": 631977252.5519605
+    },
+    "clipped_min_1L": {
+      "MAE": 4557671.435457363,
+      "Median_AE": 1449071.0676047048,
+      "RMSE": 16279139.216532264,
+      "R2": 0.8906732372889548,
+      "max_absolute_error": 631977252.5519605
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "model": "RandomForestRegressor (baseline, max_features=sqrt)",
+  "sklearn_version": "1.6.1",
+  "train_rows": 205618,
+  "test_rows": 51366,
+  "encoded_feature_count": 1265,
+  "hyperparameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "note": "Used max_features='sqrt' because max_features=1.0 on 1,340 sparse features stalled >18 min in sklearn 1.6.1.",
+  "training_time_seconds": 78.38,
+  "inference_time_seconds": 0.5429,
+  "model_size_mb": 5.4,
+  "metrics": {
+    "raw": {
+      "MAE": 9312565.406282108,
+      "Median_AE": 4895330.047920812,
+      "RMSE": 27760530.44237598,
+      "R2": 0.6820790595356634,
+      "negative_predictions": 0,
+      "below_1l_predictions": 0,
+      "max_absolute_error": 653976926.7087886
+    },
+    "clipped_min_1L": {
+      "MAE": 9312565.406282108,
+      "Median_AE": 4895330.047920812,
+      "RMSE": 27760530.44237598,
+      "R2": 0.6820790595356634,
+      "max_absolute_error": 653976926.7087886
+    }
+  }
+}

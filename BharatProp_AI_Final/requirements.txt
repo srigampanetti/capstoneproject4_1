@@ -1,0 +1,14 @@
+# BharatProp AI — Runtime Deployment Requirements (Streamlit Community Cloud)
+# Tested with Python 3.9.13 (Windows) and compatible with Linux x86_64 Streamlit Cloud.
+# Original pre-Phase 3E requirements preserved in requirements_dev_backup.txt.
+# Exact scikit-learn/lightgbm versions match models/phase3b_v1/lightgbm_tuned_bundle.joblib
+# to prevent InconsistentVersionWarning during deserialization.
+
+streamlit==1.50.0
+lightgbm==4.6.0
+scikit-learn==1.6.1
+pandas==2.3.3
+numpy==2.0.2
+scipy==1.13.1
+joblib==1.5.3
+plotly==7.1.0

@@ -1,0 +1,1334 @@
+Latitude,Longitude,area_sqft,bedrooms,city,furnishing,location,price,price_per_sqft,property_type,ready_to_move,rera_registered
+23.03888512,72.51476288,3700.0,3,Ahmedabad,Unfurnished,Bodakdev,27750000.0,7500,Apartment,False,True
+22.93243217,72.4154129,2000.0,0,Ahmedabad,Unfurnished,Moraiya,15000000.0,7500,Residential Plot,False,True
+23.13398933,72.54782867,1470.0,3,Ahmedabad,Furnished,Near Nirma University On SG Highway,7500000.0,5102,Apartment,True,False
+22.99604034,72.49967194,2600.0,4,Ahmedabad,Furnished,Makarba,12100000.0,4653,Apartment,True,False
+23.10566711,72.54441071,1233.0,2,Ahmedabad,Semi-Furnished,Gota,5000000.0,4055,Apartment,True,False
+23.03263855,72.46447754,2781.0,4,Ahmedabad,Unfurnished,Bopal,15500000.0,5573,Villa,True,False
+22.99569893,72.46471405,1730.0,3,Ahmedabad,Unfurnished,Shela,8550000.0,4942,Apartment,False,True
+23.02147102,72.46968842,3000.0,3,Ahmedabad,Furnished,Bopal,34000000.0,11333,Villa,True,False
+23.00133133,72.46642303,2360.0,4,Ahmedabad,Semi-Furnished,Shela,26000000.0,11016,Villa,True,False
+23.06837654,72.44075775,13725.0,0,Ahmedabad,Unfurnished,Rancharda,27500000.0,2003,Residential Plot,True,False
+23.07801628,72.52643585,3060.0,3,Ahmedabad,Unfurnished,Chanakyapuri,17700000.0,5784,Apartment,True,False
+22.99569893,72.46471405,1215.0,2,Ahmedabad,Unfurnished,Shela,4374000.0,3600,Apartment,False,True
+23.03440094,72.42559814,1820.0,3,Ahmedabad,Unfurnished,Manipur,8050000.0,4423,Apartment,False,True
+23.0102787,72.45677948,1436.0,3,Ahmedabad,Furnished,Shela,9000000.0,6267,Apartment,True,False
+23.10193634,72.54072571,2118.0,3,Ahmedabad,Unfurnished,Gota,7900000.0,3729,Apartment,True,False
+22.24810028,72.19100189,3150.0,0,Ahmedabad,Unfurnished,Dholera,1500000.0,476,Residential Plot,True,False
+23.00001144,72.51477051,1355.0,2,Ahmedabad,Semi-Furnished,Vejalpur Gam,5500000.0,4059,Apartment,True,False
+23.0074501,72.67805481,1584.0,3,Ahmedabad,Unfurnished,Vastral,4665500.0,2945,Apartment,False,True
+23.04358673,72.47783661,1651.0,3,Ahmedabad,Unfurnished,Shilaj,8250000.0,4996,Apartment,False,True
+23.02933884,72.45249939,383.0,1,Ahmedabad,Unfurnished,Ghuma,2696977.0,7060,Apartment,False,True
+23.06768036,72.54121399,1062.0,2,Ahmedabad,Semi-Furnished,Ghatlodiya,5000000.0,4708,Apartment,True,False
+23.0214119,72.4697876,1500.0,3,Ahmedabad,Unfurnished,South Bopal,7000000.0,4666,Apartment,False,False
+23.12490082,72.539505,1575.0,3,Ahmedabad,Semi-Furnished,Chharodi,7500000.0,4761,Apartment,True,False
+23.05246353,72.53367615,1350.0,2,Ahmedabad,Furnished,Gurukul Road,6500000.0,4814,Apartment,True,False
+22.99777222,72.50318909,21528.0,0,Ahmedabad,Unfurnished,Makarba,150000000.0,6967,Residential Plot,True,False
+22.89242744,72.49127197,2500.0,4,Ahmedabad,Unfurnished,Kasindra,17000000.0,6800,Villa,True,False
+23.05555153,72.47273254,4500.0,0,Ahmedabad,Unfurnished,Shilaj,27500000.0,6111,Residential Plot,True,False
+23.00759315,72.45565033,1484.0,3,Ahmedabad,Unfurnished,Shela,6400000.0,4312,Apartment,False,True
+23.02147102,72.46968842,1755.0,3,Ahmedabad,Unfurnished,Bopal,6230250.0,3550,Apartment,False,False
+23.0220356,72.46492767,1500.0,3,Ahmedabad,Unfurnished,Bopal,8500000.0,5666,Apartment,True,False
+23.01704788,72.46263123,1465.0,3,Ahmedabad,Unfurnished,Bopal,6500000.0,4436,Apartment,True,False
+23.10858345,72.54286194,1263.0,2,Ahmedabad,Unfurnished,Gota,5200000.0,4117,Apartment,True,False
+23.04784966,72.66911316,1899.0,3,Ahmedabad,Unfurnished,Nikol,6300000.0,3317,Apartment,True,False
+22.98067284,72.45562744,2800.0,4,Ahmedabad,Semi-Furnished,Sanathal,19000000.0,6785,Villa,True,False
+23.11238861,72.54834747,584.0,1,Ahmedabad,Unfurnished,Jagatpur,2345000.0,4015,Apartment,False,False
+23.00177574,72.45951843,1065.0,2,Ahmedabad,Unfurnished,Shela,4100010.0,3849,Apartment,False,True
+23.05334663,72.50067139,3330.0,4,Ahmedabad,Unfurnished,Thaltej,35000000.0,10510,Villa,True,False
+23.09183121,72.48046112,3600.0,4,Ahmedabad,Unfurnished,Bhadaj,44000000.0,12222,Villa,True,False
+22.99538231,72.4659729,1200.0,2,Ahmedabad,Semi-Furnished,Shela,4200000.0,3500,Apartment,True,False
+23.0187149,72.54315948,2070.0,3,Ahmedabad,Unfurnished,Ambavadi,14000000.0,6763,Apartment,False,False
+23.08518028,72.53955078,2000.0,3,Ahmedabad,Furnished,Chanakyapuri,21000000.0,10500,Villa,True,False
+23.02811813,72.50505829,3938.0,4,Ahmedabad,Unfurnished,Ambli,24500000.0,6221,Apartment,True,False
+23.02901268,72.51075745,1890.0,3,Ahmedabad,Furnished,Satellite,12500000.0,6613,Apartment,True,False
+23.01766777,72.4615097,1195.0,2,Ahmedabad,Unfurnished,Bopal,4600000.0,3849,Apartment,True,False
+23.01128387,72.52684784,2160.0,3,Ahmedabad,Furnished,Jodhpur Village,16000000.0,7407,Apartment,True,False
+23.1032238,72.53334808,3591.0,4,Ahmedabad,Unfurnished,Gota,17000000.0,4734,Apartment,True,False
+23.02424812,72.55326843,3010.0,4,Ahmedabad,Unfurnished,Ambavadi,21000000.0,6976,Apartment,False,True
+22.97825813,72.60022736,2200.0,3,Ahmedabad,Furnished,Isanpur,7000000.0,3181,Independent House,True,False
+23.03118134,72.47650146,2370.0,3,Ahmedabad,Furnished,Bopal,16500000.0,6962,Apartment,True,False
+23.0054245,72.45775604,1725.0,3,Ahmedabad,Unfurnished,Shela,7500000.0,4347,Apartment,False,False
+22.98698235,72.66384125,1350.0,2,Ahmedabad,Unfurnished,Vastral,4349700.0,3222,Apartment,False,True
+23.10777092,72.54097748,1809.0,3,Ahmedabad,Unfurnished,Gota,9510000.0,5257,Apartment,False,True
+22.99557304,72.47341156,4419.0,4,Ahmedabad,Unfurnished,Shela,37000000.0,8372,Villa,True,False
+23.1032238,72.53334808,969.0,3,Ahmedabad,Unfurnished,Gota,9509590.0,9813,Apartment,False,True
+23.09844208,72.53461456,1850.0,3,Ahmedabad,Unfurnished,Gota,7500000.0,4054,Apartment,True,False
+22.3554306,72.224617,2520.0,0,Ahmedabad,Unfurnished,Dholera,1960000.0,777,Residential Plot,False,False
+22.94976234,72.6157074,1116.0,2,Ahmedabad,Semi-Furnished,Vatva,2300000.0,2060,Apartment,True,False
+23.01608658,72.46470642,1700.0,3,Ahmedabad,Unfurnished,Bopal,6737000.0,3962,Apartment,False,True
+23.00182915,72.61888123,1202.0,2,Ahmedabad,Unfurnished,Maninagar,5300000.0,4409,Apartment,True,False
+23.02687073,72.52222443,5840.0,4,Ahmedabad,Unfurnished,Jodhpur Village,61100000.0,10462,Apartment,True,False
+22.99906921,72.66628265,1260.0,4,Ahmedabad,Unfurnished,Vastral,13500000.0,10714,Villa,True,False
+23.02988815,72.4779129,3225.0,4,Ahmedabad,Unfurnished,Ambli,22000000.0,6821,Apartment,True,False
+23.02743912,72.4477005,1250.0,3,Ahmedabad,Semi-Furnished,Ghuma,10000000.0,8000,Villa,True,False
+23.02697945,72.48337555,3510.0,4,Ahmedabad,Unfurnished,Ambli,28800000.0,8205,Apartment,True,False
+23.01225281,72.47125244,3200.0,4,Ahmedabad,Unfurnished,Bopal,21000000.0,6562,Apartment,True,False
+23.0054245,72.45775604,1701.0,3,Ahmedabad,Unfurnished,Shela,6293700.0,3700,Apartment,False,True
+23.03362656,72.46395111,1098.0,3,Ahmedabad,Unfurnished,Bopal,9150000.0,8333,Apartment,False,True
+23.11594391,72.5800705,1152.0,2,Ahmedabad,Semi-Furnished,Chandkheda,5100000.0,4427,Apartment,True,False
+23.00133133,72.46642303,8100.0,5,Ahmedabad,Semi-Furnished,Shela,56500000.0,6975,Villa,True,False
+23.03340912,72.46723938,1100.0,2,Ahmedabad,Semi-Furnished,Bopal,5500000.0,5000,Apartment,True,False
+22.95704079,72.58161163,1125.0,2,Ahmedabad,Unfurnished,Hathijan,2300000.0,2044,Apartment,False,True
+23.03263855,72.46447754,1709.0,3,Ahmedabad,Semi-Furnished,Bopal,8500000.0,4973,Apartment,True,False
+22.99180031,72.46849823,1876.0,3,Ahmedabad,Furnished,Shela,12200000.0,6503,Apartment,True,False
+23.11833572,72.55171967,1860.0,3,Ahmedabad,Unfurnished,Gota,10100000.0,5430,Apartment,False,True
+23.01619339,72.47129059,1885.0,3,Ahmedabad,Furnished,Bopal,9500001.0,5039,Apartment,True,False
+23.01324654,72.31964111,746.0,1,Ahmedabad,Unfurnished,Sanand,5200000.0,6970,Villa,True,False
+23.10189819,72.54257202,990.0,2,Ahmedabad,Furnished,Gota,4200000.0,4242,Apartment,True,False
+23.05682564,72.59356689,1035.0,2,Ahmedabad,Semi-Furnished,Shahibuag,6200000.0,5990,Apartment,True,False
+23.02240372,72.53258514,2268.0,3,Ahmedabad,Unfurnished,Ambavadi,16500000.0,7275,Apartment,True,False
+22.99389839,72.47123718,2013.0,3,Ahmedabad,Unfurnished,Shela,9058500.0,4500,Apartment,True,False
+23.01879692,72.45271301,1485.0,3,Ahmedabad,Unfurnished,Bopal,5900000.0,3973,Apartment,False,True
+23.05624008,72.43492889,3150.0,3,Ahmedabad,Unfurnished,Shilaj,30000000.0,9523,Villa,True,False
+23.11258316,72.60014343,2997.0,4,Ahmedabad,Unfurnished,Chandkheda,11988000.0,4000,Apartment,True,False
+23.01470375,72.46851349,1435.0,3,Ahmedabad,Semi-Furnished,Bopal,6000000.0,4181,Apartment,True,False
+23.03625107,72.67595673,1917.0,3,Ahmedabad,Unfurnished,Nikol,6999000.0,3651,Apartment,True,False
+23.04704857,72.57043457,1350.0,3,Ahmedabad,Semi-Furnished,Usman Pura,5800200.0,4296,Apartment,True,False
+23.02579117,72.46520233,1665.0,3,Ahmedabad,Semi-Furnished,Bopal,8000000.0,4804,Apartment,True,False
+23.0925808,72.56050873,1305.0,3,Ahmedabad,Semi-Furnished,New Ranip,5700000.0,4367,Apartment,True,False
+23.00015068,72.50657654,570.0,1,Ahmedabad,Furnished,Makarba,3200000.0,5614,Apartment,True,False
+23.02058983,72.53630829,3366.0,4,Ahmedabad,Unfurnished,Ambavadi,31000000.0,9209,Apartment,False,True
+23.04784966,72.66911316,1980.0,3,Ahmedabad,Furnished,Nikol,8700000.0,4393,Apartment,True,False
+22.3554306,72.224617,3300.0,0,Ahmedabad,Unfurnished,Dholera,2400000.0,727,Residential Plot,False,False
+23.02427483,72.56679535,1890.0,3,Ahmedabad,Unfurnished,Ellisbridge,10500000.0,5555,Apartment,True,False
+23.03118134,72.47650146,4400.0,4,Ahmedabad,Semi-Furnished,Bopal,19000000.0,4318,Apartment,True,False
+23.00482559,72.62001801,1414.0,3,Ahmedabad,Furnished,Amraiwadi,7800000.0,5516,Apartment,True,False
+23.10488319,72.67092133,1818.0,3,Ahmedabad,Semi-Furnished,Nana Chiloda,4800000.0,2640,Apartment,True,False
+23.03569221,72.53035736,2500.0,4,Ahmedabad,Unfurnished,Vastrapur,11000000.0,4400,Apartment,True,False
+22.99683952,72.3833847,1125.0,2,Ahmedabad,Unfurnished,Sanand,2775000.0,2466,Apartment,True,False
+23.00381851,72.45269775,1505.0,3,Ahmedabad,Unfurnished,Shela,5750000.0,3820,Apartment,False,True
+23.01908112,72.55170441,1080.0,2,Ahmedabad,Furnished,Ambavadi,4500000.0,4166,Apartment,True,False
+12.91546154,77.66436005,2354.0,4,Bangalore,Semi-Furnished,HSR Layout,16300000.0,6924,Apartment,True,False
+13.06958103,77.63317108,2327.0,4,Bangalore,Unfurnished,Thanisandra,18497323.0,7949,Apartment,False,True
+13.01556492,77.67729187,1140.0,2,Bangalore,Unfurnished,Ramamurthy Nagar,6910000.0,6061,Apartment,True,False
+13.1133976,77.57512665,1168.0,2,Bangalore,Unfurnished,Yelahanka,7137640.0,6110,Apartment,False,True
+13.00742722,77.72637177,1330.0,2,Bangalore,Unfurnished,Krishnarajapura,6750500.0,5075,Apartment,False,True
+12.87063122,77.58201599,1200.0,0,Bangalore,Unfurnished,J. P. Nagar,11400000.0,9500,Residential Plot,True,False
+13.04179859,77.74345398,1705.0,3,Bangalore,Unfurnished,Budigere Cross,8525000.0,5000,Apartment,True,False
+12.96889114,77.51194763,1500.0,0,Bangalore,Unfurnished,Nagarbhavi,18700000.0,12466,Residential Plot,True,False
+12.87532043,77.45011902,1360.0,3,Bangalore,Furnished,Kumbalgodu,7434440.0,5466,Apartment,True,False
+13.12415314,77.5672226,639.0,1,Bangalore,Unfurnished,Yelahanka,4900000.0,7668,Apartment,False,True
+13.07441711,77.6055069,2200.0,4,Bangalore,Semi-Furnished,Jakkur,19000000.0,8636,Apartment,False,True
+12.96929169,77.73927307,1250.0,2,Bangalore,Unfurnished,Whitefield,4800000.0,3840,Apartment,True,False
+12.77664661,77.70253754,1500.0,0,Bangalore,Unfurnished,Marsur,6123405.0,4082,Residential Plot,False,False
+13.05029392,77.75337982,2647.0,4,Bangalore,Semi-Furnished,Budigere Cross,15000000.0,5666,Villa,True,False
+12.85971355,77.59453583,1475.0,3,Bangalore,Semi-Furnished,Gottigere,6200000.0,4203,Apartment,True,False
+13.01437187,77.57331085,2600.0,3,Bangalore,Unfurnished,Sadashiva Nagar,45000000.0,17307,Apartment,True,False
+13.00730991,77.56815338,1300.0,2,Bangalore,Unfurnished,Malleswaram,13600000.0,10461,Apartment,True,False
+13.10016155,77.63204956,977.0,2,Bangalore,Unfurnished,Jakkur,5754530.0,5890,Apartment,True,False
+12.85515404,77.79174805,1600.0,3,Bangalore,Semi-Furnished,Sarjapur,8500000.0,5312,Independent House,False,False
+12.98075676,77.71113586,1170.0,2,Bangalore,Unfurnished,ITPL,11500000.0,9829,Apartment,True,False
+13.05552578,77.6618576,937.0,2,Bangalore,Unfurnished,Narayanapura on Hennur Main Road,7496000.0,8000,Apartment,False,True
+12.88256836,77.6212616,1090.0,2,Bangalore,Semi-Furnished,Begur,4000000.0,3669,Apartment,True,False
+12.79847145,77.7060318,1500.0,0,Bangalore,Unfurnished,Chandapura Anekal Road,5999099.0,3999,Residential Plot,False,False
+13.01248741,77.75818634,3762.0,3,Bangalore,Unfurnished,Sai Baba Ashram,39800000.0,10579,Villa,False,True
+12.97576141,77.67449951,1860.0,0,Bangalore,Unfurnished,Kaggadasapura,15810000.0,8500,Residential Plot,True,False
+12.99715042,77.61425781,1200.0,2,Bangalore,Unfurnished,Frazer Town,6500000.0,5416,Apartment,True,False
+13.08599186,77.63472748,1600.0,3,Bangalore,Unfurnished,Kannur on Thanisandra Main Road,10500000.0,6562,Apartment,False,True
+12.88879013,77.61538696,920.0,2,Bangalore,Unfurnished,Bommanahalli,4024080.0,4374,Apartment,True,False
+12.90744495,77.61016846,3600.0,3,Bangalore,Semi-Furnished,BTM Layout,26500000.0,7361,Independent House,True,False
+12.79847145,77.7060318,1200.0,0,Bangalore,Unfurnished,Chandapura Anekal Road,2534615.0,2112,Residential Plot,False,False
+13.23169899,77.70391846,1700.0,3,Bangalore,Unfurnished,Devanahalli,8925000.0,5250,Villa,True,False
+12.9336834,77.74397278,765.0,1,Bangalore,Unfurnished,Varthur,3932100.0,5140,Apartment,False,True
+13.04612255,77.50214386,1095.0,2,Bangalore,Unfurnished,Dasarahalli on Tumkur Road,6898000.0,6299,Apartment,False,True
+13.05011559,77.59333801,4400.0,4,Bangalore,Unfurnished,Hebbal,64000000.0,14545,Apartment,True,False
+13.23017883,77.64067078,4000.0,4,Bangalore,Semi-Furnished,Devanahalli,17000000.0,4250,Villa,False,True
+13.24164009,77.72109222,1273.0,3,Bangalore,Unfurnished,Devanahalli,6600000.0,5184,Apartment,False,True
+13.12731647,77.83763123,2400.0,0,Bangalore,Unfurnished,Hoskote,5200000.0,2166,Residential Plot,True,False
+13.002841,77.71966553,1827.0,3,Bangalore,Unfurnished,Krishnarajapura,12789000.0,7000,Apartment,False,True
+13.05075455,77.75803375,1506.0,3,Bangalore,Unfurnished,Budigere Cross,9034494.0,5999,Apartment,False,True
+12.8575716,77.58912659,1265.0,3,Bangalore,Unfurnished,Gottigere,10804630.0,8541,Apartment,False,True
+12.93643856,77.47516632,1200.0,0,Bangalore,Unfurnished,SMV Layout,12000000.0,10000,Residential Plot,True,False
+13.14178371,77.6843338,1562.0,3,Bangalore,Unfurnished,Bagaluru Near Yelahanka,6635376.0,4248,Apartment,False,True
+12.98117447,77.75738525,1250.0,3,Bangalore,Unfurnished,Whitefield,7540000.0,6032,Villa,False,False
+12.90472221,77.71949768,1229.0,2,Bangalore,Unfurnished,Sarjapur Road Post Railway Crossing,7700000.0,6265,Apartment,True,False
+12.85895061,77.61211395,1320.0,2,Bangalore,Unfurnished,Begur,9324000.0,7063,Apartment,False,True
+13.02057171,77.70149231,1397.0,3,Bangalore,Unfurnished,Battarahalli,5168910.0,3700,Apartment,False,False
+12.91267967,77.64730072,4800.0,5,Bangalore,Semi-Furnished,HSR Layout,32000000.0,6666,Independent House,True,False
+12.90693665,77.54959106,1535.0,3,Bangalore,Unfurnished,Uttarahalli Hobli,8442500.0,5500,Apartment,False,False
+12.97877312,77.56320953,1983.0,3,Bangalore,Unfurnished,Rajajinagar,24500000.0,12355,Apartment,False,True
+12.86061764,77.59109497,2400.0,0,Bangalore,Unfurnished,Gottigere,12000000.0,5000,Residential Plot,False,False
+13.13180923,77.66973877,1200.0,0,Bangalore,Unfurnished,Bagaluru,2411100.0,2009,Residential Plot,True,False
+12.91189003,77.60942841,2400.0,0,Bangalore,Unfurnished,BTM Layout,44400000.0,18500,Residential Plot,True,False
+12.81347466,77.67145538,1279.0,3,Bangalore,Unfurnished,Electronics City,5500000.0,4300,Apartment,True,False
+12.97455502,77.64022064,1700.0,2,Bangalore,Semi-Furnished,Indira Nagar,28000000.0,16470,Apartment,True,False
+12.96867847,77.72914124,1241.0,2,Bangalore,Unfurnished,Whitefield Hope Farm Junction,7508050.0,6050,Apartment,True,False
+13.09866905,77.40227509,1200.0,0,Bangalore,Unfurnished,Jyothi Nagar,2995000.0,2495,Residential Plot,True,False
+12.96254253,77.49775696,4500.0,8,Bangalore,Semi-Furnished,Mallathahalli,16500005.0,3666,Independent House,True,False
+13.04361629,77.63535309,1078.0,2,Bangalore,Unfurnished,Hennur,6300000.0,5844,Apartment,False,True
+12.87394238,77.59456635,1600.0,0,Bangalore,Unfurnished,Bannerghatta Main Road,1920450.0,1200,Residential Plot,False,False
+13.01511097,77.73854065,5741.0,5,Bangalore,Unfurnished,Krishnarajapura,44000000.0,7664,Villa,True,False
+12.96959972,77.76603699,1615.0,3,Bangalore,Unfurnished,Whitefield Hope Farm Junction,7267500.0,4500,Apartment,True,False
+12.98949909,77.71204376,1500.0,0,Bangalore,Unfurnished,Hoodi,3735500.0,2490,Residential Plot,True,False
+12.88342571,77.55991364,1153.0,2,Bangalore,Semi-Furnished,Konanakunte,3790000.0,3287,Apartment,True,False
+13.08277988,77.66012573,4500.0,4,Bangalore,Semi-Furnished,Chikkagubbi on Hennur Main Road,40000000.0,8888,Villa,True,False
+12.99444866,77.68926239,1412.0,2,Bangalore,Unfurnished,Mahadevapura,8175480.0,5790,Apartment,False,True
+13.06091309,77.7158432,1056.0,0,Bangalore,Unfurnished,bidrahalli,3200000.0,3030,Residential Plot,True,False
+12.90233135,77.56430054,3000.0,6,Bangalore,Semi-Furnished,Kumaraswamy Layout,19000000.0,6333,Independent House,True,False
+13.10999966,77.55999756,3300.0,3,Bangalore,Unfurnished,Yelahanka,22990000.0,6966,Villa,True,False
+13.07808208,77.65328979,1040.0,2,Bangalore,Unfurnished,Hennur,4500000.0,4326,Apartment,True,False
+12.8832407,77.61135864,2000.0,3,Bangalore,Furnished,Arakere,35000000.0,17500,Independent House,True,False
+12.9698,77.74994659,1120.0,2,Bangalore,Semi-Furnished,Whitefield,5100000.0,4553,Villa,False,False
+12.89678288,77.60566711,2450.0,3,Bangalore,Semi-Furnished,Bilekahalli,15000000.0,6122,Apartment,True,False
+12.88518429,77.70491028,1159.0,2,Bangalore,Unfurnished,Chikkanayakanahalli at Off Sarjapur,7280000.0,6281,Apartment,False,True
+12.78622627,77.69397736,1670.0,0,Bangalore,Unfurnished,Chandapura,4342001.0,2600,Residential Plot,False,False
+13.03188038,77.70296478,900.0,0,Bangalore,Unfurnished,Margondanahalli,2385000.0,2650,Residential Plot,True,False
+13.05908966,77.6215744,2421.0,4,Bangalore,Unfurnished,Thanisandra,21000025.0,8674,Apartment,True,False
+13.0434618,77.5644455,2400.0,2,Bangalore,Semi-Furnished,RMV Extension Stage 2,30000000.0,12500,Independent House,True,False
+13.08038044,77.62081146,2400.0,0,Bangalore,Unfurnished,Sampigehalli,20000000.0,8333,Residential Plot,False,False
+13.14178371,77.6843338,1431.0,3,Bangalore,Unfurnished,Bagaluru Near Yelahanka,8400000.0,5870,Apartment,False,True
+12.91773701,77.48809052,1430.0,3,Bangalore,Unfurnished,Kengeri Satellite Town,7000000.0,4895,Apartment,True,False
+12.84661865,77.58781433,1115.0,2,Bangalore,Unfurnished,Gottigere,8500000.0,7623,Apartment,True,False
+12.89845562,77.52218628,1420.0,3,Bangalore,Unfurnished,RR Nagar,7700000.0,5422,Apartment,True,False
+13.08345985,77.54181671,1070.0,2,Bangalore,Unfurnished,Shingapura,5532500.0,5170,Apartment,False,True
+12.77934361,77.6421051,1500.0,0,Bangalore,Unfurnished,Jigani,3760512.0,2507,Residential Plot,False,False
+12.9788847,77.75788879,1630.0,3,Bangalore,Unfurnished,Whitefield Hope Farm Junction,10718489.0,6575,Apartment,False,True
+13.08168697,77.73755646,1100.0,0,Bangalore,Unfurnished,Bommenahalli,2739000.0,2490,Residential Plot,True,False
+12.86814117,77.6171875,1320.0,2,Bangalore,Unfurnished,Bettadasanapura,8880000.0,6727,Apartment,False,True
+13.02094936,77.55200958,2610.0,4,Bangalore,Unfurnished,Yeshwantpur,31320000.0,12000,Apartment,True,False
+12.94031906,77.52520752,1739.0,3,Bangalore,Unfurnished,Nayandahalli,15787570.0,9078,Apartment,True,False
+13.12415314,77.5672226,1116.0,3,Bangalore,Unfurnished,Yelahanka,8128000.0,7283,Apartment,False,True
+12.92621517,77.64051056,2453.0,4,Bangalore,Unfurnished,Koramangala,29214736.0,11909,Apartment,True,False
+13.01866913,77.6792984,1430.0,3,Bangalore,Unfurnished,Ramamurthy Nagar,7800000.0,5454,Apartment,True,False
+12.88646221,77.45150757,1118.0,2,Bangalore,Unfurnished,Kumbalgodu,8500000.0,7602,Apartment,True,False
+12.8915987,77.70555878,600.0,1,Bangalore,Unfurnished,Chikkanayakanahalli at Off Sarjapur,4544999.0,7574,Apartment,False,True
+12.85548973,77.56715393,1360.0,3,Bangalore,Semi-Furnished,Anjanapura,5450000.0,4007,Apartment,True,False
+12.76386642,77.67650604,1500.0,0,Bangalore,Unfurnished,Marsur,4949035.0,3299,Residential Plot,False,False
+12.77873993,77.70774841,1200.0,0,Bangalore,Unfurnished,Marsur,3750348.0,3125,Residential Plot,False,False
+13.06958103,77.63317108,1674.0,3,Bangalore,Unfurnished,Thanisandra,14395447.0,8604,Apartment,False,True
+13.06958103,77.63317108,1281.0,2,Bangalore,Unfurnished,Thanisandra,11339807.0,8859,Apartment,False,True
+13.05253315,77.67751312,2890.0,4,Bangalore,Unfurnished,Budigere Cross,24000000.0,8304,Apartment,False,True
+12.92391682,80.14369202,876.0,2,Chennai,Unfurnished,East Tambaram,6088200.0,6950,Apartment,True,False
+13.01270008,80.11706543,1150.0,2,Chennai,Semi-Furnished,Kovur,5500000.0,4782,Independent House,True,False
+13.11693954,80.23558807,959.0,2,Chennai,Semi-Furnished,Perambur,6233500.0,6500,Apartment,False,False
+12.84094429,80.06285858,1200.0,3,Chennai,Unfurnished,Guduvancheri,5150000.0,4291,Villa,False,False
+12.89368057,80.06387329,865.0,0,Chennai,Unfurnished,Mannivakkam,2248135.0,2599,Residential Plot,True,False
+12.78983879,80.24971771,2294.0,3,Chennai,Semi-Furnished,Kovalam,9376000.0,4087,Villa,True,False
+12.84094429,80.06285858,1050.0,3,Chennai,Unfurnished,Guduvancheri,4890000.0,4657,Independent House,False,False
+12.78813457,80.20418549,700.0,0,Chennai,Unfurnished,Kelambakkam,1611000.0,2301,Residential Plot,False,False
+13.12822533,80.20769501,1300.0,3,Chennai,Unfurnished,Kolathur,7000000.0,5384,Independent House,False,False
+12.891222,80.17236328,1200.0,0,Chennai,Unfurnished,Sithalapakkam,5700000.0,4750,Residential Plot,False,True
+13.0381918,80.15571594,1085.0,3,Chennai,Unfurnished,Porur,7400000.0,6820,Apartment,False,False
+13.09316826,80.10479736,3442.0,0,Chennai,Unfurnished,Avadi,13079600.0,3800,Residential Plot,True,False
+13.1132288,80.09547424,1000.0,3,Chennai,Unfurnished,Avadi,4290163.0,4290,Villa,False,False
+12.51021671,79.88493347,7000.0,0,Chennai,Unfurnished,Maduranthakam,2800000.0,400,Residential Plot,True,False
+13.09310818,80.13756561,1183.0,3,Chennai,Unfurnished,Ayapakkam,6400000.0,5409,Apartment,True,False
+13.12891769,80.20206451,462.0,1,Chennai,Unfurnished,Kolathur,3700000.0,8008,Apartment,True,False
+13.23715591,80.16423035,750.0,0,Chennai,Unfurnished,Cholavaram,1875000.0,2500,Residential Plot,False,False
+12.89339638,80.23468018,495.0,1,Chennai,Unfurnished,Sholinganallur,3205000.0,6474,Apartment,False,True
+12.78185844,80.21813202,757.0,2,Chennai,Unfurnished,Kelambakkam,3820560.0,5046,Villa,False,False
+13.0134697,80.16589355,1914.0,3,Chennai,Unfurnished,Manapakkam,9800000.0,5120,Apartment,False,True
+13.04762363,80.14891815,1525.0,3,Chennai,Semi-Furnished,Porur,10757027.0,7053,Apartment,True,False
+13.09245777,80.13735199,1239.0,0,Chennai,Unfurnished,Ayapakkam,49566000.0,40004,Residential Plot,False,False
+13.02585506,80.11375427,818.0,2,Chennai,Unfurnished,Mangadu,4099000.0,5011,Apartment,True,False
+12.86039925,80.19612122,2042.0,3,Chennai,Unfurnished,Ottiyambakkam,11231000.0,5500,Villa,True,False
+12.78571415,79.81611633,800.0,2,Chennai,Unfurnished,Walajabad,2600000.0,3250,Villa,False,False
+13.08472061,80.23839569,1520.0,3,Chennai,Unfurnished,Kilpauk,18240000.0,12000,Apartment,True,False
+13.11770153,80.03213501,1225.0,0,Chennai,Unfurnished,Thirunindravur,1470000.0,1200,Residential Plot,True,False
+12.95519829,80.24005127,1734.0,3,Chennai,Unfurnished,Perungudi,13003266.0,7499,Apartment,False,True
+12.9711256,80.25946045,7800.0,0,Chennai,Unfurnished,Kottivakkam,97500000.0,12500,Residential Plot,True,False
+12.8077631,80.21679688,2117.0,4,Chennai,Unfurnished,Padur,11325950.0,5350,Villa,True,False
+12.98309612,80.26016235,1755.0,3,Chennai,Semi-Furnished,Thiruvanmiyur,14500000.0,8262,Independent Floor,True,False
+12.90998745,80.20388794,1800.0,0,Chennai,Unfurnished,Perumbakkam,10350000.0,5750,Residential Plot,False,False
+13.13927364,80.10925293,1400.0,0,Chennai,Unfurnished,Kovilpathagai,3500000.0,2500,Residential Plot,False,False
+12.98567963,80.21110535,956.0,2,Chennai,Unfurnished,Velachery,6900000.0,7217,Apartment,False,True
+12.94263458,80.1786499,1662.0,3,Chennai,Unfurnished,Medavakkam,10886100.0,6550,Villa,False,True
+13.13385773,80.19743347,1080.0,2,Chennai,Unfurnished,Kolathur,5700000.0,5277,Apartment,True,False
+12.94704437,80.20948029,7200.0,0,Chennai,Unfurnished,Pallikaranai Flyover,36000000.0,5000,Residential Plot,True,False
+12.99058247,80.11393738,1200.0,0,Chennai,Unfurnished,Thiruneermalai,3500000.0,2916,Residential Plot,True,False
+12.99287796,80.09859467,1200.0,2,Chennai,Semi-Furnished,Kundrathur,5000000.0,4166,Independent Floor,True,False
+13.02923107,80.15898132,1053.0,3,Chennai,Unfurnished,Porur,6316947.0,5999,Apartment,True,False
+12.97108269,80.05910492,5000.0,0,Chennai,Unfurnished,Kundrathur,10000000.0,2000,Residential Plot,True,False
+13.0220108,80.26270294,4900.0,4,Chennai,Semi-Furnished,Raja Annamalai Puram,85000000.0,17346,Apartment,True,False
+12.94908524,80.2074585,965.0,2,Chennai,Unfurnished,Madipakkam,7867827.0,8153,Apartment,True,False
+13.1932497,80.19197845,735.0,0,Chennai,Unfurnished,Padianallur,1471000.0,2001,Residential Plot,True,False
+12.88183308,80.1987381,1650.0,3,Chennai,Unfurnished,Perumbakkam,7345000.0,4451,Apartment,False,True
+12.94764233,80.24999237,600.0,1,Chennai,Unfurnished,Neelankarai,4300000.0,7166,Independent House,True,False
+13.00756836,80.11125183,1175.0,2,Chennai,Semi-Furnished,Kovur,6462500.0,5500,Apartment,False,True
+13.19328308,80.27079773,1100.0,0,Chennai,Unfurnished,Manali New Town,1980000.0,1800,Residential Plot,False,False
+13.08482361,80.17127991,1295.0,3,Chennai,Unfurnished,Mogappair East,7770012.0,6000,Apartment,True,False
+12.85808563,80.18704224,1500.0,0,Chennai,Unfurnished,Ottiyabakkam,3900003.0,2600,Residential Plot,True,False
+12.95771694,80.18444061,852.0,2,Chennai,Semi-Furnished,Kilkattalai,5100000.0,5985,Apartment,False,False
+13.03607273,80.11901855,843.0,0,Chennai,Unfurnished,Iyappanthangal,5057000.0,5998,Residential Plot,True,False
+13.07053185,80.15994263,1260.0,3,Chennai,Unfurnished,Mogappair,7686000.0,6100,Apartment,True,False
+12.83592415,80.2339325,1445.0,3,Chennai,Semi-Furnished,Navallur,10000000.0,6920,Apartment,True,False
+12.90267563,80.19727325,2336.0,4,Chennai,Unfurnished,Perumbakkam,13000000.0,5565,Villa,True,False
+12.93717575,80.11122894,1193.0,0,Chennai,Unfurnished,tambaram west,3577807.0,2999,Residential Plot,False,False
+12.93427277,80.1607666,1250.0,0,Chennai,Unfurnished,Sembakkam,6000000.0,4800,Residential Plot,False,False
+12.93802547,80.23806,905.0,2,Chennai,Semi-Furnished,Kotivakkam,5500000.0,6077,Apartment,True,False
+12.91108227,80.20339203,1326.0,2,Chennai,Unfurnished,Medavakkam,5636000.0,4250,Apartment,False,True
+12.90614605,80.18418884,1500.0,3,Chennai,Unfurnished,Vengaivasal,7900000.0,5266,Apartment,True,False
+13.11671734,80.03390503,850.0,0,Chennai,Unfurnished,Thirunindravur,1190000.0,1400,Residential Plot,False,False
+12.68399525,79.98334503,1502.0,0,Chennai,Unfurnished,Chengalpattu,2739000.0,1823,Residential Plot,True,False
+13.0294714,80.18211365,1100.0,3,Chennai,Unfurnished,Ramapuram,6000000.0,5454,Independent House,True,False
+12.51021671,79.88493347,1000.0,0,Chennai,Unfurnished,Maduranthakam,950000.0,950,Residential Plot,True,False
+12.92654896,80.09853363,1003.0,0,Chennai,Unfurnished,Lakshmipuram Extension,2907600.0,2898,Residential Plot,False,False
+13.07352066,80.17062378,995.0,2,Chennai,Semi-Furnished,Mogappair,5800000.0,5829,Apartment,False,True
+12.86586761,80.13985443,900.0,2,Chennai,Unfurnished,Nallambakkam,4600000.0,5111,Villa,False,True
+13.05895042,80.24346924,1340.0,3,Chennai,Unfurnished,Nungambakkam,19430000.0,14500,Apartment,False,True
+13.1132288,80.09547424,1117.0,3,Chennai,Unfurnished,Avadi,4490241.0,4019,Villa,False,False
+13.12520504,80.24224854,1260.0,0,Chennai,Unfurnished,Perambur,9500000.0,7539,Residential Plot,True,False
+12.89678001,80.22458649,962.0,2,Chennai,Unfurnished,Sholinganallur,6000000.0,6237,Apartment,True,False
+13.11345768,80.15406799,883.0,2,Chennai,Unfurnished,Ambattur,5209700.0,5900,Apartment,True,False
+12.89306927,80.23228455,1296.0,3,Chennai,Semi-Furnished,Sholinganallur,8730000.0,6736,Apartment,True,False
+12.94526768,80.25388336,2578.0,0,Chennai,Unfurnished,Neelankarai,26852239.0,10419,Residential Plot,True,False
+13.02125168,80.16418457,820.0,2,Chennai,Unfurnished,Mugalivakkam,4556000.0,5556,Apartment,False,False
+13.04618645,80.09487915,1380.0,2,Chennai,Unfurnished,Poonamallee,7957200.0,5766,Villa,True,False
+12.86159992,80.13890076,865.0,0,Chennai,Unfurnished,Rattinamangalam,2205750.0,2550,Residential Plot,False,True
+13.04471874,80.09698486,784.0,2,Chennai,Unfurnished,Poonamallee,3764200.0,4801,Independent House,False,False
+12.89710045,80.20729828,1400.0,0,Chennai,Unfurnished,Sholinganallur,8050000.0,5750,Residential Plot,True,False
+13.03052902,80.03804779,880.0,2,Chennai,Unfurnished,Mevalurkuppam,3079120.0,3499,Apartment,True,False
+12.99769974,80.09719849,846.0,0,Chennai,Unfurnished,Kundrathur,2749500.0,3250,Residential Plot,True,False
+12.99671936,80.09750366,1879.0,0,Chennai,Unfurnished,Kovur,8453621.0,4499,Residential Plot,False,True
+12.83745193,80.23271179,1468.0,3,Chennai,Unfurnished,Egattur,11120100.0,7575,Apartment,False,True
+13.13993359,80.2051239,1300.0,2,Chennai,Unfurnished,Kolathur,9900000.0,7615,Independent House,True,False
+12.86455727,80.07435608,871.0,2,Chennai,Unfurnished,Urapakkam,3277348.0,3762,Apartment,False,False
+12.6721859,79.96269989,800.0,2,Chennai,Unfurnished,Chengalpattu,2719200.0,3399,Independent House,False,False
+13.24670506,80.15649414,783.0,0,Chennai,Unfurnished,Karanodai,861300.0,1100,Residential Plot,True,False
+12.89339638,80.23468018,690.0,2,Chennai,Unfurnished,Sholinganallur,4519500.0,6550,Apartment,False,True
+12.89678001,80.22458649,968.0,2,Chennai,Unfurnished,Sholinganallur,6135000.0,6337,Apartment,True,False
+12.8941946,80.22545624,941.0,2,Chennai,Unfurnished,Sholinganallur,10591422.0,11255,Apartment,True,False
+12.86455727,80.07435608,1088.0,2,Chennai,Unfurnished,Urapakkam,4900000.0,4503,Independent House,True,False
+12.93717575,80.11122894,1099.0,0,Chennai,Unfurnished,tambaram west,3295555.0,2998,Residential Plot,True,False
+13.1932497,80.19197845,1000.0,0,Chennai,Unfurnished,Padianallur,2500000.0,2500,Residential Plot,True,False
+12.91378212,80.08885193,955.0,2,Chennai,Unfurnished,Perungalathur,5772818.0,6044,Apartment,False,True
+12.77599621,80.21342468,1249.0,3,Chennai,Unfurnished,Thaiyur,4744951.0,3799,Apartment,False,True
+12.96507263,80.19549561,1069.0,2,Chennai,Unfurnished,Madipakkam,7530740.0,7044,Apartment,False,True
+12.79046154,80.20379639,700.0,0,Chennai,Unfurnished,Pudupakkam,2450000.0,3500,Residential Plot,True,False
+12.78499126,80.21786499,1002.0,2,Chennai,Unfurnished,Kelambakkam,3757500.0,3750,Apartment,True,False
+12.89306927,80.23228455,1296.0,3,Chennai,Semi-Furnished,Sholinganallur,8815000.0,6801,Apartment,True,False
+13.3015604,80.21665192,800.0,0,Chennai,Unfurnished,Minjur,1320000.0,1650,Residential Plot,False,False
+28.61945724,77.05670929,675.0,2,Delhi,Semi-Furnished,Uttam Nagar,3600000.0,5333,Independent Floor,True,False
+28.58855057,77.30499268,1100.0,2,Delhi,Unfurnished,New Ashok Nagar,9500000.0,8636,Apartment,True,False
+28.63562965,77.22561646,6521.0,4,Delhi,Unfurnished,Barakhamba Road,848418485.0,130105,Villa,True,False
+28.56174278,77.21686554,890.0,2,Delhi,Unfurnished,Gautam Nagar,9800000.0,11011,Independent Floor,True,False
+28.53347588,77.19955444,2745.0,3,Delhi,Unfurnished,Navjeevan Vihar,56262655.0,20496,Independent Floor,True,False
+28.57110023,77.07225037,2000.0,3,Delhi,Semi-Furnished,Sector 8 Dwarka,16100000.0,8050,Independent Floor,True,False
+28.62427139,77.03356171,450.0,1,Delhi,Semi-Furnished,Dwarka Mor,2165000.0,4811,Independent Floor,True,False
+28.62454987,77.13989258,900.0,0,Delhi,Unfurnished,Naraina,1100000.0,1222,Residential Plot,False,False
+28.73556519,77.0954895,810.0,3,Delhi,Semi-Furnished,Sector 25 Rohini,6500000.0,8024,Independent Floor,True,False
+28.57893944,77.16504669,2253.0,3,Delhi,Unfurnished,Anand Niketan,64616165.0,28680,Independent Floor,True,False
+28.61928177,77.03333282,650.0,2,Delhi,Semi-Furnished,Dwarka Mor,3200000.0,4923,Independent Floor,True,False
+28.54725456,77.20079803,3600.0,4,Delhi,Semi-Furnished,Hauz Khas,75000000.0,20833,Independent Floor,True,False
+28.58435059,77.05776215,1800.0,4,Delhi,Semi-Furnished,Sector 10 Dwarka,17800000.0,9888,Apartment,True,False
+28.56705093,77.27355957,2741.0,3,Delhi,Unfurnished,New Friends Colony,54616165.0,19925,Independent Floor,True,False
+28.72890472,77.0876236,1500.0,3,Delhi,Semi-Furnished,Paschim Vihar,15700000.0,10466,Apartment,True,False
+28.73556519,77.0954895,550.0,2,Delhi,Semi-Furnished,Sector 25 Rohini,2900000.0,5272,Independent Floor,True,False
+28.6262207,77.03955078,585.0,2,Delhi,Semi-Furnished,Dwarka Mor,2274000.0,3887,Independent Floor,True,False
+28.67728996,77.15930176,2852.0,3,Delhi,Unfurnished,Jor bagh,141919191.0,49761,Independent Floor,True,False
+28.54306221,77.21394348,4500.0,4,Delhi,Semi-Furnished,Panchsheel Park,120000000.0,26666,Independent Floor,False,False
+28.7141819,77.06755066,700.0,2,Delhi,Semi-Furnished,Sector 21 Rohini,5400000.0,7714,Independent Floor,True,False
+28.56010056,77.2193222,6952.0,4,Delhi,Unfurnished,Uday Park,459559599.0,66104,Independent House,True,False
+28.64315033,77.32295227,1800.0,4,Delhi,Semi-Furnished,Kaushambi,17500000.0,9722,Independent Floor,True,False
+28.67728996,77.15930176,6952.0,4,Delhi,Unfurnished,Jor bagh,895494949.0,128811,Independent House,True,False
+28.55949974,77.21679688,5412.0,4,Delhi,Unfurnished,Niti Bagh,549491922.0,101532,Villa,True,False
+28.6241684,77.0315094,600.0,2,Delhi,Furnished,Dwarka Mor,2200000.0,3666,Independent Floor,True,False
+28.6262207,77.03955078,550.0,2,Delhi,Semi-Furnished,Dwarka Mor,2725000.0,4954,Independent Floor,True,False
+28.62089157,77.0579834,720.0,2,Delhi,Semi-Furnished,Uttam Nagar,3700000.0,5138,Independent Floor,True,False
+28.57413292,77.16131592,2525.0,3,Delhi,Unfurnished,West End,60101010.0,23802,Independent Floor,True,False
+28.53791237,77.23629761,1953.0,3,Delhi,Semi-Furnished,Greater Kailash,29900000.0,15309,Independent Floor,True,False
+28.61930084,77.03330231,600.0,2,Delhi,Unfurnished,Dwarka Mor,2200000.0,3666,Apartment,True,False
+28.6243782,77.06337738,1000.0,3,Delhi,Semi-Furnished,Uttam Nagar,5251000.0,5251,Apartment,True,False
+28.67728996,77.15930176,2253.0,3,Delhi,Unfurnished,Jor bagh,84912998.0,37688,Independent Floor,True,False
+28.54709053,77.30516052,270.0,0,Delhi,Unfurnished,Shaheen Bagh,360000.0,1333,Residential Plot,False,False
+28.62427139,77.03356171,560.0,2,Delhi,Semi-Furnished,Dwarka Mor,2652000.0,4735,Independent Floor,True,False
+28.56470108,77.19415283,2556.0,4,Delhi,Semi-Furnished,Safdarjung Enclave,62500000.0,24452,Independent Floor,True,False
+28.53398132,77.24250031,2700.0,4,Delhi,Semi-Furnished,Greater Kailash,59500000.0,22037,Independent Floor,True,False
+28.63200569,77.2844162,810.0,3,Delhi,Semi-Furnished,Shakarpur Khas,6500000.0,8024,Apartment,True,False
+28.55195999,77.23581696,1872.0,3,Delhi,Semi-Furnished,Greater kailash 1,37499999.0,20032,Independent Floor,True,False
+28.71444893,77.09804535,900.0,3,Delhi,Semi-Furnished,rohini sector 5,5100000.0,5666,Independent Floor,True,False
+28.56125832,77.19052124,4562.0,5,Delhi,Unfurnished,Safdarjung Enclave,274611611.0,60195,Villa,True,False
+28.62300682,77.04353333,750.0,3,Delhi,Semi-Furnished,Nawada,5000000.0,6666,Independent Floor,True,False
+28.62089157,77.0579834,550.0,2,Delhi,Furnished,Uttam Nagar,3600000.0,6545,Independent Floor,True,False
+28.55988312,77.15867615,2000.0,3,Delhi,Semi-Furnished,Vasant Vihar,65000000.0,32500,Independent Floor,True,False
+28.69132233,77.18333435,945.0,3,Delhi,Semi-Furnished,Ashok Vihar,9500000.0,10052,Independent Floor,False,False
+28.55542183,77.20988464,2251.0,3,Delhi,Unfurnished,Hauz Khas,46529295.0,20670,Independent Floor,True,False
+28.71444893,77.09804535,250.0,1,Delhi,Semi-Furnished,rohini sector 5,750000.0,3000,Independent Floor,True,False
+28.52120781,77.1789856,1450.0,3,Delhi,Semi-Furnished,Mehrauli,7100000.0,4896,Apartment,True,False
+28.5332737,77.20761871,1800.0,3,Delhi,Unfurnished,Malviya Nagar,22000000.0,12222,Independent Floor,True,False
+28.61727142,77.05036163,405.0,1,Delhi,Semi-Furnished,Uttam Nagar,1650000.0,4074,Apartment,True,False
+28.55739021,77.15714264,6521.0,4,Delhi,Unfurnished,Vasant Vihar,356416199.0,54656,Independent House,True,False
+28.55765915,77.21248627,2741.0,4,Delhi,Unfurnished,Gulmohar park,174114444.0,63522,Villa,True,False
+28.61944199,77.03334045,630.0,2,Delhi,Unfurnished,Dwarka Mor,2500000.0,3968,Apartment,True,False
+28.56179619,77.04177856,900.0,2,Delhi,Semi-Furnished,Sector 23B Dwarka,4300000.0,4777,Independent Floor,True,False
+28.57442284,77.08158112,900.0,3,Delhi,Semi-Furnished,Palam,4200000.0,4666,Independent Floor,True,False
+28.59464645,77.03382874,900.0,2,Delhi,Unfurnished,Sector 13 Dwarka,9500000.0,10555,Apartment,True,False
+28.63875389,77.07380676,2900.0,4,Delhi,Semi-Furnished,vikaspuri,22500000.0,7758,Independent Floor,True,False
+28.55345917,77.24258423,1440.0,3,Delhi,Semi-Furnished,Greater Kailash,22500000.0,15625,Independent Floor,True,False
+28.50360489,77.30271149,450.0,0,Delhi,Unfurnished,Badarpur,650000.0,1444,Residential Plot,True,False
+28.44397926,77.14474487,1125.0,3,Delhi,Semi-Furnished,Mandi,6000000.0,5333,Apartment,True,False
+28.72890472,77.0876236,1450.0,4,Delhi,Semi-Furnished,Rohini sector 24,18500000.0,12758,Independent Floor,True,False
+28.55739021,77.15714264,6251.0,5,Delhi,Unfurnished,Vasant Vihar,654616166.0,104721,Independent House,True,False
+28.65803719,77.09088898,5400.0,8,Delhi,Semi-Furnished,Paschim Vihar,80000000.0,14814,Independent House,True,False
+28.63875389,77.07380676,1125.0,3,Delhi,Semi-Furnished,vikaspuri,15000000.0,13333,Independent Floor,True,False
+28.6262207,77.03955078,625.0,2,Delhi,Furnished,Dwarka Mor,3470000.0,5552,Independent Floor,True,False
+28.61544228,77.04719543,500.0,2,Delhi,Unfurnished,Uttam Nagar,1800000.0,3600,Apartment,True,False
+28.71469879,77.12362671,1350.0,3,Delhi,Unfurnished,Rohini Sector 9,18000000.0,13333,Apartment,True,False
+28.66818619,77.12760925,4950.0,4,Delhi,Semi-Furnished,Punjabi Bagh,95000000.0,19191,Independent Floor,True,False
+28.52456093,77.14914703,1650.0,3,Delhi,Semi-Furnished,Vasant Kunj,26000000.0,15757,Apartment,True,False
+28.55949974,77.21679688,2253.0,3,Delhi,Unfurnished,Niti Bagh,47844848.0,21236,Independent Floor,True,False
+28.73556519,77.0954895,820.0,3,Delhi,Semi-Furnished,Sector 25 Rohini,5900000.0,7195,Independent Floor,True,False
+28.57962227,77.0511322,2600.0,4,Delhi,Semi-Furnished,Sector 19 Dwarka,21500000.0,8269,Apartment,True,False
+28.68883896,77.26747894,900.0,3,Delhi,Semi-Furnished,Shahdara,5500000.0,6111,Independent Floor,True,False
+28.54276657,77.20674133,6952.0,4,Delhi,Unfurnished,Sarvpriya Vihar,154619191.0,22240,Independent Floor,True,False
+28.68412018,77.06329346,600.0,2,Delhi,Semi-Furnished,Nangloi,2500000.0,4166,Apartment,True,False
+28.4932766,77.33401489,360.0,0,Delhi,Unfurnished,Jaitpur,500000.0,1388,Residential Plot,False,False
+28.55765915,77.21248627,2741.0,3,Delhi,Unfurnished,Gulmohar park,54616265.0,19925,Independent Floor,True,False
+28.52655983,77.26285553,1800.0,3,Delhi,Unfurnished,Kalkaji,20000000.0,11111,Independent Floor,True,False
+28.55772781,77.25847626,7200.0,8,Delhi,Semi-Furnished,Kailash hills,80000000.0,11111,Independent House,True,False
+28.53616524,77.19776154,2400.0,4,Delhi,Semi-Furnished,Sarvodaya Enclave,90000000.0,37500,Independent Floor,True,False
+28.56175613,77.2483139,900.0,2,Delhi,Semi-Furnished,Greater Kailash,10000000.0,11111,Independent Floor,True,False
+28.49037933,77.18099213,1300.0,3,Delhi,Semi-Furnished,Chattarpur,4999000.0,3845,Independent Floor,True,False
+28.48973083,77.32264709,450.0,0,Delhi,Unfurnished,Mithapur Extension,625000.0,1388,Residential Plot,False,False
+28.62427139,77.03356171,1080.0,4,Delhi,Semi-Furnished,Dwarka Mor,7980000.0,7388,Independent Floor,True,False
+28.58186722,77.06955719,2400.0,4,Delhi,Semi-Furnished,Sector 9 Dwarka,18200000.0,7583,Apartment,True,False
+28.54448891,77.2288208,2750.0,4,Delhi,Furnished,Panchsheel Enclave,87500000.0,31818,Independent Floor,True,False
+28.58030128,77.26126862,850.0,2,Delhi,Unfurnished,Siddhartha Extension,12000000.0,14117,Apartment,True,False
+28.57413292,77.16131592,4562.0,4,Delhi,Unfurnished,West End,379449494.0,83176,Villa,True,False
+28.72890472,77.0876236,1500.0,4,Delhi,Semi-Furnished,Rohini sector 24,12500000.0,8333,Independent Floor,True,False
+28.73556519,77.0954895,1900.0,4,Delhi,Semi-Furnished,Sector 25 Rohini,19000000.0,10000,Independent Floor,True,False
+28.6001606,77.22097778,7041.0,5,Delhi,Unfurnished,Prithviraj Road,321922929.0,45721,Independent Floor,True,False
+28.55765915,77.21248627,4562.0,4,Delhi,Unfurnished,Gulmohar park,84191926.0,18455,Independent Floor,True,False
+28.56310081,77.05092621,1700.0,3,Delhi,Furnished,Sector 23 Dwarka,15000000.0,8823,Apartment,True,False
+28.53881073,77.2489624,1125.0,2,Delhi,Unfurnished,Chittaranjan Park,14000000.0,12444,Independent Floor,True,False
+28.67122078,77.08216858,2025.0,4,Delhi,Furnished,Paschim Vihar,28000000.0,13827,Independent Floor,True,False
+28.55079269,77.29772186,900.0,0,Delhi,Unfurnished,Shaheen Bagh Jamia Nagar,1200000.0,1333,Residential Plot,False,False
+28.6300106,77.02949524,930.0,3,Delhi,Semi-Furnished,Nawada,4321000.0,4646,Independent Floor,True,False
+28.49676323,77.16360474,1080.0,3,Delhi,Semi-Furnished,SULTANPUR,7000000.0,6481,Independent Floor,True,False
+28.52631378,77.14366913,5852.0,4,Delhi,Unfurnished,Vasant Kunj,219299599.0,37474,Independent House,True,False
+28.74324226,77.19770813,2200.0,4,Delhi,Unfurnished,Burari,9500000.0,4318,Apartment,True,False
+28.67461967,77.18017578,1000.0,3,Delhi,Semi-Furnished,Shastri Nagar,10500000.0,10500,Independent Floor,True,False
+,,4200.0,4,Gurgaon,Semi-Furnished,Dlf Phase 3,140000.0,35,Independent/Builder Floor,,
+,,1755.0,3,Gurgaon,Semi-Furnished,Sector 83 Gurgaon,11000000.0,6267,Apartment,,
+,,2650.0,4,Gurgaon,Semi-Furnished,Sector 3 Gurgaon,22500000.0,8490,Apartment,,
+,,2450.0,3,Gurgaon,Semi-Furnished,Sector 104 Gurgaon,27900000.0,11387,Apartment,,
+,,1360.0,2,Gurgaon,Semi-Furnished,Sector 81 Gurgaon,9700000.0,7132,Apartment,,
+,,11500.0,5,Gurgaon,Semi-Furnished,Sector 42 Gurgaon,550000000.0,43478,Apartment,,
+,,1659.0,3,Gurgaon,Semi-Furnished,Sector 78 Gurgaon,11000000.0,6630,Apartment,,
+,,1261.0,2,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,15500000.0,12291,Apartment,,
+,,1550.0,3,Gurgaon,Semi-Furnished,Sector 88B Gurgaon,13000000.0,8387,Independent/Builder Floor,,
+,,1420.0,2,Gurgaon,Semi-Furnished,Sector 83 Gurgaon,9900000.0,6971,Apartment,,
+,,1930.0,3,Gurgaon,Semi-Furnished,Sector 91 Gurgaon,15000000.0,6994,Apartment,,
+,,3300.0,4,Gurgaon,Semi-Furnished,Sector 72 Gurgaon,60000000.0,18181,Apartment,,
+,,2027.0,3,Gurgaon,Semi-Furnished,Sector 47 Gurgaon,23500000.0,11593,Apartment,,
+,,2200.0,3,Gurgaon,Semi-Furnished,Sector 77 Gurgaon,22000000.0,10000,Apartment,,
+,,2459.0,3,Gurgaon,Semi-Furnished,Palam Vihar,20000000.0,8133,Independent/Builder Floor,,
+,,2407.0,4,Gurgaon,Unknown,Sector-33 Sohna,26000000.0,10801,Apartment,,
+,,2985.0,3,Gurgaon,Semi-Furnished,Sector 59 Gurgaon,53500000.0,17922,Apartment,,
+,,1692.0,3,Gurgaon,Semi-Furnished,Sector 68 Gurgaon,16500000.0,9751,Apartment,,
+,,6800.0,4,Gurgaon,Semi-Furnished,Sector 42 Gurgaon,330000000.0,48529,Apartment,,
+,,1425.0,2,Gurgaon,Semi-Furnished,Sector 84 Gurgaon,11000000.0,7719,Apartment,,
+,,2050.0,3,Gurgaon,Unfurnished,Sector 65 Gurgaon,26500000.0,13000,Apartment,,
+,,1350.0,2,Gurgaon,Semi-Furnished,Sector 70 Gurgaon,11200000.000000002,8296,Apartment,,
+,,2072.9,3,Gurgaon,Semi-Furnished,Sector 108 Gurgaon,37000000.0,17849,Apartment,,
+,,4848.0,4,Gurgaon,Semi-Furnished,Sector 112 Gurgaon,60000000.0,11344,Apartment,,
+,,1672.0,3,Gurgaon,Semi-Furnished,Sector 76 Gurgaon,17800000.0,10632,Apartment,,
+,,1449.0,2,Gurgaon,Semi-Furnished,Sector 66 Gurgaon,19000000.0,13112,Apartment,,
+,,2427.0,3,Gurgaon,Unfurnished,Sector 58 Gurgaon,130000.0,53,Apartment,,
+,,1650.0,3,Gurgaon,Semi-Furnished,Gwal Pahari,14000000.0,9790,Apartment,,
+,,2650.0,4,Gurgaon,Semi-Furnished,Sector 67 Gurgaon,35000000.0,13207,Apartment,,
+,,1755.0,3,Gurgaon,Semi-Furnished,Sector 90 Gurgaon,13000000.0,7407,Apartment,,
+,,2050.0,3,Gurgaon,Semi-Furnished,Sector 57 Gurgaon,15900000.0,9085,Independent/Builder Floor,,
+,,2217.0,3,Gurgaon,Semi-Furnished,Sector 113 Gurgaon,29000000.0,13080,Apartment,,
+,,2000.0,3,Gurgaon,Semi-Furnished,Sector 102 Gurgaon,19800000.0,9900,Apartment,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Sector 27 Gurgaon,23400000.0,10636,Independent/Builder Floor,,
+,,2423.0,3,Gurgaon,Semi-Furnished,Sector 28 Gurgaon,21500000.0,8873,Independent/Builder Floor,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Sector 74 Gurgaon,24200000.0,11657,Apartment,,
+,,3800.0,4,Gurgaon,Semi-Furnished,D Block Sushant Lok Phase 1,42500000.0,11184,Independent/Builder Floor,,
+,,1333.0,3,Gurgaon,Semi-Furnished,Dlf Phase 5,20000000.0,15003,Apartment,,
+,,1385.0,2,Gurgaon,Unknown,Sector 106 Gurgaon,9972000.0,7200,Apartment,,
+,,2054.0,3,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,28000000.0,13631,Apartment,,
+,,3363.0,3,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,62500000.0,18584,Apartment,,
+,,1437.0,3,Gurgaon,Unfurnished,Sector 70 Gurgaon,14000000.0,9742,Apartment,,
+,,3363.0,3,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,52500000.0,16178,Apartment,,
+,,3760.0,4,Gurgaon,Semi-Furnished,Sector 66 Gurgaon,62500000.0,16622,Apartment,,
+,,1790.0,3,Gurgaon,Semi-Furnished,Sector 82 Gurgaon,9900000.0,5530,Apartment,,
+,,2650.0,4,Gurgaon,Semi-Furnished,Sector 3 Gurgaon,26000000.0,9811,Apartment,,
+,,1812.0,3,Gurgaon,Semi-Furnished,Sector 69 Gurgaon,21000000.0,11589,Apartment,,
+,,1537.11,3,Gurgaon,Semi-Furnished,Sector 37C Gurgaon,9100000.0,5920,Apartment,,
+,,1976.0,3,Gurgaon,Semi-Furnished,Sector 36A Gurgaon,26000000.0,13157,Apartment,,
+,,2570.0,4,Gurgaon,Unfurnished,Sector 111 Gurgaon,36700000.0,14280,Apartment,,
+,,2610.0,4,Gurgaon,Semi-Furnished,Dlf Phase 5,51000000.0,19540,Apartment,,
+,,2875.0,4,Gurgaon,Semi-Furnished,Sector 103 Gurgaon,23500000.0,8173,Apartment,,
+,,800.0,2,Gurgaon,Semi-Furnished,Sector 67 Gurgaon,5500000.0,6875,Apartment,,
+,,1385.0,2,Gurgaon,Semi-Furnished,Sector 106 Gurgaon,9900000.0,7148,Apartment,,
+,,2047.0,3,Gurgaon,Semi-Furnished,Sector 67 Gurgaon,29000000.0,14167,Apartment,,
+,,1960.0,3,Gurgaon,Unknown,Sector 82 Gurgaon,13799999.999999998,7000,Apartment,,
+,,1549.0,3,Gurgaon,Semi-Furnished,Sector 61 Gurgaon,21000000.0,13557,Apartment,,
+,,1408.0,3,Gurgaon,Semi-Furnished,Dlf Phase 5,23700000.0,16832,Apartment,,
+,,2577.0,4,Gurgaon,Semi-Furnished,Sector 48 Gurgaon,28000000.0,10865,Apartment,,
+,,800.0,2,Gurgaon,Semi-Furnished,Sector 67 Gurgaon,6000000.0,7500,Apartment,,
+,,3400.0,4,Gurgaon,Semi-Furnished,Sector 110 Gurgaon,37500000.0,11029,Apartment,,
+,,929.0,2,Gurgaon,Semi-Furnished,Sector 82 Gurgaon,6500000.0,8125,Independent/Builder Floor,,
+,,2050.0,3,Gurgaon,Semi-Furnished,Dlf Phase 2,22500000.0,12500,Independent/Builder Floor,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Uppals Southend,22000000.0,9565,Independent/Builder Floor,,
+,,650.0,2,Gurgaon,Semi-Furnished,Sector 90 Gurgaon,3200000.0,4923,Apartment,,
+,,2050.0,3,Gurgaon,Semi-Furnished,Sector 66 Gurgaon,27500000.0,12910,Apartment,,
+,,2700.0,4,Gurgaon,Unfurnished,Sector 92 Gurgaon,19900000.0,7516,Independent/Builder Floor,,
+,,3500.0,5,Gurgaon,Unfurnished,Sector 31 Gurgaon,115000.0,32,Apartment,,
+,,2200.9,4,Gurgaon,Semi-Furnished,Sector 49 Gurgaon,21000000.0,9541,Apartment,,
+,,1650.0,3,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,27100000.0,16424,Apartment,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,27500000.0,13924,Apartment,,
+,,1740.0,4,Gurgaon,Semi-Furnished,Dlf Phase 5,24900000.000000004,15552,Apartment,,
+,,1415.0,2,Gurgaon,Semi-Furnished,Palam Vihar,9500000.0,6713,Apartment,,
+,,1665.0,3,Gurgaon,Semi-Furnished,Sector 106 Gurgaon,14500000.0,8708,Apartment,,
+,,2341.0,3,Gurgaon,Semi-Furnished,Sector 54 Gurgaon,35000000.0,14950,Apartment,,
+,,1481.0,2,Gurgaon,Semi-Furnished,Sector 103 Gurgaon,11500000.0,7765,Apartment,,
+,,2800.0,4,Gurgaon,Semi-Furnished,Sector 60 Gurgaon,39000000.0,13928,Apartment,,
+,,2367.0,4,Gurgaon,Semi-Furnished,Sector 43 Gurgaon,22000000.0,9294,Independent/Builder Floor,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Valley View Estate,15500000.0,6819,Apartment,,
+,,2651.0,3,Gurgaon,Semi-Furnished,Sector 54 Gurgaon,87500000.0,33006,Apartment,,
+,,6800.0,5,Gurgaon,Semi-Furnished,Sector 112 Gurgaon,85000000.0,12500,Apartment,,
+,,2700.0,6,Gurgaon,Unfurnished,Sector 45 Gurgaon,29500000.0,10925,Independent/Builder Floor,,
+,,2095.0,3,Gurgaon,Semi-Furnished,Sector 59 Gurgaon,39400000.0,18806,Apartment,,
+,,2050.0,4,Gurgaon,Semi-Furnished,Sector 65 Gurgaon,21000000.0,12000,Independent/Builder Floor,,
+,,6998.0,4,Gurgaon,Semi-Furnished,Dlf Phase 3,140000000.0,20005,Apartment,,
+,,1815.0,3,Gurgaon,Semi-Furnished,Sector 66 Gurgaon,26200000.0,14435,Apartment,,
+,,1758.0,3,Gurgaon,Semi-Furnished,Sector 108 Gurgaon,14700000.0,8361,Apartment,,
+,,2781.0,3,Gurgaon,Semi-Furnished,Sector 22 Gurgaon,36100000.0,12980,Apartment,,
+,,2567.0,4,Gurgaon,Semi-Furnished,Sector 48 Gurgaon,29500000.0,11492,Apartment,,
+,,4200.0,4,Gurgaon,Semi-Furnished,Sector 54 Gurgaon,100000000.0,23809,Apartment,,
+,,1705.0,3,Gurgaon,Semi-Furnished,Sector 59 Gurgaon,22500000.0,12434,Apartment,,
+,,2200.0,4,Gurgaon,Semi-Furnished,Sushant Lok Phase 1,37500000.0,17045,Independent/Builder Floor,,
+,,1296.0,2,Gurgaon,Semi-Furnished,Sector 67A Gurgaon,13500000.0,10416,Apartment,,
+,,1840.0,3,Gurgaon,Semi-Furnished,Sector 83 Gurgaon,12200000.0,6630,Apartment,,
+,,1450.0,2,Gurgaon,Semi-Furnished,Sector 103 Gurgaon,8700000.0,6000,Apartment,,
+,,1450.0,3,Gurgaon,Semi-Furnished,Sector 83 Gurgaon,12100000.0,8344,Apartment,,
+,,2050.0,3,Gurgaon,Semi-Furnished,Sector 81 Gurgaon,27500000.0,13157,Apartment,,
+,,1930.0,3,Gurgaon,Semi-Furnished,Sector 86 Gurgaon,17000000.0,8808,Apartment,,
+,,2050.0,3,Gurgaon,Semi-Furnished,Sector 95 Gurgaon,11500000.0,6571,Apartment,,
+,,2800.0,4,Gurgaon,Semi-Furnished,Dlf Phase 5,50000000.0,19223,Apartment,,
+17.19088173,78.64638519,1503.0,0,Hyderabad,Unfurnished,Ibrahimpatnam,2838833.0,1888,Residential Plot,False,False
+17.3284111,78.27433777,1900.0,3,Hyderabad,Semi-Furnished,Moinabad,7000000.0,3684,Independent House,False,False
+17.61547279,78.07430267,1650.0,0,Hyderabad,Unfurnished,Sangareddy,4300500.0,2606,Residential Plot,False,False
+17.61629677,77.95371246,1058.0,2,Hyderabad,Unfurnished,Sadashivpet,4390700.0,4150,Independent House,False,True
+17.13878632,78.39276886,1980.0,0,Hyderabad,Unfurnished,Mansanpally,3080000.0,1555,Residential Plot,False,False
+17.38865852,78.34960175,1300.0,2,Hyderabad,Semi-Furnished,Kokapet,4900000.0,3769,Apartment,False,False
+17.0470314,78.57463074,2943.0,0,Hyderabad,Unfurnished,Mirkhanpet,2452500.0,833,Residential Plot,False,False
+17.38865852,78.34960175,1300.0,2,Hyderabad,Semi-Furnished,Kokapet,4900000.0,3769,Apartment,False,False
+17.60798836,78.39220428,1660.0,0,Hyderabad,Unfurnished,Gagillapur,1452000.0,874,Residential Plot,False,False
+17.53359604,78.42243195,930.0,2,Hyderabad,Unfurnished,Gajulramaram Kukatpally,4600000.0,4946,Apartment,False,True
+17.34948158,78.40939331,4500.0,6,Hyderabad,Unfurnished,Janachaitanya Colony,23000000.0,5111,Independent Floor,True,False
+17.54118538,78.36506653,1617.0,3,Hyderabad,Unfurnished,Bachupally,10753050.0,6650,Apartment,False,True
+17.19962883,78.55003357,3024.0,0,Hyderabad,Unfurnished,Kongara Kalan,7710000.0,2549,Residential Plot,False,False
+17.56569481,78.53697968,1200.0,2,Hyderabad,Unfurnished,Devaryamjal,7500000.0,6250,Independent House,False,False
+17.27293968,78.4336319,2178.0,0,Hyderabad,Unfurnished,Shamshabad,1451758.0,666,Residential Plot,False,False
+17.40598297,78.39133453,1300.0,2,Hyderabad,Unfurnished,Shaikpet,12000000.0,9230,Apartment,True,False
+17.34218025,78.54678345,1485.0,0,Hyderabad,Unfurnished,Srisailam Highway,1352835.0,911,Residential Plot,False,False
+23.19274521,77.47131348,1200.0,2,Hyderabad,Furnished,Miyapur,3856000.0,3213,Apartment,False,False
+17.4146328,78.43876648,1952.0,3,Hyderabad,Unfurnished,Shaikpet,15793050.0,8090,Apartment,False,True
+17.38504028,78.48667145,1908.0,0,Hyderabad,Unfurnished,Meerkhanpet,1907788.0,999,Residential Plot,False,False
+17.53848648,78.28970337,1200.0,2,Hyderabad,Unfurnished,Krishna Reddy Pet,3480000.0,2900,Apartment,False,False
+17.62051964,77.95372772,3375.0,0,Hyderabad,Unfurnished,Sadashivpet,1500000.0,444,Residential Plot,False,False
+17.37356186,78.34886932,1175.0,2,Hyderabad,Unfurnished,Manchirevula,7050000.0,6000,Apartment,True,False
+17.50999451,78.54426575,6750.0,0,Hyderabad,Unfurnished,Yapral,50000000.0,7407,Residential Plot,True,False
+17.3462677,78.56931305,1530.0,3,Hyderabad,Unfurnished,Auto Nagar,7350000.0,4803,Apartment,True,False
+17.62159157,78.905159,1503.0,0,Hyderabad,Unfurnished,Bhuvanagiri,1420000.0,944,Residential Plot,True,False
+17.41403008,78.49000549,1379.0,2,Hyderabad,Semi-Furnished,Kavadiguda,6000000.0,4350,Apartment,True,False
+17.2091713,78.47730255,1890.0,0,Hyderabad,Unfurnished,Tukkuguda,2939790.0,1555,Residential Plot,False,False
+17.49387169,78.36690521,1000.0,2,Hyderabad,Unfurnished,Hafeezpet,5900000.0,5900,Apartment,True,False
+17.56105995,78.32839203,150.0,1,Hyderabad,Unfurnished,Gandigudem,4500000.0,30000,Independent House,True,False
+17.51709938,78.31569672,1480.0,3,Hyderabad,Unfurnished,Ameenpur,7400000.0,5000,Apartment,False,True
+17.63206673,78.48732758,1350.0,0,Hyderabad,Unfurnished,Medchal,4218000.0,3124,Residential Plot,False,False
+25.61963463,85.11856079,2420.0,0,Hyderabad,Unfurnished,Secretariat Employees Colony,2135000.0,882,Residential Plot,False,False
+17.52620316,78.30492401,1080.0,2,Hyderabad,Semi-Furnished,Ramachandrapuram,5200000.0,4814,Apartment,True,False
+17.30302238,78.61125183,1458.0,2,Hyderabad,Semi-Furnished,Munganoor,8700000.0,5967,Independent House,True,False
+17.28476715,78.54151154,1200.0,0,Hyderabad,Unfurnished,Nadergul,1800000.0,1500,Residential Plot,False,False
+17.49871445,78.5569458,1207.0,2,Hyderabad,Unfurnished,Sainikpuri,5552200.0,4600,Apartment,False,False
+17.27356148,78.47553253,2592.0,0,Hyderabad,Unfurnished,Kandukur,2591712.0,999,Residential Plot,False,False
+17.51922226,78.39529419,1140.0,2,Hyderabad,Unfurnished,Pragathi Nagar Kukatpally,3500000.0,3070,Apartment,True,False
+17.5428791,78.22931671,2403.0,0,Hyderabad,Unfurnished,muthangi,5000000.0,2080,Residential Plot,True,False
+16.97772408,78.48200989,1350.0,0,Hyderabad,Unfurnished,Kadthal,1350006.0,1000,Residential Plot,True,False
+17.4666481,78.41159058,2050.0,3,Hyderabad,Unfurnished,Kukatpally,15372950.0,7499,Apartment,False,True
+17.45919037,78.43069458,1685.0,3,Hyderabad,Unfurnished,Sanath Nagar,13525083.0,6500,Apartment,True,False
+17.46779633,78.42527771,1215.0,2,Hyderabad,Unfurnished,Moosapet,5390000.0,4436,Apartment,False,False
+17.61628151,77.94663239,1485.0,0,Hyderabad,Unfurnished,Sadashivpet,3629340.0,2444,Residential Plot,False,True
+17.50697517,78.5036087,1200.0,2,Hyderabad,Semi-Furnished,Alwal,4500000.0,3750,Apartment,True,False
+17.46020699,78.28852081,1247.0,2,Hyderabad,Unfurnished,Tellapur,6609100.0,5300,Apartment,False,True
+17.0470314,78.57463074,1233.0,0,Hyderabad,Unfurnished,Mirkhanpet,1164500.0,944,Residential Plot,False,False
+17.37939262,78.35715485,2338.0,4,Hyderabad,Semi-Furnished,Manchirevula,14028000.0,6000,Apartment,False,False
+17.54078865,78.27926636,1500.0,3,Hyderabad,Unfurnished,Patancheru,12000000.0,8000,Apartment,False,True
+17.35707664,78.39330292,3411.0,4,Hyderabad,Unfurnished,Bandlaguda Jagir,56800000.0,16652,Villa,False,False
+23.15014076,77.50157928,1056.0,0,Hyderabad,Unfurnished,Bachupally,3195000.0,3025,Residential Plot,False,False
+17.46518517,78.37701416,1140.0,2,Hyderabad,Unfurnished,Kothaguda,6270000.0,5500,Apartment,True,False
+17.38504028,78.48667145,1575.0,0,Hyderabad,Unfurnished,Meerkhanpet,1574825.0,999,Residential Plot,False,False
+17.27356148,78.47553253,1620.0,0,Hyderabad,Unfurnished,Kandukur,1475820.0,911,Residential Plot,False,False
+17.49277496,78.55352783,900.0,2,Hyderabad,Unfurnished,Sainikpuri,6500000.0,7222,Independent House,True,False
+17.20324707,79.1946106,1350.0,0,Hyderabad,Unfurnished,Narketpalle,1200000.0,888,Residential Plot,True,False
+17.45925522,78.36229706,3350.0,4,Hyderabad,Unfurnished,Kondapur,33676230.0,8500,Apartment,False,True
+17.44564629,78.25338745,1350.0,3,Hyderabad,Semi-Furnished,Kollur,3800000.0,2814,Apartment,False,False
+17.55396461,78.16176605,1800.0,0,Hyderabad,Unfurnished,Rudraram,4000050.0,2222,Residential Plot,True,False
+17.48532867,78.36378479,1500.0,3,Hyderabad,Unfurnished,Hafeezpet,7498500.0,4999,Apartment,False,False
+17.54118538,78.36506653,1110.0,2,Hyderabad,Unfurnished,Bachupally,7048507.0,6350,Apartment,False,True
+17.51273346,78.38819885,1832.0,0,Hyderabad,Unfurnished,Pragathi Nagar Kukatpally,1165000.0,635,Residential Plot,False,False
+17.44327354,78.51073456,1360.0,3,Hyderabad,Unfurnished,East Marredpally,9000000.0,6617,Apartment,True,False
+17.01493835,78.51531982,1602.0,0,Hyderabad,Unfurnished,Mucherla,1370600.0,855,Residential Plot,False,False
+17.40736198,78.38822174,1770.0,3,Hyderabad,Unfurnished,Shaikpet,13452000.0,7600,Apartment,False,True
+17.57448578,78.97899628,1350.0,0,Hyderabad,Unfurnished,Wangapalli,825000.0,611,Residential Plot,True,False
+17.13214493,78.42254639,2160.0,0,Hyderabad,Unfurnished,Maheshwaram,3840480.0,1778,Residential Plot,False,True
+17.0470314,78.57463074,2250.0,0,Hyderabad,Unfurnished,Mirkhanpet,2299750.0,1022,Residential Plot,False,False
+17.51621628,78.3790741,1748.0,0,Hyderabad,Unfurnished,Nizampet,1356000.0,775,Residential Plot,False,False
+17.34218025,78.54678345,2331.0,0,Hyderabad,Unfurnished,Srisailam Highway,2123541.0,911,Residential Plot,False,False
+17.15728188,78.4485321,2250.0,0,Hyderabad,Unfurnished,Maheshwaram,2874750.0,1277,Residential Plot,False,False
+17.13497543,78.37882233,3456.0,0,Hyderabad,Unfurnished,Maheshwaram,9600000.0,2777,Residential Plot,True,False
+17.39861298,78.37229156,1210.0,2,Hyderabad,Unfurnished,Manikonda,7502000.0,6200,Apartment,False,True
+17.54782677,78.33924866,1140.0,2,Hyderabad,Unfurnished,Mallampet,3700000.0,3245,Apartment,True,False
+17.51846886,78.30384827,5445.0,0,Hyderabad,Unfurnished,Beeramguda,1200000.0,220,Residential Plot,False,False
+17.51151085,78.49929047,1620.0,3,Hyderabad,Furnished,Alwal,9500000.0,5864,Apartment,True,False
+17.04727554,78.66327667,3141.0,0,Hyderabad,Unfurnished,Yacharam,2966151.0,944,Residential Plot,True,False
+17.44762611,78.5038681,1200.0,2,Hyderabad,Semi-Furnished,West Marredpally,6500000.0,5416,Apartment,True,False
+17.64192772,77.84555817,2250.0,0,Hyderabad,Unfurnished,Komshetpalle,4000000.0,1777,Residential Plot,False,True
+17.53820038,78.40950012,1050.0,2,Hyderabad,Unfurnished,Gajulramaram Kukatpally,4820000.0,4590,Apartment,True,False
+17.47469711,78.48769379,900.0,2,Hyderabad,Unfurnished,Bowenpally,3700000.0,4111,Apartment,False,False
+17.32968903,78.60220337,1000.0,2,Hyderabad,Unfurnished,Hayathnagar,4500000.0,4500,Apartment,False,False
+17.56157875,78.3677063,2185.0,3,Hyderabad,Unfurnished,Bachupally,11700000.0,5354,Villa,False,False
+17.42153549,78.3467865,2650.0,3,Hyderabad,Semi-Furnished,Nanakramguda,13500000.0,5094,Apartment,False,False
+17.51844406,78.39788055,1300.0,3,Hyderabad,Unfurnished,Pragathi Nagar Kukatpally,5500000.0,4230,Apartment,False,False
+17.2091713,78.47730255,3600.0,0,Hyderabad,Unfurnished,Tukkuguda,6800000.0,1888,Residential Plot,False,False
+17.52273178,78.25946045,1500.0,2,Hyderabad,Unfurnished,Patancheru,4500000.0,3000,Villa,False,False
+17.46159935,78.53308105,1150.0,2,Hyderabad,Furnished,Safilguda,3600000.0,3130,Apartment,True,False
+17.41615868,78.44007111,2534.0,3,Hyderabad,Unfurnished,Banjara Hills,25340000.0,10000,Apartment,False,False
+17.49277496,78.55352783,2900.0,3,Hyderabad,Unfurnished,Sainikpuri,17800000.0,6137,Independent House,True,False
+17.34218025,78.54678345,1980.0,0,Hyderabad,Unfurnished,Srisailam Highway,3850500.0,1944,Residential Plot,False,False
+17.35735512,78.53696442,1050.0,2,Hyderabad,Unfurnished,Saroornagar,6500000.0,6190,Apartment,True,False
+17.04727554,78.66327667,1485.0,0,Hyderabad,Unfurnished,Yacharam,1815000.0,1222,Residential Plot,True,False
+17.35137177,78.5654068,1800.0,0,Hyderabad,Unfurnished,Mansoorabad,8000000.0,4444,Residential Plot,False,False
+17.40607262,78.55635834,2200.0,3,Hyderabad,Unfurnished,Uppal,13000000.0,5909,Independent House,True,False
+17.2091713,78.47730255,1800.0,0,Hyderabad,Unfurnished,Tukkuguda,3500000.0,1944,Residential Plot,False,False
+16.84986305,78.53282166,1100.0,0,Hyderabad,Unfurnished,Amangal,786500.0,715,Residential Plot,True,False
+17.39522934,78.33639526,2150.0,3,Hyderabad,Semi-Furnished,Kokapet,12000000.0,5581,Apartment,False,True
+17.49311829,78.29541779,1710.0,3,Hyderabad,Unfurnished,Ramachandrapuram,8550000.0,5000,Apartment,False,True
+22.58229065,88.49066162,2280.0,4,Kolkata,Unfurnished,New Town,14124600.0,6195,Apartment,False,True
+22.36447906,88.44095612,502.0,2,Kolkata,Unfurnished,Baruipur,2200000.0,4382,Apartment,False,True
+22.47476006,88.3572998,1148.0,3,Kolkata,Semi-Furnished,Bansdroni,6500000.0,5662,Apartment,True,False
+22.48335075,88.4177475,736.0,2,Kolkata,Semi-Furnished,Nayabad,2200000.0,2989,Apartment,True,False
+22.62286758,88.37989044,1590.0,3,Kolkata,Unfurnished,Cossipore,12621420.0,7938,Apartment,False,True
+22.47319221,88.36133575,750.0,2,Kolkata,Unfurnished,Bansdroni,4500000.0,6000,Apartment,False,False
+22.68568802,88.32446289,1120.0,3,Kolkata,Unfurnished,Uttarpara Kotrung,4200000.0,3750,Apartment,True,False
+22.63344383,88.46679688,820.0,3,Kolkata,Unfurnished,Rajarhat,6500000.0,7926,Apartment,False,True
+22.47807121,88.32016754,730.0,2,Kolkata,Unfurnished,Barisha Purba Para Road,2920000.0,4000,Apartment,False,False
+22.62770462,88.44548035,923.0,3,Kolkata,Unfurnished,Rajarhat,7311940.0,7921,Apartment,False,True
+22.56041145,88.47964478,1172.0,3,Kolkata,Unfurnished,New Town,6085000.0,5191,Apartment,True,False
+22.61851501,88.43788147,1184.0,3,Kolkata,Unfurnished,Rajarhat,9100000.0,7685,Apartment,False,True
+22.6471138,88.38386536,1192.0,3,Kolkata,Unfurnished,Baranagar,7312704.0,6134,Apartment,False,True
+22.6471138,88.38386536,1192.0,3,Kolkata,Unfurnished,Baranagar,7312704.0,6134,Apartment,False,True
+22.4547863,88.36331177,700.0,2,Kolkata,Unfurnished,Bramhapur,2100000.0,3000,Apartment,True,False
+22.57851791,88.49215698,1250.0,3,Kolkata,Unfurnished,New Town,6800000.0,5440,Independent Floor,True,False
+22.62126923,88.39289093,839.0,2,Kolkata,Unfurnished,Dum Dum Metro,3100000.0,3694,Apartment,True,False
+22.59777832,88.43628693,1431.0,2,Kolkata,Unfurnished,Keshtopur,6582600.0,4600,Apartment,False,True
+22.44578934,88.41149139,678.0,2,Kolkata,Unfurnished,Narendrapur,2034000.0,3000,Apartment,False,True
+22.46917725,88.36104584,1062.0,3,Kolkata,Unfurnished,Bansdroni,5310000.0,5000,Apartment,False,True
+22.69239616,88.4084549,435.0,1,Kolkata,Furnished,Agarpara,1000000.0,2298,Apartment,True,False
+22.50373077,88.39084625,860.0,2,Kolkata,Unfurnished,Haltu,4600000.0,5348,Apartment,True,False
+22.40738297,88.41365051,1059.0,2,Kolkata,Unfurnished,Sonarpur,5302302.0,5006,Apartment,False,True
+22.49234581,88.40879822,2661.0,3,Kolkata,Unfurnished,Mukundapur,17802090.0,6690,Apartment,False,True
+22.45468712,88.39008331,546.0,1,Kolkata,Unfurnished,Garia,1801800.0,3300,Apartment,False,False
+22.43933487,88.25697327,1440.0,0,Kolkata,Unfurnished,Joka,500000.0,347,Residential Plot,False,False
+22.47309494,88.36885071,670.0,2,Kolkata,Unfurnished,Garia,2881000.0,4300,Apartment,True,False
+22.66398811,88.38725281,705.0,2,Kolkata,Unfurnished,Belghoria,2115000.0,3000,Apartment,True,False
+22.62185287,88.38047791,1280.0,3,Kolkata,Unfurnished,Cossipore,7680000.0,6000,Apartment,False,True
+22.69440079,88.48339844,1528.0,4,Kolkata,Unfurnished,Madhyamgram,7178000.0,4697,Apartment,False,True
+22.56949234,88.44591522,2033.0,4,Kolkata,Unfurnished,Salt Lake City,23500000.0,11559,Apartment,False,True
+22.49611664,88.36818695,1250.0,3,Kolkata,Unfurnished,Jadavpur,6700000.0,5360,Apartment,True,False
+22.49505424,88.34812927,1659.0,3,Kolkata,Unfurnished,Tollygunge,12442500.0,7500,Apartment,True,False
+22.6196785,88.40106201,790.0,2,Kolkata,Unfurnished,Dum Dum,3073100.0,3890,Apartment,False,True
+22.55890656,88.39374542,1992.0,3,Kolkata,Unfurnished,Beliaghata,21999648.0,11044,Apartment,False,True
+22.62286758,88.37989044,1290.0,3,Kolkata,Unfurnished,Cossipore,7353000.0,5700,Apartment,False,True
+22.60361862,88.39958954,1832.0,4,Kolkata,Unfurnished,Lake Town,10992000.0,6000,Apartment,False,True
+22.47999573,88.37252808,750.0,2,Kolkata,Semi-Furnished,Ganguly Bagan,2650000.0,3533,Apartment,True,False
+22.69863129,88.46882629,898.0,2,Kolkata,Unfurnished,Madhyamgram,3170538.0,3530,Apartment,False,True
+22.60607719,88.47147369,1100.0,2,Kolkata,Unfurnished,New Town,6000000.0,5454,Apartment,True,False
+22.45236206,88.39141083,994.0,3,Kolkata,Unfurnished,Garia,3379600.0,3400,Apartment,False,True
+22.58645248,88.47336578,1285.0,3,Kolkata,Unfurnished,New Town,7067500.0,5500,Apartment,True,False
+28.50649452,77.06838226,1450.0,3,Kolkata,Semi-Furnished,Sector 22,13500000.0,9310,Independent Floor,True,False
+22.43135262,88.396698,1530.0,3,Kolkata,Unfurnished,Narendrapur,6203300.0,4054,Apartment,True,False
+22.7247448,88.37409973,1335.0,3,Kolkata,Unfurnished,Khardah,3738000.0,2800,Apartment,True,False
+22.59184837,88.39067078,1060.0,2,Kolkata,Unfurnished,Ultadanga,9200000.0,8679,Apartment,True,False
+22.47974586,88.35678864,350.0,1,Kolkata,Unfurnished,Netaji Nagar,2000000.0,5714,Independent Floor,True,False
+22.61253929,88.37703705,1150.0,3,Kolkata,Unfurnished,Cossipore,10500000.0,9130,Apartment,True,False
+22.40738297,88.41365051,1266.0,3,Kolkata,Unfurnished,Sonarpur,6090089.0,4810,Apartment,False,True
+22.65335274,88.41374207,1903.0,3,Kolkata,Unfurnished,Dum Dum,9429365.0,4955,Apartment,False,True
+22.54704094,88.38805389,1600.0,3,Kolkata,Unfurnished,Tangra,9600000.0,6000,Apartment,True,False
+22.69990921,88.3884201,730.0,2,Kolkata,Unfurnished,Sodepur,1900000.0,2602,Apartment,True,False
+22.60361862,88.39958954,1220.0,3,Kolkata,Unfurnished,Lake Town,7442000.0,6100,Apartment,False,True
+22.60915565,88.4161911,720.0,2,Kolkata,Unfurnished,Dum Dum Park,2500000.0,3472,Apartment,True,False
+22.57851791,88.49215698,1250.0,3,Kolkata,Unfurnished,New Town,7500000.0,6000,Independent Floor,True,False
+22.4499836,88.28459167,1440.0,0,Kolkata,Unfurnished,Joka,1099600.0,763,Residential Plot,True,False
+17.60816956,78.08282471,1500.0,0,Kolkata,Unfurnished,Sangareddy,1800000.0,1200,Residential Plot,True,False
+22.60607719,88.47147369,1165.0,3,Kolkata,Unfurnished,New Town,5500000.0,4721,Apartment,True,False
+22.5907402,88.4504776,1190.0,3,Kolkata,Unfurnished,Keshtopur,4760000.0,4000,Apartment,True,False
+22.51975632,88.38336182,910.0,2,Kolkata,Unfurnished,Kasba,5460000.0,6000,Apartment,True,False
+22.4597187,88.2917099,720.0,0,Kolkata,Unfurnished,Joka,205000.0,284,Residential Plot,True,False
+22.5035553,88.40609741,854.0,2,Kolkata,Unfurnished,Hussainpur,3850000.0,4508,Apartment,False,False
+22.57976913,88.46218872,1319.0,3,Kolkata,Unfurnished,Action Area I Newtown,6500000.0,4927,Apartment,True,False
+22.45900345,88.39631653,1216.0,3,Kolkata,Unfurnished,Garia,7539200.0,6200,Apartment,False,True
+22.48481178,88.36547089,1000.0,3,Kolkata,Unfurnished,Bijoygarh,3200000.0,3200,Apartment,True,False
+22.70460129,88.43933868,894.0,2,Kolkata,Unfurnished,Madhyamgram,2753000.0,3079,Apartment,False,True
+22.61252975,88.51127625,642.0,2,Kolkata,Unfurnished,Rajarhat,5073726.0,7903,Apartment,False,True
+22.53944016,88.52130127,1265.0,3,Kolkata,Unfurnished,New Town,6700000.0,5296,Villa,True,False
+22.40437126,88.41282654,688.0,2,Kolkata,Unfurnished,Chowhati,4599968.0,6686,Apartment,False,True
+22.7084446,88.37825012,895.0,2,Kolkata,Unfurnished,Sodepur,4179650.0,4670,Apartment,True,False
+22.61000824,88.41950989,1065.0,2,Kolkata,Unfurnished,Dum Dum Park,4580000.0,4300,Apartment,False,True
+22.49295044,88.4008255,1450.0,3,Kolkata,Unfurnished,Mukundapur,18400000.0,12689,Apartment,False,True
+22.47046852,88.36351776,750.0,2,Kolkata,Unfurnished,Bansdroni,2600000.0,3466,Apartment,True,False
+22.63191795,88.45437622,597.0,2,Kolkata,Unfurnished,Rajarhat,3164100.0,5300,Apartment,True,False
+22.46161079,88.30583191,2200.0,4,Kolkata,Unfurnished,Joka,7500000.0,3409,Independent House,True,False
+22.44053078,88.2901535,900.0,2,Kolkata,Unfurnished,Joka,4050000.0,4500,Apartment,False,True
+22.6471138,88.38386536,1935.0,4,Kolkata,Unfurnished,Baranagar,11556720.0,5972,Apartment,False,True
+22.62544441,88.49045563,1243.0,3,Kolkata,Unfurnished,Rajarhat,5966400.0,4800,Apartment,False,True
+22.62709808,88.49095154,1350.0,3,Kolkata,Unfurnished,Rajarhat,6000000.0,4444,Apartment,True,False
+22.4901371,88.40860748,300.0,1,Kolkata,Unfurnished,Mukundapur,800000.0,2666,Apartment,True,False
+22.56251335,88.43309021,5500.0,7,Kolkata,Unfurnished,Dhapa,50000000.0,9090,Independent House,True,False
+22.46278763,88.38799286,900.0,2,Kolkata,Unfurnished,Garia,9000000.0,10000,Independent House,True,False
+22.6471138,88.38386536,1292.0,3,Kolkata,Unfurnished,Baranagar,7883904.0,6102,Apartment,False,True
+22.46341705,88.38856506,821.0,2,Kolkata,Unfurnished,Garia,4269200.0,5200,Apartment,True,False
+22.6892395,88.4781723,793.0,2,Kolkata,Unfurnished,Madhyamgram,2291000.0,2889,Apartment,True,False
+22.58862495,88.45940399,1285.0,3,Kolkata,Unfurnished,New Town,8500000.0,6614,Apartment,True,False
+22.61293221,88.41459656,1356.0,3,Kolkata,Unfurnished,south dum dum,6373200.0,4700,Apartment,True,False
+22.44053078,88.2901535,1052.0,3,Kolkata,Unfurnished,Joka,5400000.0,5133,Apartment,False,True
+22.47428513,88.3740921,1250.0,3,Kolkata,Unfurnished,Garia,5000000.0,4000,Apartment,True,False
+22.58494759,88.45027924,1482.0,3,Kolkata,Unfurnished,New Town,7500000.0,5060,Apartment,True,False
+22.73693657,88.34496307,710.0,2,Kolkata,Unfurnished,Serampore,2220000.0,3126,Apartment,False,True
+22.51975632,88.38336182,1250.0,3,Kolkata,Unfurnished,Kasba,6000000.0,4800,Apartment,True,False
+22.44053078,88.2901535,1311.0,3,Kolkata,Unfurnished,Joka,7100000.0,5415,Apartment,False,True
+22.4597187,88.2917099,1080.0,0,Kolkata,Unfurnished,Joka,180000.0,166,Residential Plot,False,False
+22.56253433,88.49530029,2281.0,3,Kolkata,Furnished,New Town,12600000.0,5523,Apartment,True,False
+22.4849453,88.29814911,955.0,3,Kolkata,Unfurnished,Behala,3040000.0,3183,Apartment,False,False
+22.63191795,88.45437622,1016.0,3,Kolkata,Unfurnished,Rajarhat,6300000.0,6200,Apartment,True,False
+22.47309494,88.36885071,880.0,2,Kolkata,Unfurnished,Garia,3740000.0,4250,Apartment,True,False
+22.46001625,88.38054657,800.0,2,Kolkata,Unfurnished,Garia,3040000.0,3800,Apartment,False,False
+22.50572014,88.35428619,975.0,2,Kolkata,Unfurnished,Lake Gardens,6450000.0,6615,Apartment,True,False
+,,4300.0,4,Kolkata Central,Semi-Furnished,Unknown,100000000.0,23255,Apartment,,
+,,1450.0,3,Kolkata Central,Semi-Furnished,Unknown,17000000.0,11724,Apartment,,
+,,2506.0,4,Kolkata Central,Semi-Furnished,Unknown,30500000.0,12170,Apartment,,
+,,1250.0,3,Kolkata Central,Semi-Furnished,Unknown,9900000.0,7920,Apartment,,
+,,1975.0,3,Kolkata Central,Semi-Furnished,Unknown,25500000.0,12911,Apartment,,
+,,2578.0,4,Kolkata Central,Semi-Furnished,Unknown,31000000.0,12024,Apartment,,
+,,2095.0,3,Kolkata Central,Unknown,Unknown,30000000.0,14319,Apartment,,
+,,3590.0,4,Kolkata Central,Semi-Furnished,Unknown,51000000.0,14206,Apartment,,
+,,1512.0,3,Kolkata Central,Semi-Furnished,Unknown,18500000.0,12235,Apartment,,
+,,2550.0,4,Kolkata Central,Unknown,Unknown,52000000.0,20392,Apartment,,
+,,1875.0,3,Kolkata Central,Semi-Furnished,Unknown,11000000.0,5866,Apartment,,
+,,1140.0,2,Kolkata Central,Semi-Furnished,Unknown,15000000.0,13043,Apartment,,
+,,1091.0,3,Kolkata Central,Semi-Furnished,Unknown,13000000.0,11915,Apartment,,
+,,1091.0,3,Kolkata Central,Semi-Furnished,Unknown,11000000.0,10082,Apartment,,
+,,1512.0,3,Kolkata Central,Semi-Furnished,Unknown,19500000.0,12896,Apartment,,
+,,3350.0,4,Kolkata Central,Semi-Furnished,Unknown,80000000.0,23880,Apartment,,
+,,2506.0,4,Kolkata Central,Unknown,Unknown,29600000.0,11811,Apartment,,
+,,1512.0,3,Kolkata Central,Unknown,Unknown,18500000.0,12235,Apartment,,
+,,2371.0,4,Kolkata Central,Semi-Furnished,Unknown,54000000.0,22775,Apartment,,
+,,1875.0,3,Kolkata Central,Semi-Furnished,Unknown,10700000.0,5706,Apartment,,
+,,1600.0,3,Kolkata Central,Semi-Furnished,Unknown,13000000.0,8125,Apartment,,
+,,1921.0,4,Kolkata Central,Semi-Furnished,Unknown,15000000.0,7808,Apartment,,
+,,1546.0,3,Kolkata Central,Semi-Furnished,Unknown,19000000.0,13571,Apartment,,
+,,2329.0,3,Kolkata Central,Semi-Furnished,Unknown,32000000.0,13739,Apartment,,
+,,2200.0,3,Kolkata Central,Semi-Furnished,Unknown,35000000.0,15909,Apartment,,
+,,2550.0,4,Kolkata Central,Semi-Furnished,Unknown,51000000.0,20000,Apartment,,
+,,1741.0,3,Kolkata Central,Semi-Furnished,Unknown,11000000.0,6318,Apartment,,
+,,2604.0,3,Kolkata Central,Semi-Furnished,Unknown,35500000.0,13632,Apartment,,
+,,3420.0,4,Kolkata Central,Semi-Furnished,Unknown,81199999.99999999,23742,Apartment,,
+,,1107.0,3,Kolkata Central,Semi-Furnished,Unknown,13000000.0,11743,Apartment,,
+,,2022.0,3,Kolkata Central,Semi-Furnished,Unknown,26500000.0,13105,Apartment,,
+,,1140.0,3,Kolkata Central,Semi-Furnished,Unknown,13000000.0,12795,Apartment,,
+,,7780.0,4,Kolkata Central,Semi-Furnished,Unknown,330000000.0,42416,Apartment,,
+,,1140.0,3,Kolkata East,Unknown,Unknown,7800000.0,7730,Apartment,,
+,,862.0,2,Kolkata East,Semi-Furnished,Unknown,3000000.0,3480,Apartment,,
+,,770.0,2,Kolkata East,Semi-Furnished,Unknown,4500000.0,5844,Apartment,,
+,,3328.0,4,Kolkata East,Semi-Furnished,Unknown,50000000.0,15024,Apartment,,
+,,1820.0,4,Kolkata East,Semi-Furnished,Unknown,9600000.0,5274,Apartment,,
+,,1090.0,2,Kolkata East,Semi-Furnished,Unknown,4360000.0,4000,Apartment,,
+,,1140.0,3,Kolkata East,Semi-Furnished,Unknown,6500000.0,6018,Apartment,,
+,,1940.0,3,Kolkata East,Semi-Furnished,Unknown,19900000.0,10257,Apartment,,
+,,1248.0,3,Kolkata East,Semi-Furnished,Unknown,5800000.0,4647,Apartment,,
+,,1080.0,2,Kolkata East,Semi-Furnished,Unknown,4100000.0,3796,Apartment,,
+,,920.0,2,Kolkata East,Semi-Furnished,Unknown,3000000.0,3260,Apartment,,
+,,780.0,2,Kolkata East,Semi-Furnished,Unknown,3276000.0,4200,Apartment,,
+,,1500.0,3,Kolkata East,Semi-Furnished,Unknown,8000000.0,5333,Apartment,,
+,,840.0,2,Kolkata East,Semi-Furnished,Unknown,4100000.0,4880,Apartment,,
+,,1308.0,3,Kolkata East,Semi-Furnished,Unknown,7194000.0,5500,Apartment,,
+,,679.0,2,Kolkata East,Semi-Furnished,Unknown,2900000.0,4270,Apartment,,
+,,950.0,2,Kolkata East,Semi-Furnished,Unknown,5200000.0,5473,Independent/Builder Floor,,
+,,1653.0,3,Kolkata East,Unknown,Unknown,13000000.0,7864,Apartment,,
+,,910.0,3,Kolkata East,Semi-Furnished,Unknown,5500000.0,6043,Apartment,,
+,,1220.0,3,Kolkata East,Unknown,Unknown,3684000.000000001,3020,Apartment,,
+,,3537.0,4,Kolkata East,Semi-Furnished,Unknown,24000000.0,6785,Apartment,,
+,,840.0,2,Kolkata East,Semi-Furnished,Unknown,2940000.0,3500,Apartment,,
+,,1969.0,4,Kolkata East,Semi-Furnished,Unknown,26500000.0,13458,Apartment,,
+,,1140.0,3,Kolkata East,Semi-Furnished,Unknown,7500000.0,6313,Apartment,,
+,,1690.0,3,Kolkata East,Semi-Furnished,Unknown,8500000.0,5029,Apartment,,
+,,1150.0,3,Kolkata East,Semi-Furnished,Unknown,4000000.0,3478,Apartment,,
+,,1580.0,3,Kolkata East,Semi-Furnished,Unknown,7200000.0,4556,Apartment,,
+,,3415.0,4,Kolkata East,Semi-Furnished,Unknown,41100000.0,12035,Apartment,,
+,,800.0,2,Kolkata East,Unknown,Unknown,5232000.0,6540,Apartment,,
+,,1815.0,3,Kolkata East,Unknown,Unknown,23000000.0,12672,Apartment,,
+,,850.0,2,Kolkata East,Semi-Furnished,Unknown,3229999.9999999995,3800,Apartment,,
+,,1257.0,2,Kolkata East,Semi-Furnished,Unknown,7400000.0,5887,Apartment,,
+,,920.0,2,Kolkata East,Unknown,Unknown,4784000.0,5200,Apartment,,
+,,901.0,3,Kolkata East,Semi-Furnished,Unknown,5610000.0,6226,Apartment,,
+,,2955.0,3,Kolkata East,Semi-Furnished,Unknown,17300000.0,5854,Apartment,,
+,,860.0,2,Kolkata East,Semi-Furnished,Unknown,2950000.0,3430,Apartment,,
+,,2180.0,3,Kolkata East,Semi-Furnished,Unknown,16500000.0,7568,Apartment,,
+,,810.0,2,Kolkata East,Semi-Furnished,Unknown,4841000.0,5976,Apartment,,
+,,150.0,3,Kolkata East,Semi-Furnished,Unknown,8600000.0,57333,Apartment,,
+,,1457.0,3,Kolkata East,Semi-Furnished,Unknown,14100000.0,9677,Apartment,,
+,,1475.0,3,Kolkata East,Unknown,Unknown,6800000.0,4610,Apartment,,
+,,1143.0,3,Kolkata East,Semi-Furnished,Unknown,4500000.0,3937,Apartment,,
+,,820.0,2,Kolkata East,Semi-Furnished,Unknown,3200000.0,3902,Apartment,,
+,,1232.0,2,Kolkata East,Semi-Furnished,Unknown,14100000.0,11444,Apartment,,
+,,1651.0,3,Kolkata East,Semi-Furnished,Unknown,18000000.0,10902,Apartment,,
+,,976.0,2,Kolkata East,Unknown,Unknown,6051000.0,6199,Apartment,,
+,,1140.0,3,Kolkata East,Semi-Furnished,Unknown,6342000.0,5250,Apartment,,
+,,790.0,2,Kolkata East,Semi-Furnished,Unknown,2500000.0,3164,Apartment,,
+,,1100.0,3,Kolkata East,Semi-Furnished,Unknown,6500000.0,5909,Apartment,,
+,,770.0,2,Kolkata East,Semi-Furnished,Unknown,2530000.0,3285,Apartment,,
+,,450.0,1,Kolkata East,Semi-Furnished,Unknown,2400000.0,5333,Apartment,,
+,,1728.0,3,Kolkata East,Unknown,Unknown,13600000.000000002,7870,Apartment,,
+,,1300.0,2,Kolkata East,Unknown,Unknown,14000000.0,10769,Apartment,,
+,,1230.0,2,Kolkata East,Semi-Furnished,Unknown,7300000.0,5934,Apartment,,
+,,1250.0,3,Kolkata East,Semi-Furnished,Unknown,7000000.0,5600,Apartment,,
+,,990.0,2,Kolkata East,Semi-Furnished,Unknown,4500000.0,4545,Apartment,,
+,,2350.0,4,Kolkata East,Unknown,Unknown,17400000.0,7404,Apartment,,
+,,925.0,2,Kolkata East,Unknown,Unknown,4000000.0,4324,Apartment,,
+,,1104.0,3,Kolkata East,Semi-Furnished,Unknown,6672000.0,6043,Apartment,,
+,,1208.0,3,Kolkata East,Semi-Furnished,Unknown,12700000.0,10513,Apartment,,
+,,1402.0,3,Kolkata East,Semi-Furnished,Unknown,7200000.0,5135,Apartment,,
+,,1930.0,3,Kolkata East,Semi-Furnished,Unknown,22000000.0,11398,Apartment,,
+,,878.0,2,Kolkata East,Semi-Furnished,Unknown,2800000.0,3189,Apartment,,
+,,1480.0,3,Kolkata East,Semi-Furnished,Unknown,7700000.0,5202,Apartment,,
+,,1050.0,2,Kolkata East,Semi-Furnished,Unknown,5100000.0,4857,Apartment,,
+,,954.0,2,Kolkata East,Unknown,Unknown,5801000.0,6081,Apartment,,
+,,630.0,1,Kolkata East,Unknown,Unknown,2600000.0,4127,Apartment,,
+,,1181.0,2,Kolkata East,Semi-Furnished,Unknown,4724000.0,4000,Apartment,,
+,,1337.0,3,Kolkata East,Semi-Furnished,Unknown,11000000.0,8227,Apartment,,
+,,1589.0,3,Kolkata East,Semi-Furnished,Unknown,25800000.0,16236,Apartment,,
+,,1244.0,2,Kolkata East,Unknown,Unknown,13000000.0,10450,Apartment,,
+,,831.0,2,Kolkata East,Semi-Furnished,Unknown,4250000.0,5114,Apartment,,
+,,1032.0,2,Kolkata East,Semi-Furnished,Unknown,11000000.0,10658,Apartment,,
+,,1410.0,3,Kolkata East,Semi-Furnished,Unknown,6500000.0,4609,Apartment,,
+,,876.0,2,Kolkata East,Semi-Furnished,Unknown,3200000.0,3652,Apartment,,
+,,780.0,2,Kolkata East,Semi-Furnished,Unknown,3070000.0,3935,Apartment,,
+,,849.0,2,Kolkata East,Semi-Furnished,Unknown,2972000.0,3500,Apartment,,
+,,2113.0,3,Kolkata East,Unfurnished,Unknown,13000000.0,6152,Apartment,,
+,,2182.0,3,Kolkata East,Semi-Furnished,Unknown,14500000.0,6645,Apartment,,
+,,1750.0,3,Kolkata East,Unfurnished,Unknown,12600000.0,7200,Apartment,,
+,,1457.0,3,Kolkata East,Semi-Furnished,Unknown,9750000.0,6691,Apartment,,
+,,1522.0,3,Kolkata East,Semi-Furnished,Unknown,9600000.0,6307,Apartment,,
+,,722.0,2,Kolkata East,Semi-Furnished,Unknown,4500000.0,6232,Apartment,,
+,,1623.0,3,Kolkata East,Semi-Furnished,Unknown,14000000.0,8626,Apartment,,
+,,1464.0,3,Kolkata East,Semi-Furnished,Unknown,8300000.0,5669,Apartment,,
+,,820.0,2,Kolkata East,Semi-Furnished,Unknown,2790000.0,3402,Apartment,,
+,,1050.0,2,Kolkata East,Semi-Furnished,Unknown,5000000.0,4761,Apartment,,
+,,2322.0,4,Kolkata East,Unknown,Unknown,18300000.0,7881,Apartment,,
+,,1623.0,3,Kolkata East,Semi-Furnished,Unknown,11000000.0,7393,Apartment,,
+,,1348.0,3,Kolkata East,Semi-Furnished,Unknown,7843000.000000001,5818,Apartment,,
+,,1124.0,3,Kolkata East,Semi-Furnished,Unknown,3372000.0,3000,Apartment,,
+,,922.0,2,Kolkata East,Semi-Furnished,Unknown,3688000.000000001,4000,Apartment,,
+,,810.0,2,Kolkata East,Semi-Furnished,Unknown,4849000.0,5985,Apartment,,
+,,3348.0,4,Kolkata East,Semi-Furnished,Unknown,18000000.0,5376,Apartment,,
+,,1400.0,3,Kolkata East,Semi-Furnished,Unknown,6800000.0,4857,Apartment,,
+,,1485.0,3,Kolkata East,Semi-Furnished,Unknown,8000000.0,5387,Apartment,,
+,,831.0,2,Kolkata East,Semi-Furnished,Unknown,4300000.0,5174,Apartment,,
+,,899.0,2,Kolkata East,Semi-Furnished,Unknown,3057000.0,3400,Apartment,,
+,,904.0,2,Kolkata East,Semi-Furnished,Unknown,6900000.0,7632,Apartment,,
+,,1226.0,3,Kolkata East,Semi-Furnished,Unknown,8500000.0,6933,Apartment,,
+,,1920.0,3,Kolkata North,Unknown,Unknown,16000000.0,8333,Apartment,,
+,,740.0,2,Kolkata North,Semi-Furnished,Unknown,2600000.0,3513,Apartment,,
+,,2400.0,4,Kolkata North,Semi-Furnished,Unknown,16500000.0,6875,Apartment,,
+,,663.0,2,Kolkata North,Semi-Furnished,Unknown,2600000.0,3921,Apartment,,
+,,746.0,2,Kolkata North,Unknown,Unknown,2425000.0,3250,Apartment,,
+,,1947.0,4,Kolkata North,Semi-Furnished,Unknown,13400000.0,6933,Apartment,,
+,,1173.0,3,Kolkata North,Semi-Furnished,Unknown,6500000.0,5541,Apartment,,
+,,1140.0,4,Kolkata North,Unknown,Unknown,14300000.0,10932,Apartment,,
+,,867.0,2,Kolkata North,Semi-Furnished,Unknown,2300000.0,2652,Apartment,,
+,,424.0,1,Kolkata North,Semi-Furnished,Unknown,1484000.0,3500,Apartment,,
+,,863.0,2,Kolkata North,Semi-Furnished,Unknown,2330000.0,2700,Apartment,,
+,,840.0,2,Kolkata North,Semi-Furnished,Unknown,4800000.0,5833,Apartment,,
+,,800.0,2,Kolkata North,Semi-Furnished,Unknown,2000000.0,2500,Apartment,,
+,,767.0,2,Kolkata North,Semi-Furnished,Unknown,3000000.0,3911,Apartment,,
+,,895.0,2,Kolkata North,Semi-Furnished,Unknown,6300000.0,7039,Apartment,,
+,,790.0,2,Kolkata North,Semi-Furnished,Unknown,2844000.0,3600,Apartment,,
+,,785.0,2,Kolkata North,Semi-Furnished,Unknown,4082000.0,5200,Apartment,,
+,,726.0,2,Kolkata North,Unknown,Unknown,2650000.0,3650,Apartment,,
+,,1426.0,3,Kolkata North,Semi-Furnished,Unknown,7130000.0,5000,Apartment,,
+,,1127.0,3,Kolkata North,Semi-Furnished,Unknown,4114000.0,3650,Apartment,,
+,,1252.0,3,Kolkata North,Semi-Furnished,Unknown,4000000.0,3194,Apartment,,
+,,1140.0,1,Kolkata North,Unknown,Unknown,4492000.0,3800,Apartment,,
+,,960.0,2,Kolkata North,Semi-Furnished,Unknown,3648000.0,3800,Apartment,,
+,,423.0,1,Kolkata North,Semi-Furnished,Unknown,1438000.0,3400,Apartment,,
+,,1010.0,3,Kolkata North,Semi-Furnished,Unknown,4800000.0,4752,Apartment,,
+,,1080.0,3,Kolkata North,Semi-Furnished,Unknown,3456000.0,3200,Apartment,,
+,,1286.0,3,Kolkata North,Semi-Furnished,Unknown,5144000.0,4000,Apartment,,
+,,680.0,2,Kolkata North,Unfurnished,Unknown,2300000.0,3382,Independent/Builder Floor,,
+,,900.0,2,Kolkata North,Semi-Furnished,Unknown,3900000.0,4333,Apartment,,
+,,1008.0,2,Kolkata North,Unfurnished,Unknown,3200000.0,3174,Apartment,,
+,,940.0,3,Kolkata North,Semi-Furnished,Unknown,2025000.0,2195,Apartment,,
+,,615.0,2,Kolkata North,Semi-Furnished,Unknown,1850000.0,3008,Apartment,,
+,,1100.0,2,Kolkata North,Semi-Furnished,Unknown,3600000.0,3272,Apartment,,
+,,740.0,2,Kolkata North,Semi-Furnished,Unknown,2516000.0,3400,Apartment,,
+,,930.0,2,Kolkata North,Semi-Furnished,Unknown,6500000.0,6989,Apartment,,
+,,1140.0,3,Kolkata North,Semi-Furnished,Unknown,2800000.0,2745,Apartment,,
+,,1140.0,4,Kolkata North,Unknown,Unknown,4492000.0,3650,Apartment,,
+,,1495.0,3,Kolkata North,Semi-Furnished,Unknown,9900000.0,6622,Apartment,,
+,,919.0,3,Kolkata North,Semi-Furnished,Unknown,2700000.0,2937,Apartment,,
+,,990.0,3,Kolkata North,Semi-Furnished,Unknown,4059000.000000001,4100,Apartment,,
+,,770.0,2,Kolkata North,Unknown,Unknown,2576000.0,3345,Apartment,,
+,,1140.0,2,Kolkata North,Unknown,Unknown,4492000.0,4239,Apartment,,
+,,840.0,2,Kolkata North,Semi-Furnished,Unknown,5040000.0,6000,Apartment,,
+,,940.0,3,Kolkata North,Semi-Furnished,Unknown,2175000.0,2313,Apartment,,
+,,1140.0,2,Kolkata North,Semi-Furnished,Unknown,6500000.0,6190,Apartment,,
+,,1504.0,4,Kolkata North,Semi-Furnished,Unknown,18800000.0,12500,Apartment,,
+,,350.0,1,Kolkata North,Semi-Furnished,Unknown,1120000.0,3200,Apartment,,
+,,1070.0,3,Kolkata North,Unknown,Unknown,4300000.0,3925,Apartment,,
+,,800.0,2,Kolkata North,Semi-Furnished,Unknown,3200000.0,4000,Apartment,,
+,,1140.0,3,Kolkata North,Semi-Furnished,Unknown,4956000.0,3899,Apartment,,
+,,680.0,2,Kolkata North,Semi-Furnished,Unknown,2450000.0,3602,Apartment,,
+,,919.0,2,Kolkata North,Semi-Furnished,Unknown,3768000.0,4100,Apartment,,
+,,805.0,2,Kolkata North,Semi-Furnished,Unknown,2415000.0,3000,Apartment,,
+,,411.0,1,Kolkata North,Semi-Furnished,Unknown,900000.0,2189,Apartment,,
+,,1140.0,4,Kolkata North,Semi-Furnished,Unknown,8500000.0,7727,Apartment,,
+,,1100.0,3,Kolkata North,Unknown,Unknown,3300000.0,3000,Apartment,,
+,,813.0,2,Kolkata North,Semi-Furnished,Unknown,3252000.0000000005,4000,Apartment,,
+,,845.0,3,Kolkata North,Unknown,Unknown,7500000.0,8875,Apartment,,
+,,776.0,2,Kolkata North,Semi-Furnished,Unknown,3104000.0,4000,Apartment,,
+,,1175.0,3,Kolkata North,Unfurnished,Unknown,5100000.0,4340,Apartment,,
+,,1004.0,2,Kolkata North,Semi-Furnished,Unknown,4217000.0,4200,Apartment,,
+,,778.0,2,Kolkata North,Unknown,Unknown,2490000.0,3200,Apartment,,
+,,943.0,3,Kolkata North,Semi-Furnished,Unknown,2050000.0,2173,Apartment,,
+,,1059.0,3,Kolkata North,Unknown,Unknown,4236000.0,4000,Apartment,,
+,,651.0,2,Kolkata North,Semi-Furnished,Unknown,2278000.0,3500,Apartment,,
+,,860.0,2,Kolkata North,Semi-Furnished,Unknown,3000000.0,3488,Apartment,,
+,,556.0,1,Kolkata North,Semi-Furnished,Unknown,1446000.0,2600,Apartment,,
+,,1140.0,2,Kolkata North,Unknown,Unknown,4492000.0,3495,Apartment,,
+,,904.0,2,Kolkata North,Semi-Furnished,Unknown,3250000.0,3595,Apartment,,
+,,824.0,2,Kolkata North,Unknown,Unknown,3200000.0,3883,Apartment,,
+,,1015.0,3,Kolkata North,Semi-Furnished,Unknown,3750000.0,3694,Apartment,,
+,,655.0,2,Kolkata North,Semi-Furnished,Unknown,1753000.0,2676,Apartment,,
+,,810.0,2,Kolkata North,Semi-Furnished,Unknown,2400000.0,2962,Apartment,,
+,,1810.0,3,Kolkata North,Semi-Furnished,Unknown,12900000.0,7127,Apartment,,
+,,1980.0,4,Kolkata North,Unknown,Unknown,15600000.0,7878,Apartment,,
+,,1042.0,2,Kolkata North,Semi-Furnished,Unknown,3640000.0,3493,Apartment,,
+,,905.0,2,Kolkata North,Semi-Furnished,Unknown,2550000.0,2817,Apartment,,
+,,1140.0,2,Kolkata North,Unknown,Unknown,4492000.0,4608,Apartment,,
+,,765.0,2,Kolkata North,Unfurnished,Unknown,3800000.0,5490,Apartment,,
+,,950.0,2,Kolkata North,Semi-Furnished,Unknown,3610000.0,3800,Apartment,,
+,,2800.0,4,Kolkata North,Semi-Furnished,Unknown,30000000.0,10714,Apartment,,
+,,613.0,2,Kolkata North,Semi-Furnished,Unknown,1845000.0,3009,Apartment,,
+,,1980.0,4,Kolkata North,Unknown,Unknown,14100000.0,7100,Apartment,,
+,,584.0,1,Kolkata North,Semi-Furnished,Unknown,2044000.0,3500,Apartment,,
+,,1115.0,3,Kolkata North,Semi-Furnished,Unknown,3345000.0000000005,3000,Apartment,,
+,,1018.0,3,Kolkata North,Semi-Furnished,Unknown,3220000.0000000005,3163,Apartment,,
+,,510.0,1,Kolkata North,Semi-Furnished,Unknown,1400000.0,2745,Apartment,,
+,,835.0,2,Kolkata North,Unknown,Unknown,2780000.0,3329,Apartment,,
+,,897.0,2,Kolkata North,Unknown,Unknown,4800000.0,5351,Apartment,,
+,,1525.0,3,Kolkata North,Semi-Furnished,Unknown,14000000.0,9180,Apartment,,
+,,1250.0,2,Kolkata North,Semi-Furnished,Unknown,8500000.0,6800,Apartment,,
+,,760.0,2,Kolkata North,Semi-Furnished,Unknown,1755000.0,2671,Apartment,,
+,,852.0,2,Kolkata North,Semi-Furnished,Unknown,2982000.0,3500,Apartment,,
+,,1180.0,3,Kolkata North,Semi-Furnished,Unknown,5100000.0,4322,Apartment,,
+,,1421.0,3,Kolkata North,Semi-Furnished,Unknown,16000000.0,11259,Apartment,,
+,,1158.0,3,Kolkata North,Semi-Furnished,Unknown,3588000.0000000005,3098,Apartment,,
+,,1114.0,3,Kolkata North,Semi-Furnished,Unknown,3559000.0000000005,3195,Apartment,,
+,,933.0,2,Kolkata North,Semi-Furnished,Unknown,4150000.0,4448,Apartment,,
+,,1140.0,2,Kolkata North,Unknown,Unknown,4492000.0,4400,Apartment,,
+,,1140.0,2,Kolkata North,Unknown,Unknown,4492000.0,3800,Apartment,,
+,,935.0,2,Kolkata South,Unfurnished,Unknown,6400000.0,6844,Apartment,,
+,,790.0,2,Kolkata South,Semi-Furnished,Unknown,3300000.0,4177,Apartment,,
+,,1140.0,3,Kolkata South,Semi-Furnished,Unknown,12600000.0,9692,Apartment,,
+,,747.0,2,Kolkata South,Semi-Furnished,Unknown,2529000.0,3385,Apartment,,
+,,859.0,2,Kolkata South,Semi-Furnished,Unknown,3265000.0,3800,Apartment,,
+,,1051.0,2,Kolkata South,Semi-Furnished,Unknown,4414000.0,4200,Apartment,,
+,,3973.0,4,Kolkata South,Unfurnished,Unknown,66000000.0,16600,Apartment,,
+,,3600.0,4,Kolkata South,Semi-Furnished,Unknown,47500000.0,13194,Apartment,,
+,,1357.0,3,Kolkata South,Semi-Furnished,Unknown,5699000.0,4200,Apartment,,
+,,900.0,3,Kolkata South,Semi-Furnished,Unknown,2850000.0,3166,Independent/Builder Floor,,
+,,1358.0,3,Kolkata South,Semi-Furnished,Unknown,8148000.0,6000,Apartment,,
+,,937.0,2,Kolkata South,Semi-Furnished,Unknown,4667000.0,4980,Apartment,,
+,,1140.0,3,Kolkata South,Unknown,Unknown,4492000.0,4069,Apartment,,
+,,1726.0,3,Kolkata South,Semi-Furnished,Unknown,8630000.0,5000,Apartment,,
+,,774.0,2,Kolkata South,Semi-Furnished,Unknown,3100000.0,4005,Apartment,,
+,,1046.0,2,Kolkata South,Semi-Furnished,Unknown,4000000.0,3824,Apartment,,
+,,1140.0,2,Kolkata South,Semi-Furnished,Unknown,12000000.0,11661,Apartment,,
+,,1384.0,3,Kolkata South,Semi-Furnished,Unknown,9480000.0,6850,Apartment,,
+,,1358.0,3,Kolkata South,Semi-Furnished,Unknown,8500000.0,6259,Apartment,,
+,,920.0,2,Kolkata South,Semi-Furnished,Unknown,6200000.0,6739,Apartment,,
+,,1210.0,2,Kolkata South,Unknown,Unknown,5687000.0,4700,Apartment,,
+,,900.0,2,Kolkata South,Semi-Furnished,Unknown,4000000.0,4444,Apartment,,
+,,1422.0,3,Kolkata South,Unfurnished,Unknown,8000000.0,6329,Apartment,,
+,,929.0,3,Kolkata South,Unknown,Unknown,4630000.0,4984,Apartment,,
+,,845.0,2,Kolkata South,Semi-Furnished,Unknown,3211000.0,3800,Apartment,,
+,,1140.0,2,Kolkata South,Semi-Furnished,Unknown,3500000.0,3333,Apartment,,
+,,505.0,1,Kolkata South,Semi-Furnished,Unknown,1641000.0,3250,Apartment,,
+,,1686.0,3,Kolkata South,Unfurnished,Unknown,22500000.0,13345,Apartment,,
+,,1116.0,2,Kolkata South,Unfurnished,Unknown,14000000.0,12544,Apartment,,
+,,1360.0,3,Kolkata South,Semi-Furnished,Unknown,6300000.0,4632,Apartment,,
+,,1104.0,3,Kolkata South,Unknown,Unknown,5370000.0,4864,Apartment,,
+,,1100.0,2,Kolkata South,Unfurnished,Unknown,12500000.0,11363,Apartment,,
+,,1380.0,3,Kolkata South,Semi-Furnished,Unknown,6500000.0,4710,Apartment,,
+,,780.0,2,Kolkata South,Unfurnished,Unknown,2600000.0,3333,Apartment,,
+,,975.0,2,Kolkata South,Semi-Furnished,Unknown,3200000.0,3282,Apartment,,
+,,1317.0,2,Kolkata South,Semi-Furnished,Unknown,8500000.0,6454,Apartment,,
+,,983.0,3,Kolkata South,Semi-Furnished,Unknown,6600000.0,6714,Apartment,,
+,,1140.0,3,Kolkata South,Unknown,Unknown,399000.0,369,Apartment Land,,
+,,1256.0,3,Kolkata South,Semi-Furnished,Unknown,6500000.0,5175,Apartment,,
+,,813.0,2,Kolkata South,Semi-Furnished,Unknown,5200000.0,6396,Apartment,,
+,,1140.0,3,Kolkata South,Semi-Furnished,Unknown,3980000.0,4044,Apartment,,
+,,1140.0,3,Kolkata South,Semi-Furnished,Unknown,6400000.0,6095,Apartment,,
+,,900.0,2,Kolkata South,Unknown,Unknown,3506000.0,3895,Apartment,,
+,,700.0,2,Kolkata South,Semi-Furnished,Unknown,1900000.0,2714,Apartment,,
+,,900.0,1,Kolkata South,Semi-Furnished,Unknown,8000000.0,8889,Apartment,,
+,,1140.0,3,Kolkata South,Unknown,Unknown,4492000.0,3700,Apartment,,
+,,2274.0,3,Kolkata South,Unknown,Unknown,36000000.0,15831,Apartment,,
+,,846.0,2,Kolkata South,Semi-Furnished,Unknown,2990000.0,3782,Independent/Builder Floor,,
+,,1295.0,3,Kolkata South,Semi-Furnished,Unknown,9500000.0,7335,Apartment,,
+,,1140.0,2,Kolkata South,Semi-Furnished,Unknown,3250000.0,3250,Independent/Builder Floor,,
+,,880.0,2,Kolkata South,Semi-Furnished,Unknown,3400000.0,3863,Apartment,,
+,,1668.0,3,Kolkata South,Unfurnished,Unknown,21000000.0,12589,Apartment,,
+,,1000.0,3,Kolkata South,Semi-Furnished,Unknown,4700000.0,4700,Apartment,,
+,,1034.0,3,Kolkata South,Semi-Furnished,Unknown,3800000.0,3675,Apartment,,
+,,972.0,2,Kolkata South,Semi-Furnished,Unknown,4500000.0,4629,Apartment,,
+,,800.0,2,Kolkata South,Unknown,Unknown,3100000.0,3875,Apartment,,
+,,1288.0,3,Kolkata South,Unfurnished,Unknown,5800000.0,4270,Apartment,,
+,,1217.0,3,Kolkata South,Semi-Furnished,Unknown,7000000.0,5751,Apartment,,
+,,740.0,2,Kolkata South,Semi-Furnished,Unknown,3000000.0,4054,Apartment,,
+,,740.0,2,Kolkata South,Semi-Furnished,Unknown,2700000.0,3648,Independent/Builder Floor,,
+,,712.0,2,Kolkata South,Semi-Furnished,Unknown,2065000.0,2900,Apartment,,
+,,880.0,2,Kolkata South,Semi-Furnished,Unknown,5200000.0,6250,Independent/Builder Floor,,
+,,1850.0,3,Kolkata South,Semi-Furnished,Unknown,12900000.0,6972,Apartment,,
+,,1140.0,3,Kolkata South,Semi-Furnished,Unknown,14000000.0,13487,Apartment,,
+,,1350.0,3,Kolkata South,Semi-Furnished,Unknown,10000000.0,7407,Apartment,,
+,,984.0,2,Kolkata South,Semi-Furnished,Unknown,6691000.0,6800,Apartment,,
+,,1175.0,3,Kolkata South,Semi-Furnished,Unknown,6545999.999999999,5500,Apartment,,
+,,2500.0,4,Kolkata South,Semi-Furnished,Unknown,36800000.0,14720,Apartment,,
+,,856.0,2,Kolkata South,Unknown,Unknown,3000000.0,3504,Independent/Builder Floor,,
+,,1277.0,3,Kolkata South,Semi-Furnished,Unknown,5132000.0,4018,Apartment,,
+,,730.0,2,Kolkata South,Semi-Furnished,Unknown,2600000.0,3561,Apartment,,
+,,870.0,2,Kolkata South,Semi-Furnished,Unknown,2600000.0,2988,Apartment,,
+,,625.0,2,Kolkata South,Semi-Furnished,Unknown,2800000.0,4480,Apartment,,
+,,1140.0,3,Kolkata South,Semi-Furnished,Unknown,33000000.0,26763,Apartment,,
+,,1000.0,3,Kolkata South,Semi-Furnished,Unknown,3500000.0,3500,Apartment,,
+,,850.0,2,Kolkata South,Semi-Furnished,Unknown,4500000.0,5294,Apartment,,
+,,576.0,2,Kolkata South,Semi-Furnished,Unknown,2074000.0,3600,Apartment,,
+,,620.0,1,Kolkata South,Semi-Furnished,Unknown,4200000.0,6774,Apartment,,
+,,712.0,2,Kolkata South,Semi-Furnished,Unknown,3200000.0,4494,Apartment,,
+,,835.0,2,Kolkata South,Semi-Furnished,Unknown,4600000.0,5508,Independent/Builder Floor,,
+,,802.0,2,Kolkata South,Semi-Furnished,Unknown,3128000.0,3900,Apartment,,
+,,750.0,2,Kolkata South,Semi-Furnished,Unknown,3000000.0,4000,Apartment,,
+,,1000.0,3,Kolkata South,Unknown,Unknown,4500000.0,4500,Apartment,,
+,,943.0,3,Kolkata South,Unknown,Unknown,3410000.0,3616,Apartment,,
+,,1151.0,3,Kolkata South,Semi-Furnished,Unknown,5500000.0,4500,Apartment,,
+,,1001.0,3,Kolkata South,Semi-Furnished,Unknown,3253000.0,3250,Apartment,,
+,,1545.0,3,Kolkata South,Semi-Furnished,Unknown,10000000.0,6472,Apartment,,
+,,850.0,2,Kolkata South,Semi-Furnished,Unknown,4500000.0,5294,Apartment,,
+,,1064.0,3,Kolkata South,Semi-Furnished,Unknown,6300000.0,5921,Independent/Builder Floor,,
+,,528.0,1,Kolkata South,Semi-Furnished,Unknown,1600000.0,3030,Apartment,,
+,,906.0,2,Kolkata South,Semi-Furnished,Unknown,5500000.0,6070,Apartment,,
+,,1140.0,2,Kolkata South,Unknown,Unknown,4492000.0,4334,Apartment,,
+,,764.0,2,Kolkata South,Semi-Furnished,Unknown,2590000.0,3599,Apartment,,
+,,1140.0,2,Kolkata South,Unknown,Unknown,4492000.0,4000,Apartment,,
+,,1453.0,3,Kolkata South,Semi-Furnished,Unknown,8427000.0,5800,Apartment,,
+,,1338.0,3,Kolkata South,Semi-Furnished,Unknown,5218000.0,3900,Apartment,,
+,,1264.0,3,Kolkata South,Semi-Furnished,Unknown,6500000.0,5142,Apartment,,
+,,2247.0,4,Kolkata South,Semi-Furnished,Unknown,27200000.000000004,12086,Apartment,,
+,,1075.0,3,Kolkata South,Semi-Furnished,Unknown,6750000.0,6279,Apartment,,
+,,1200.0,3,Kolkata South,Semi-Furnished,Unknown,13000000.0,10833,Apartment,,
+,,650.0,2,Kolkata West,Semi-Furnished,Unknown,1300000.0,2000,Apartment,,
+,,1039.0,3,Kolkata West,Semi-Furnished,Unknown,4475000.0,4307,Apartment,,
+,,425.0,1,Kolkata West,Unknown,Unknown,1610000.0000000002,3789,Apartment,,
+,,875.0,3,Kolkata West,Semi-Furnished,Unknown,2144000.0,2450,Apartment,,
+,,1039.0,3,Kolkata West,Unknown,Unknown,4550000.0,4379,Apartment,,
+,,1140.0,2,Kolkata West,Unfurnished,Unknown,2800000.0,2850,Apartment,,
+,,1550.0,3,Kolkata West,Semi-Furnished,Unknown,4500000.0,2903,Apartment,,
+,,840.0,2,Kolkata West,Unknown,Unknown,2800000.0,3333,Apartment,,
+,,673.0,2,Kolkata West,Semi-Furnished,Unknown,1682999.9999999998,2500,Apartment,,
+,,600.0,2,Kolkata West,Semi-Furnished,Unknown,1200000.0,2000,Apartment,,
+,,723.0,2,Kolkata West,Semi-Furnished,Unknown,1808000.0,2500,Apartment,,
+,,1250.0,3,Kolkata West,Unknown,Unknown,7250000.0,5800,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,2400000.0,1951,Apartment Land,,
+,,630.0,2,Kolkata West,Unknown,Unknown,2387000.0,3789,Apartment,,
+,,943.0,2,Kolkata West,Semi-Furnished,Unknown,2358000.0,2500,Apartment,,
+,,1140.0,3,Kolkata West,Semi-Furnished,Unknown,3550000.0,3641,Apartment,,
+,,854.0,2,Kolkata West,Semi-Furnished,Unknown,2500000.0,2928,Apartment,,
+,,1140.0,2,Kolkata West,Unknown,Unknown,4492000.0,3788,Apartment,,
+,,740.0,2,Kolkata West,Semi-Furnished,Unknown,1554000.0,2100,Apartment,,
+,,1130.0,3,Kolkata West,Semi-Furnished,Unknown,2599000.0,2300,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,4609,Apartment,,
+,,635.0,2,Kolkata West,Semi-Furnished,Unknown,1397000.0,2200,Apartment,,
+,,400.0,1,Kolkata West,Unknown,Unknown,1420000.0,3550,Apartment,,
+,,1140.0,3,Kolkata West,Semi-Furnished,Unknown,8700000.0,8885,Apartment,,
+,,610.0,2,Kolkata West,Semi-Furnished,Unknown,1525000.0,2500,Apartment,,
+,,1039.0,3,Kolkata West,Unknown,Unknown,4550000.0,4379,Apartment,,
+,,760.0,2,Kolkata West,Semi-Furnished,Unknown,3700000.0,4868,Apartment,,
+,,836.0,2,Kolkata West,Semi-Furnished,Unknown,1755999.9999999998,2100,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,4601,Apartment,,
+,,840.0,3,Kolkata West,Unknown,Unknown,3183000.0,3789,Apartment,,
+,,1140.0,3,Kolkata West,Semi-Furnished,Unknown,9000000.0,7857,Apartment,,
+,,870.0,2,Kolkata West,Semi-Furnished,Unknown,2001000.0,2300,Apartment,,
+,,824.0,2,Kolkata West,Semi-Furnished,Unknown,1978000.0,2400,Apartment,,
+,,790.0,2,Kolkata West,Semi-Furnished,Unknown,1817000.0,2300,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,3506,Apartment,,
+,,538.0,1,Kolkata West,Semi-Furnished,Unknown,2400000.0,4460,Apartment,,
+,,826.0,2,Kolkata West,Semi-Furnished,Unknown,2500000.0,3026,Apartment,,
+,,1000.0,3,Kolkata West,Semi-Furnished,Unknown,2700000.0,2700,Apartment,,
+,,887.0,2,Kolkata West,Unknown,Unknown,3240000.0,3652,Apartment,,
+,,840.0,3,Kolkata West,Unknown,Unknown,3522000.0,4193,Apartment,,
+,,756.0,2,Kolkata West,Semi-Furnished,Unknown,1890000.0,2500,Apartment,,
+,,1140.0,1,Kolkata West,Unknown,Unknown,4492000.0,3771,Apartment,,
+,,556.0,1,Kolkata West,Unknown,Unknown,2200000.0,3956,Apartment,,
+,,467.0,1,Kolkata West,Semi-Furnished,Unknown,900000.0,2000,Apartment,,
+,,466.0,1,Kolkata West,Semi-Furnished,Unknown,1048000.0,2250,Apartment,,
+,,676.0,2,Kolkata West,Semi-Furnished,Unknown,1555000.0,2300,Apartment,,
+,,1114.0,3,Kolkata West,Semi-Furnished,Unknown,2562000.0,2300,Apartment,,
+,,2085.0,4,Kolkata West,Unknown,Unknown,7950000.0,3812,Apartment,,
+,,1213.0,3,Kolkata West,Unknown,Unknown,3700000.0,3297,Apartment,,
+,,554.0,1,Kolkata West,Unknown,Unknown,1385000.0,2500,Apartment,,
+,,1250.0,3,Kolkata West,Semi-Furnished,Unknown,3250000.0,2600,Apartment,,
+,,1140.0,2,Kolkata West,Unknown,Unknown,4492000.0,4308,Apartment,,
+,,630.0,2,Kolkata West,Unknown,Unknown,2387000.0,3789,Apartment,,
+,,676.0,2,Kolkata West,Semi-Furnished,Unknown,1689999.9999999998,2500,Apartment,,
+,,1300.0,3,Kolkata West,Semi-Furnished,Unknown,3250000.0,2500,Apartment,,
+,,852.0,2,Kolkata West,Semi-Furnished,Unknown,2300000.0,2700,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,3506,Apartment,,
+,,630.0,2,Kolkata West,Unknown,Unknown,2387000.0,3789,Apartment,,
+,,1173.0,3,Kolkata West,Semi-Furnished,Unknown,3050000.0,2600,Apartment,,
+,,1357.0,3,Kolkata West,Semi-Furnished,Unknown,4057000.0,2989,Apartment,,
+,,1140.0,3,Kolkata West,Semi-Furnished,Unknown,4300000.0,3777,Apartment,,
+,,1039.0,3,Kolkata West,Unknown,Unknown,4550000.0,4379,Apartment,,
+,,1081.0,3,Kolkata West,Semi-Furnished,Unknown,3027000.0,2800,Apartment,,
+,,770.0,2,Kolkata West,Semi-Furnished,Unknown,2275000.0,2955,Apartment,,
+,,875.0,2,Kolkata West,Semi-Furnished,Unknown,2144000.0,2450,Independent/Builder Floor,,
+,,1039.0,3,Kolkata West,Unknown,Unknown,4550000.0,4379,Apartment,,
+,,500.0,1,Kolkata West,Semi-Furnished,Unknown,1800000.0,3600,Apartment,,
+,,825.0,2,Kolkata West,Semi-Furnished,Unknown,2227000.0,2700,Apartment,,
+,,1140.0,2,Kolkata West,Unknown,Unknown,4492000.0,4425,Apartment,,
+,,892.0,3,Kolkata West,Semi-Furnished,Unknown,2600000.0,3363,Apartment,,
+,,1031.0,3,Kolkata West,Semi-Furnished,Unknown,3712000.0,3600,Apartment,,
+,,540.0,1,Kolkata West,Unknown,Unknown,2150000.0,3981,Apartment,,
+,,1250.0,3,Kolkata West,Semi-Furnished,Unknown,3400000.0,2720,Apartment,,
+,,556.0,1,Kolkata West,Unknown,Unknown,2200000.0,3956,Apartment,,
+,,910.0,2,Kolkata West,Unknown,Unknown,3920000.000000001,4307,Apartment,,
+,,695.0,2,Kolkata West,Semi-Furnished,Unknown,1598000.0,2300,Apartment,,
+,,1562.0,4,Kolkata West,Unfurnished,Unknown,6000000.0,3841,Apartment,,
+,,1140.0,2,Kolkata West,Unknown,Unknown,4492000.0,4308,Apartment,,
+,,980.0,2,Kolkata West,Semi-Furnished,Unknown,2548000.0,2600,Apartment,,
+,,1040.0,3,Kolkata West,Semi-Furnished,Unknown,5200000.0,5000,Apartment,,
+,,1085.0,2,Kolkata West,Semi-Furnished,Unknown,2930000.0,2700,Apartment,,
+,,906.0,2,Kolkata West,Semi-Furnished,Unknown,2265000.0,2500,Apartment,,
+,,750.0,2,Kolkata West,Unknown,Unknown,3800000.0,5066,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,4601,Apartment,,
+,,1165.0,3,Kolkata West,Semi-Furnished,Unknown,3029000.0,2600,Apartment,,
+,,792.0,2,Kolkata West,Unknown,Unknown,3500000.0,4419,Apartment,,
+,,1140.0,2,Kolkata West,Unknown,Unknown,4492000.0,4425,Apartment,,
+,,1039.0,3,Kolkata West,Unknown,Unknown,4550000.0,4379,Apartment,,
+,,1040.0,3,Kolkata West,Unfurnished,Unknown,7000000.0,6730,Apartment,,
+,,1304.0,3,Kolkata West,Semi-Furnished,Unknown,3521000.0,2700,Apartment,,
+,,2520.0,5,Kolkata West,Semi-Furnished,Unknown,7850000.0,3115,Apartment,,
+,,667.0,1,Kolkata West,Semi-Furnished,Unknown,1334000.0,2000,Apartment,,
+,,760.0,2,Kolkata West,Semi-Furnished,Unknown,1748000.0,2300,Apartment,,
+,,775.0,2,Kolkata West,Semi-Furnished,Unknown,2092000.0,2700,Apartment,,
+,,1200.0,3,Kolkata West,Unknown,Unknown,2100000.0,1750,Apartment,,
+,,1140.0,3,Kolkata West,Unknown,Unknown,4492000.0,4609,Apartment,,
+,,990.0,2,Kolkata West,Semi-Furnished,Unknown,2376000.0,2400,Apartment,,
+,,400.0,1,Kolkata West,Unknown,Unknown,1420000.0,3550,Apartment,,
+,,859.0,2,Kolkata West,Semi-Furnished,Unknown,1550000.0,1804,Apartment,,
+,,2085.0,4,Kolkata West,Unknown,Unknown,8200000.0,3932,Apartment,,
+26.78697395,80.98230743,3200.0,0,Lucknow,Unfurnished,Sushant Golf City,4640000.0,1450,Residential Plot,False,False
+26.80857849,80.98795319,1200.0,0,Lucknow,Unfurnished,Sultanpur Road,790000.0,658,Residential Plot,False,False
+26.78194427,81.00666809,1894.0,2,Lucknow,Unfurnished,Sushant Golf City,12282200.0,6484,Apartment,False,True
+26.81356812,80.95077515,1000.0,0,Lucknow,Unfurnished,Cantonment,9990000.0,9990,Residential Plot,False,False
+26.89279938,81.06259155,1250.0,2,Lucknow,Semi-Furnished,Uattardhona,4700000.0,3760,Villa,True,False
+26.90247536,81.11416626,1000.0,0,Lucknow,Unfurnished,Faizabad Road,501000.0,501,Residential Plot,False,False
+26.75016594,80.97027588,1000.0,0,Lucknow,Unfurnished,SGPGI Raibareli Road,1050000.0,1050,Residential Plot,False,False
+26.91440582,80.9378891,1000.0,0,Lucknow,Unfurnished,Sitapur Road,419000.0,419,Residential Plot,False,False
+26.78940201,80.88908386,1000.0,0,Lucknow,Unfurnished,Kanpur Lucknow Road,990000.0,990,Residential Plot,False,False
+26.80857849,80.98795319,1050.0,0,Lucknow,Unfurnished,Sultanpur Road,755000.0,719,Residential Plot,False,False
+26.52582359,81.4948349,2450.0,0,Lucknow,Unfurnished,gossaiganj sultanpur road,2447750.0,999,Residential Plot,False,False
+26.85068703,81.00792694,1000.0,0,Lucknow,Unfurnished,Sahid Path,699000.0,699,Residential Plot,False,False
+26.85068703,81.00792694,1000.0,0,Lucknow,Unfurnished,Sahid Path,599000.0,599,Residential Plot,False,False
+26.78940201,80.88908386,402.0,1,Lucknow,Semi-Furnished,Kanpur Lucknow Road,990000.0,2462,Independent Floor,True,False
+26.8465004,80.94670105,1000.0,0,Lucknow,Unfurnished,ahmamau,419000.0,419,Residential Plot,True,False
+26.69235802,80.98750305,1565.0,3,Lucknow,Semi-Furnished,Mohanlalganj,4460250.0,2850,Apartment,False,True
+26.72018242,80.94766998,2610.0,0,Lucknow,Unfurnished,Mohanlalganj,6090000.0,2333,Residential Plot,False,False
+26.7665596,80.94367218,1000.0,0,Lucknow,Unfurnished,Eldeco II,350000.0,350,Residential Plot,True,False
+26.78320885,81.0074234,2245.0,4,Lucknow,Semi-Furnished,Sushant Golf City,11056625.0,4925,Apartment,False,True
+26.81289101,80.99488068,1046.0,3,Lucknow,Semi-Furnished,Gomti Nagar Extension,5156000.0,4929,Apartment,False,True
+26.80022812,80.88661957,2000.0,0,Lucknow,Unfurnished,Alambagh,3000000.0,1500,Residential Plot,True,False
+26.87401962,81.01866913,1250.0,0,Lucknow,Unfurnished,Faizabad Road,2625000.0,2100,Residential Plot,True,False
+26.80229759,81.00055695,1250.0,0,Lucknow,Unfurnished,sultanpur road near shaheed pa,1498750.0,1199,Residential Plot,False,False
+26.80261993,80.92303467,1000.0,0,Lucknow,Unfurnished,New Jail Road,410000.0,410,Residential Plot,True,False
+26.82004547,80.96907806,1200.0,0,Lucknow,Unfurnished,Lucknow Sultanpur Road,1200000.0,1000,Residential Plot,False,False
+26.77924919,80.95337677,2250.0,4,Lucknow,Unfurnished,Vrindavan Yojna,7500000.0,3333,Apartment,True,False
+26.77070427,81.09680939,1000.0,0,Lucknow,Unfurnished,Gosainganj,400000.0,400,Residential Plot,False,False
+26.85293007,80.94717407,1000.0,0,Lucknow,Unfurnished,Hazratganj,5990000.0,5990,Residential Plot,False,False
+26.8465004,80.94670105,2450.0,0,Lucknow,Unfurnished,ahmamau,2448000.0,999,Residential Plot,False,False
+27.10192108,80.93584442,1200.0,0,Lucknow,Unfurnished,Itunja Road,660000.0,550,Residential Plot,False,False
+26.80848122,80.9903183,1000.0,0,Lucknow,Unfurnished,Arjunganj,419000.0,419,Residential Plot,False,False
+26.79857826,81.02549744,1377.0,0,Lucknow,Unfurnished,Sushant Golf City,7573500.0,5500,Residential Plot,False,False
+26.77070427,81.09680939,1250.0,0,Lucknow,Unfurnished,Gosainganj,523750.0,419,Residential Plot,False,False
+26.80857849,80.98795319,1250.0,0,Lucknow,Unfurnished,Sultanpur Road,1249000.0,999,Residential Plot,False,False
+26.87094879,81.03190613,1300.0,2,Lucknow,Unfurnished,Malhaur Station Road,6200000.0,4769,Independent House,True,False
+26.84046173,80.87689972,650.0,3,Lucknow,Furnished,Rajajipuram,3000000.0,4615,Independent House,True,False
+26.80857849,80.98795319,1000.0,0,Lucknow,Unfurnished,Sultanpur Road,599000.0,599,Residential Plot,False,False
+26.91143417,80.93569946,3500.0,6,Lucknow,Semi-Furnished,Aliganj,21000000.0,6000,Independent House,True,False
+26.77073479,81.11066437,1000.0,0,Lucknow,Unfurnished,Sultanpur Lucknow Road,419000.0,419,Residential Plot,False,False
+26.84710884,81.03910828,2200.0,3,Lucknow,Furnished,Bharavara,7500000.0,3409,Independent House,True,False
+26.89409828,81.07301331,1195.0,2,Lucknow,Semi-Furnished,Uattardhona,4581875.0,3834,Apartment,True,False
+26.80857849,80.98795319,750.0,0,Lucknow,Unfurnished,Sultanpur Road,750000.0,1000,Residential Plot,False,False
+26.76831245,80.95910645,1900.0,4,Lucknow,Semi-Furnished,Vrindavan Yojna,6050000.0,3184,Villa,True,False
+26.73631096,80.89407349,1800.0,0,Lucknow,Unfurnished,Natkur,3960000.0,2200,Residential Plot,True,False
+26.77073479,81.11066437,1800.0,0,Lucknow,Unfurnished,Sultanpur Lucknow Road,1798700.0,999,Residential Plot,False,False
+26.80229759,81.00055695,1000.0,0,Lucknow,Unfurnished,sultanpur road near shaheed pa,999000.0,999,Residential Plot,False,False
+26.78171921,80.94151306,1250.0,0,Lucknow,Unfurnished,Telibagh,1249000.0,999,Residential Plot,False,False
+26.82035637,80.92043304,1000.0,0,Lucknow,Unfurnished,Alambagh,599000.0,599,Residential Plot,False,False
+26.80857849,80.98795319,1250.0,0,Lucknow,Unfurnished,Sultanpur Road,749000.0,599,Residential Plot,False,False
+26.81356812,80.95077515,1000.0,0,Lucknow,Unfurnished,Cantonment,699000.0,699,Residential Plot,False,False
+26.77476311,80.96396637,1000.0,0,Lucknow,Unfurnished,Arjunganj,419000.0,419,Residential Plot,False,False
+26.83377075,80.93847656,1250.0,0,Lucknow,Unfurnished,Canal Colony,523000.0,418,Residential Plot,False,False
+26.80857849,80.98795319,1000.0,0,Lucknow,Unfurnished,Sultanpur Road,419000.0,419,Residential Plot,False,False
+26.78181267,81.00164795,1800.0,0,Lucknow,Unfurnished,Sushant Golf City,1078760.0,599,Residential Plot,False,False
+26.84024239,81.02089691,1000.0,0,Lucknow,Unfurnished,Gomti Nagar,699000.0,699,Residential Plot,False,False
+26.84024239,81.02089691,1000.0,0,Lucknow,Unfurnished,Gomti Nagar,525000.0,525,Residential Plot,False,False
+26.96689034,81.00509644,1065.0,2,Lucknow,Unfurnished,Kursi Road,2400000.0,2253,Independent House,True,False
+26.84024239,81.02089691,1000.0,0,Lucknow,Unfurnished,Gomti Nagar,419000.0,419,Residential Plot,False,False
+26.80857849,80.98795319,1250.0,0,Lucknow,Unfurnished,Sultanpur Road,1249000.0,999,Residential Plot,False,False
+26.77073479,81.11066437,1000.0,0,Lucknow,Unfurnished,Sultanpur Lucknow Road,419000.0,419,Residential Plot,True,False
+26.71658897,81.14429474,800.0,0,Lucknow,Unfurnished,Purvanchal Expressway Under Construction,336000.0,420,Residential Plot,False,False
+26.91440582,80.9378891,3200.0,0,Lucknow,Unfurnished,Sitapur Road,1340800.0,419,Residential Plot,False,False
+26.77070427,81.09680939,3200.0,0,Lucknow,Unfurnished,Gosainganj,3197000.0,999,Residential Plot,False,False
+26.78138542,80.99332428,1760.0,4,Lucknow,Furnished,Ansal API,4800000.0,2727,Villa,True,False
+26.80229759,81.00055695,800.0,0,Lucknow,Unfurnished,sultanpur road near shaheed pa,399000.0,498,Residential Plot,False,False
+26.87376976,81.01239014,1000.0,0,Lucknow,Unfurnished,Faizabad Road,1099000.0,1099,Residential Plot,False,False
+26.7626667,81.1304245,1000.0,0,Lucknow,Unfurnished,Gosainganj,749000.0,749,Residential Plot,False,True
+26.80857849,80.98795319,800.0,0,Lucknow,Unfurnished,Sultanpur Road,950000.0,1187,Residential Plot,False,False
+26.8465004,80.94670105,1000.0,0,Lucknow,Unfurnished,ahmamau,599000.0,599,Residential Plot,False,False
+26.80857849,80.98795319,1000.0,0,Lucknow,Unfurnished,Sultanpur Road,999000.0,999,Residential Plot,False,False
+26.78171921,80.94151306,1000.0,0,Lucknow,Unfurnished,Telibagh,4190000.0,4190,Residential Plot,False,False
+26.87401962,81.01866913,800.0,0,Lucknow,Unfurnished,Faizabad Road,960000.0,1200,Residential Plot,False,False
+26.78333855,80.99504852,1775.0,3,Lucknow,Semi-Furnished,Sultanpur Road,7500000.0,4225,Apartment,True,False
+26.82093048,81.01262665,1000.0,0,Lucknow,Unfurnished,amar shaheed path lucknow,419000.0,419,Residential Plot,False,False
+26.80857849,80.98795319,1000.0,0,Lucknow,Unfurnished,Sultanpur Road,1199000.0,1199,Residential Plot,False,False
+26.84024239,81.02089691,1000.0,0,Lucknow,Unfurnished,Gomti Nagar,1100000.0,1100,Residential Plot,True,False
+26.80848122,80.9903183,1250.0,2,Lucknow,Semi-Furnished,Arjunganj,6000000.0,4800,Villa,True,False
+26.98419762,80.92471313,1250.0,0,Lucknow,Unfurnished,Asti Road,1230000.0,984,Residential Plot,False,False
+26.83421898,80.87741089,1500.0,0,Lucknow,Unfurnished,para road,2000000.0,1333,Residential Plot,False,False
+26.77073479,81.11066437,1250.0,0,Lucknow,Unfurnished,Sultanpur Lucknow Road,1248750.0,999,Residential Plot,False,False
+26.77070427,81.09680939,1450.0,0,Lucknow,Unfurnished,Gosainganj,607550.0,419,Residential Plot,False,False
+26.75270462,80.97274017,1575.0,3,Lucknow,Unfurnished,Mohanlalganj,5550000.0,3523,Apartment,True,False
+26.84135628,80.93478394,1000.0,0,Lucknow,Unfurnished,Haji Nanhe Gyani Ansari Marg,2577689.0,2577,Residential Plot,False,False
+26.77383232,81.00867462,1000.0,0,Lucknow,Unfurnished,Golf City,419000.0,419,Residential Plot,False,False
+26.52582359,81.4948349,3200.0,0,Lucknow,Unfurnished,gossaiganj sultanpur road,1450000.0,453,Residential Plot,False,False
+26.75662041,80.93148804,1000.0,0,Lucknow,Unfurnished,Pushpendra Nagar,419000.0,419,Residential Plot,False,False
+26.77073479,81.11066437,1000.0,0,Lucknow,Unfurnished,Sultanpur Lucknow Road,599000.0,599,Residential Plot,True,False
+26.76831245,80.95910645,1036.0,2,Lucknow,Unfurnished,Vrindavan Yojna,4050000.0,3909,Apartment,False,False
+26.94214249,80.93854523,600.0,2,Lucknow,Furnished,jankipuram vistar,2650000.0,4416,Independent House,True,False
+26.83638382,80.92035675,1000.0,0,Lucknow,Unfurnished,Charbagh,419000.0,419,Residential Plot,True,False
+26.80229759,81.00055695,1000.0,0,Lucknow,Unfurnished,sultanpur road near shaheed pa,699999.0,699,Residential Plot,False,False
+26.87401962,81.01866913,950.0,2,Lucknow,Semi-Furnished,Faizabad Road,2850000.0,3000,Apartment,False,False
+26.77070427,81.09680939,1000.0,0,Lucknow,Unfurnished,Gosainganj,419000.0,419,Residential Plot,True,False
+26.78171921,80.94151306,1000.0,0,Lucknow,Unfurnished,Telibagh,419000.0,419,Residential Plot,False,False
+26.98419762,80.92471313,1000.0,0,Lucknow,Unfurnished,Asti Road,999000.0,999,Residential Plot,False,False
+26.78009605,80.99329376,795.0,1,Lucknow,Semi-Furnished,Sushant Golf City,3000000.0,3773,Apartment,True,False
+26.98343849,80.92353821,900.0,0,Lucknow,Unfurnished,Bakshi Ka Talab,675000.0,750,Residential Plot,False,False
+26.79401588,81.01548767,1250.0,0,Lucknow,Unfurnished,sushant golf city sultanpur road,1248760.0,999,Residential Plot,False,False
+26.77476311,80.96396637,1250.0,0,Lucknow,Unfurnished,Arjunganj,1280000.0,1024,Residential Plot,False,False
+26.80857849,80.98795319,1230.0,0,Lucknow,Unfurnished,Sultanpur Road,1230000.0,1000,Residential Plot,False,False
+19.36339188,72.86090851,630.0,1,Mumbai,Unfurnished,Naigaon East,2400000.0,3809,Apartment,True,False
+19.11844254,72.89440918,1330.0,2,Mumbai,Unfurnished,Powai,19800000.0,14887,Apartment,False,True
+19.26390076,73.12802887,750.0,1,Mumbai,Unfurnished,Kalyan West,4550000.0,6066,Apartment,False,True
+19.46224213,72.80128479,445.0,1,Mumbai,Unfurnished,Virar,3924772.0,8819,Apartment,False,True
+19.27106285,72.86753082,816.0,2,Mumbai,Unfurnished,Mira Road East,9000000.0,11029,Apartment,False,True
+19.38796616,72.85752869,287.0,1,Mumbai,Unfurnished,Vasai,2249999.0,7839,Apartment,False,True
+19.17469215,73.24233246,600.0,2,Mumbai,Unfurnished,Badlapur West,2500000.0,4166,Apartment,True,False
+19.36339188,72.86090851,635.0,1,Mumbai,Unfurnished,Naigaon East,2425000.0,3818,Apartment,True,False
+19.12353706,72.89595795,980.0,2,Mumbai,Unfurnished,Powai,20500000.0,20918,Apartment,True,False
+19.16987991,72.85462189,720.0,2,Mumbai,Semi-Furnished,Borivali West,14500000.0,20138,Apartment,False,True
+19.28604317,72.87023163,1031.0,2,Mumbai,Semi-Furnished,Mira Road East,8500001.0,8244,Apartment,False,True
+18.97153091,72.84399414,1157.0,2,Mumbai,Unfurnished,Byculla,25000000.0,21607,Apartment,True,False
+19.46737671,72.80198669,990.0,2,Mumbai,Furnished,Virar,6150000.0,6212,Apartment,True,False
+19.22112465,73.07662201,1100.0,2,Mumbai,Semi-Furnished,Nerul,6500000.0,5909,Apartment,True,False
+19.21105385,72.95979309,880.0,2,Mumbai,Unfurnished,Thane West,8250000.0,9375,Apartment,True,False
+18.96223259,73.02162933,1150.0,2,Mumbai,Unfurnished,Ulwe,9899200.0,8608,Apartment,True,False
+19.17331696,73.07020569,588.0,1,Mumbai,Unfurnished,Dombivali,3100000.0,5272,Apartment,True,False
+19.16501045,73.0284729,1065.0,2,Mumbai,Unfurnished,Mumbra,5325000.0,5000,Apartment,False,False
+18.96735001,73.14716339,651.0,1,Mumbai,Semi-Furnished,Panvel,2500000.0,3840,Apartment,False,True
+19.28332329,72.88627625,1013.0,4,Mumbai,Semi-Furnished,Mira Road East,8104000.0,8000,Apartment,False,True
+19.01807976,73.00849152,493.0,2,Mumbai,Unfurnished,Seawoods,15989990.0,32434,Apartment,False,True
+19.20780563,72.82957458,338.0,1,Mumbai,Unfurnished,Kandivali West,6084000.0,18000,Apartment,False,True
+19.26701164,73.0819931,1044.0,2,Mumbai,Unfurnished,Bhiwandi,6500000.0,6226,Apartment,True,False
+19.06736755,72.82624054,700.0,2,Mumbai,Unfurnished,Bandra West,38000000.0,54285,Apartment,False,False
+19.27862549,72.86187744,500.0,1,Mumbai,Unfurnished,Mira Road East,5000000.0,10000,Apartment,True,False
+19.2800312,72.88379669,890.0,2,Mumbai,Unfurnished,Mira Road East,8999000.0,10111,Apartment,False,True
+18.99099159,73.11798859,925.0,2,Mumbai,Unfurnished,Koper Khairane,7000000.0,7567,Apartment,False,True
+19.23164368,72.98454285,1200.0,3,Mumbai,Furnished,Thane West,17500000.0,14583,Apartment,True,False
+19.29221153,72.8674469,1071.0,2,Mumbai,Semi-Furnished,Mira Road East,9145685.0,8539,Apartment,False,True
+19.07543945,72.99957275,2000.0,4,Mumbai,Furnished,Vashi,30000000.0,15000,Apartment,True,False
+19.16906929,72.9380722,2032.0,4,Mumbai,Unfurnished,Mulund West,31699998.0,15600,Apartment,False,True
+19.06303596,73.07514191,427.0,2,Mumbai,Unfurnished,Taloja,3703170.0,8672,Apartment,False,True
+19.1774292,72.87654114,1050.0,3,Mumbai,Unfurnished,Malad East,25900000.0,24666,Apartment,True,False
+19.11325455,72.91062164,2060.0,3,Mumbai,Semi-Furnished,Powai,85000000.0,41262,Apartment,True,False
+19.43239212,72.81201172,858.0,2,Mumbai,Semi-Furnished,Nala Sopara,3150000.0,3671,Apartment,True,False
+19.03282738,73.07387543,1178.0,2,Mumbai,Unfurnished,Kharghar,9500000.0,8064,Apartment,True,False
+19.20301056,72.84587097,1650.0,3,Mumbai,Furnished,Kandivali West,32100000.0,19454,Apartment,True,False
+19.18878937,73.0960083,572.0,2,Mumbai,Unfurnished,Dombivali,6049000.0,10575,Apartment,False,True
+19.08106995,72.90968323,950.0,2,Mumbai,Unfurnished,Ghatkopar East,25300000.0,26631,Apartment,False,False
+19.21182632,72.86578369,870.0,2,Mumbai,Furnished,Kandivali East,14500000.0,16666,Apartment,True,False
+19.05245399,72.88630676,580.0,1,Mumbai,Unfurnished,Chembur,12200000.0,21034,Apartment,False,True
+19.05921555,72.89527893,1279.0,2,Mumbai,Unfurnished,Chembur,22382500.0,17500,Apartment,False,True
+19.28564835,72.87225342,1040.0,2,Mumbai,Semi-Furnished,Mira Road East,9600000.0,9230,Apartment,True,False
+19.17020416,73.25138855,785.0,1,Mumbai,Semi-Furnished,Hendre Pada,2800000.0,3566,Apartment,True,False
+19.15302277,72.84516907,624.0,2,Mumbai,Unfurnished,Goregaon West,16499999.0,26442,Apartment,False,True
+19.12399673,72.9980545,2100.0,3,Mumbai,Semi-Furnished,Ghansoli,18000000.0,8571,Apartment,True,False
+19.05188942,72.8862381,628.0,1,Mumbai,Unfurnished,Chembur,10000000.0,15923,Apartment,True,False
+19.01791573,73.09322357,1100.0,2,Mumbai,Unfurnished,Kamothe,10500000.0,9545,Apartment,True,False
+19.30249977,72.87273407,630.0,2,Mumbai,Unfurnished,Mira Road East,7500000.0,11904,Apartment,False,False
+19.15069008,72.93463135,425.0,1,Mumbai,Unfurnished,Bhandup West,4900000.0,11529,Apartment,True,False
+19.0951004,72.8605957,1323.0,3,Mumbai,Unfurnished,Ville Parle East,27500000.0,20786,Apartment,False,False
+19.18389893,72.94364929,1364.0,2,Mumbai,Unfurnished,Mulund West,17500000.0,12829,Apartment,True,False
+19.14414024,72.81971741,1385.0,3,Mumbai,Semi-Furnished,Lokhandwala complex,27500000.0,19855,Apartment,True,False
+19.20054054,72.86649323,397.0,1,Mumbai,Unfurnished,Kandivali East,7799859.0,19647,Apartment,False,True
+19.10114479,72.9961319,1800.0,3,Mumbai,Unfurnished,Koper Khairane,22500000.0,12500,Independent House,True,False
+19.07261848,73.10063934,695.0,1,Mumbai,Unfurnished,Taloja,4400000.0,6330,Apartment,False,True
+19.20799065,73.09005737,1011.0,2,Mumbai,Unfurnished,Dombivali East,6123000.0,6056,Apartment,False,False
+19.30356789,72.86741638,752.0,2,Mumbai,Semi-Furnished,Bhayandar East,10500000.0,13962,Apartment,True,False
+19.26253319,72.87140656,674.0,1,Mumbai,Unfurnished,Mira Road East,6873000.0,10197,Apartment,True,False
+19.17985725,72.83942413,875.0,2,Mumbai,Semi-Furnished,Malad West,15500000.0,17714,Independent Floor,True,False
+19.22112465,73.07662201,630.0,1,Mumbai,Furnished,Dombivli (West),4000000.0,6349,Apartment,True,False
+19.05914307,72.8520813,945.0,3,Mumbai,Unfurnished,Bandra East,42525000.0,45000,Apartment,False,True
+19.43112183,72.8136673,585.0,1,Mumbai,Unfurnished,Nala Sopara,2500000.0,4273,Apartment,True,False
+19.20834923,72.83477783,1426.0,3,Mumbai,Unfurnished,Kandivali West,30000000.0,21037,Apartment,False,True
+19.09479713,72.91977692,3000.0,4,Mumbai,Furnished,Vikhroli,93700000.0,31233,Villa,True,False
+19.2266407,72.98379517,1623.0,4,Mumbai,Furnished,Thane West,40000000.0,24645,Apartment,False,True
+19.21405792,72.87395477,502.0,1,Mumbai,Semi-Furnished,Kandivali East,9600000.0,19123,Apartment,True,False
+19.2423172,73.01234436,480.0,1,Mumbai,Unfurnished,Bhiwandi,2000000.0,4166,Apartment,False,False
+19.28115082,72.88085938,660.0,1,Mumbai,Unfurnished,Mira Road East,5800000.0,8787,Apartment,True,False
+19.06706429,72.85186768,1816.0,3,Mumbai,Unfurnished,Bandra Kurla Complex,45000000.0,24779,Apartment,True,False
+19.26850891,72.97367096,650.0,1,Mumbai,Semi-Furnished,Thane West,5800000.0,8923,Apartment,True,False
+19.1168251,72.87012482,1000.0,2,Mumbai,Unfurnished,Andheri East,12200000.0,12200,Apartment,False,False
+18.91447258,73.31460571,571.0,1,Mumbai,Unfurnished,Karjat,2100000.0,3677,Apartment,False,True
+19.20246506,72.82470703,360.0,1,Mumbai,Unfurnished,Kandivali West,4000000.0,11111,Apartment,True,False
+19.03207588,72.86756134,612.0,2,Mumbai,Unfurnished,Sion,14900000.0,24346,Apartment,True,False
+19.20549011,73.09714508,420.0,1,Mumbai,Unfurnished,Dombivali East,1600000.0,3809,Apartment,True,False
+19.18354225,72.85486603,1750.0,4,Mumbai,Unfurnished,Malad East,48000000.0,27428,Apartment,True,False
+19.05978394,72.85196686,1197.0,3,Mumbai,Unfurnished,Bandra East,65000000.0,54302,Apartment,False,True
+19.15703773,72.84043121,1103.0,2,Mumbai,Unfurnished,Goregaon West,18000000.0,16319,Apartment,False,True
+19.01927948,73.3241272,400.0,1,Mumbai,Unfurnished,Neral,1200000.0,3000,Apartment,False,False
+19.28744507,72.87618256,571.0,2,Mumbai,Unfurnished,Mira Road East,9799502.0,17162,Apartment,False,True
+19.46951866,72.80358887,395.0,1,Mumbai,Unfurnished,Virar,3909310.0,9896,Apartment,False,True
+18.99675369,72.82188416,889.0,1,Mumbai,Unfurnished,Worli,15000000.0,16872,Apartment,False,True
+19.36269569,72.86148834,446.0,1,Mumbai,Unfurnished,Naigaon East,3999974.0,8988,Apartment,False,True
+19.05730438,72.83643341,3900.0,5,Mumbai,Semi-Furnished,Bandra West,125000000.0,32051,Apartment,True,False
+19.03029251,72.88043976,610.0,2,Mumbai,Semi-Furnished,Wadala,10900000.0,17868,Apartment,True,False
+19.27859879,72.87359619,1075.0,2,Mumbai,Semi-Furnished,Mira Road East,10320000.0,9600,Apartment,True,False
+19.20571518,72.83318329,1072.0,2,Mumbai,Unfurnished,Kandivali West,14700000.0,13712,Apartment,False,True
+19.21562004,72.8179245,550.0,1,Mumbai,Unfurnished,Kandivali West,7500000.0,13636,Apartment,True,False
+19.07026482,73.06941223,650.0,1,Mumbai,Semi-Furnished,Kharghar,6400000.0,9846,Apartment,True,False
+19.29012489,72.87606812,1010.0,2,Mumbai,Semi-Furnished,Mira Road East,8700000.0,8613,Apartment,False,True
+19.04255867,73.07789612,1456.0,3,Mumbai,Unfurnished,Kharghar,16500000.0,11332,Apartment,True,False
+19.35732079,72.85688782,677.0,1,Mumbai,Semi-Furnished,Naigaon East,3325000.0,4911,Apartment,True,False
+19.28417206,72.88123322,1060.0,2,Mumbai,Semi-Furnished,Mira Road East,8500000.0,8018,Apartment,True,False
+19.0109005,72.84886932,1954.0,3,Mumbai,Unfurnished,Wadala,78160000.0,40000,Apartment,True,False
+19.1049099,72.83157349,1900.0,4,Mumbai,Semi-Furnished,Juhu,110000000.0,57894,Apartment,True,False
+19.19201851,72.83753967,850.0,2,Mumbai,Unfurnished,Malad West,15100000.0,17764,Apartment,False,False
+19.03820419,72.86901855,1194.0,3,Mumbai,Semi-Furnished,Sion,40200000.0,33668,Apartment,False,True
+19.07294273,73.00121307,2700.0,4,Mumbai,Furnished,Vashi,60000000.0,22222,Apartment,True,False
+19.18913269,72.83620453,509.0,1,Mumbai,Unfurnished,Malad West,10000000.0,19646,Apartment,False,True

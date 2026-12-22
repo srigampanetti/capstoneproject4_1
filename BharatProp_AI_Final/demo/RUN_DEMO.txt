@@ -1,0 +1,18 @@
+HOW TO RUN THE TUNED LIGHTGBM PREDICTION DEMO
+===============================================
+
+1. Ensure Python 3.9+ is installed on your Windows machine.
+
+2. Open PowerShell or Command Prompt in this folder (where this RUN_DEMO.txt file is located).
+
+3. Create and activate a new virtual environment:
+   python -m venv venv
+   .\venv\Scripts\activate
+
+4. Install the required dependencies:
+   pip install -r requirements.txt
+
+5. Run the prediction demo script:
+   python demo_predict.py
+
+The script will load the finalized Tuned LightGBM model bundle (models/lightgbm_tuned_bundle.joblib) and output a sample property price prediction in INR.

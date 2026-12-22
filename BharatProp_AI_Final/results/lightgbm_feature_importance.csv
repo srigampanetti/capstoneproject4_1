@@ -1,0 +1,1341 @@
+feature,importance
+area_sqft,3307
+Latitude,2147
+Longitude,1906
+bedrooms,980
+property_type_Independent Floor,365
+property_type_Villa,314
+property_type_Apartment,194
+furnishing_Unfurnished,190
+furnishing_Semi-Furnished,178
+property_type_Independent House,175
+Property_building_status_ACTIVE,150
+city_Mumbai,134
+location_Other,130
+location_Sector 42 Gurgaon,95
+location_Jor bagh,91
+location_Vasant Vihar,78
+location_Greater Kailash II,76
+location_Sunder Nagar,75
+Property_status_Ready to move,74
+location_Golf Links,70
+location_Panchsheel Park,70
+location_Jubilee Hills,68
+location_Friends Colony,66
+location_West End,66
+location_Juhu,62
+location_Prithviraj Road,58
+furnishing_Furnished,57
+location_Bandra West,57
+location_Juhu Scheme,56
+location_Tardeo,54
+location_Sector 54 Gurgaon,54
+location_Sainik Farm,51
+location_Saket,51
+location_Maharani Bagh,48
+location_Shanti Niketan,47
+location_Tuglak Road,46
+location_Malcha Marg,44
+location_Anand Niketan,40
+location_Banjara Hills,39
+location_Nungambakkam,38
+location_Aurungzeb Road,36
+location_Sector 65 Gurgaon,36
+location_Jayanagar,36
+Property_status_Unknown,34
+location_Richmond Town,33
+location_Ghitorni,32
+location_Neeti Bagh,32
+location_Punjabi Bagh,32
+location_Malabar Hill,32
+location_Kodihalli on Old Airport Road,32
+location_Worli,30
+location_Sector 62 Gurgaon,30
+location_Powai,30
+location_Sector 48 Gurgaon,28
+city_Gurgaon,28
+rera_registered_False,28
+location_Napeansea Road,28
+location_Rajajinagar,28
+location_Bandra East,28
+location_Seawoods,28
+location_Dlf Phase 5,27
+location_Najafgarh,27
+location_Sector 59 Gurgaon,27
+location_Alipore,27
+location_Greater Kailash,26
+location_Defence Colony,26
+location_Shamshabad,26
+location_Ballygunge,26
+location_West Marredpally,25
+location_Neral,25
+location_Vasant Kunj,24
+location_Koramangala,24
+location_Bagaluru Near Yelahanka,24
+location_Goregaon East,24
+city_Delhi,24
+location_Pitampura,23
+location_Uday Park,23
+rera_registered_True,22
+location_Prabhadevi,22
+location_Indira Nagar,22
+location_Chattarpur,22
+location_Vasanth Nagar,22
+location_Ulsoor,21
+location_Vikhroli,21
+location_Bandra Kurla Complex,21
+location_Marine Lines,21
+location_Santacruz West,20
+city_Kolkata Central,20
+location_Royapettah,19
+ready_to_move_False,19
+location_Anna Nagar,19
+location_Nerul,19
+location_Alwarpet,19
+location_Thaltej,19
+location_Dlf Phase 2,19
+location_Lower Parel,19
+location_Kokapet,18
+location_Bodakdev,18
+location_Sector 108 Gurgaon,18
+location_Kharghar,18
+location_Geetanjali Enclave,18
+location_Sector 66 Gurgaon,18
+location_Paschim Vihar,18
+location_Sector 53 Gurgaon,18
+location_Safdarjung Development Area,18
+location_Karol Bagh,18
+location_Madhapur,17
+location_Sector 58 Gurgaon,17
+location_Narsingi,17
+location_Sector 106 Gurgaon,17
+location_Gulmohar park,17
+location_Boisar,17
+location_Rajinder Nagar,16
+location_Sushant Lok Phase 1,16
+location_Panvel,16
+location_dwarka sector 17,15
+location_Raja Annamalai Puram,15
+location_Sector 60 Gurgaon,15
+location_Shaikpet,15
+location_Inderpuri,15
+location_Shahdara,15
+location_Dlf Phase 3,15
+location_Unknown,15
+location_Kondapur,15
+location_Virar,15
+location_Wadala,15
+location_Green Park Extension,15
+location_Tollygunge,14
+Property_building_status_UNVERIFIED,14
+location_Kandivali East,14
+location_Kalyan Nagar,14
+location_Hauz Khas,14
+location_Nanakramguda,14
+location_Malleswaram,14
+location_Sector 61 Gurgaon,14
+location_Burari,14
+location_T Nagar,14
+location_Dronagiri,14
+location_Kirti Nagar,13
+location_Dombivali,13
+location_Mira Road East,13
+location_Hitech City,13
+location_Shivaji Nagar,13
+location_Okhla,13
+location_Kotturpuram,13
+location_Kanpur Lucknow Road,13
+location_Andheri West,13
+location_Khar,13
+location_Gachibowli,12
+city_Ahmedabad,12
+location_Khar West,12
+Property_status_Under Construction,12
+location_HSR Layout,12
+location_Kurla,11
+location_matunga east,11
+location_New Friends Colony,11
+location_Basavanagudi,11
+location_Sector 82 Gurgaon,11
+location_Sector 63 Gurgaon,11
+location_Serilingampally,11
+location_Kaushambi,11
+location_Santacruz East,11
+location_Byculla,11
+location_Wadala East,11
+location_Uttam Nagar,10
+location_Sector 84 Gurgaon,10
+location_Sector 113 Gurgaon,10
+location_Deonar,10
+location_Belapur,10
+location_Girgaon,10
+location_Sai Baba Ashram,10
+city_Hyderabad,10
+location_Mahim,10
+location_Sector 67 Gurgaon,10
+location_Dlf Phase 1,10
+location_Karampura,10
+location_vikaspuri,10
+location_Topsia,10
+location_Sector 85 Gurgaon,10
+location_Vasai West,10
+location_Sector 92 Gurgaon,10
+location_Ulwe,9
+location_Borivali East,9
+location_vile parle west,9
+location_Valasaravakkam,9
+location_Vasai,9
+location_Chembur,9
+location_Kandivali West,9
+location_Sanpada,9
+location_Vashi,9
+location_Basaveswarnagar,9
+location_Navjeevan Vihar,9
+location_Sadashivpet,9
+location_Balanagar,9
+location_Panchsheel Enclave,9
+location_Mulund West,9
+location_Niti Bagh,9
+location_Khirki Extension,9
+location_Velimela,8
+location_Jodhpur,8
+location_Borivali West,8
+location_Besant Nagar,8
+location_Kalyan West,8
+location_Malad West,7
+location_Karjat,7
+location_Sanand,7
+location_Goregaon West,7
+location_Prahlad Nagar,7
+location_Ashok Nagar,7
+location_Shadnagar,7
+location_Sector 90 Gurgaon,7
+location_Annanagar West,7
+location_Tangra,7
+location_Gariahat,7
+city_Bangalore,7
+location_Dwarka Mor,7
+latitude_missing,7
+location_Safdarjung Enclave,6
+location_Adyar,6
+location_Adarsh Nagar,6
+location_Sector 111 Gurgaon,6
+location_Green Park,6
+location_Guindy,6
+location_Madurdaha Hussainpur,6
+location_Sriperumbudur,6
+location_Science City,6
+location_Sainikpuri,6
+location_Bhowanipore,6
+location_Sanjay Nagar,6
+location_Rajanukunte,5
+location_Salt Lake City,5
+location_Pallavan Nagar,5
+location_Satellite,5
+location_Bhiwandi,5
+location_Sector 63A Gurgaon,5
+location_Sector 103 Gurgaon,5
+location_Naigaon West,5
+location_Rajendra Nagar,5
+property_type_Independent/Builder Floor,5
+location_Frazer Town,5
+location_Joka,5
+city_Lucknow,5
+location_Bopal,5
+location_Shankarpally Road,5
+location_Gangaganj,4
+location_Uran,4
+location_Nagarbhavi,4
+location_Mulund East,4
+location_Ameenpur,4
+city_Kolkata,4
+location_Sector 110 Gurgaon,4
+location_Khanpur,4
+location_Manipur,4
+location_Ville Parle West,4
+location_Kodambakkam,4
+location_Yeshwantpur,4
+location_Kalkaji,4
+location_Govindpuri,4
+location_Hebbal,4
+location_judicial layout,4
+location_Kotivakkam,4
+location_Ranjanpada Uran Panvel Road,4
+location_Chevella,4
+location_Sector 91 Gurgaon,3
+location_Jogeshwari West,3
+location_East of Kailash,3
+location_Koper Khairane,3
+location_Sholinganallur,3
+location_Matunga,3
+location_New Alipore,3
+location_Ramohalli,3
+location_Kurla East,3
+location_Shadipur,3
+location_Mylapore,3
+location_Sector 102 Gurgaon,3
+location_Shilaj,3
+location_Sector 8 Dwarka,3
+location_Dhapa,3
+city_Chennai,3
+city_Kolkata North,3
+location_Agripada,3
+location_Vijayanagar,2
+location_Uttar Gauripur,2
+location_Malviya Nagar,2
+location_Belondakhar,2
+location_Sarde,2
+location_Naranpuraa,2
+location_Rancharda,2
+location_South Bopal,2
+location_Sector 81 Gurgaon,2
+location_Whitefield Hope Farm Junction,2
+location_Uttarahalli Hobli,2
+location_byatarayanapura,2
+location_Badlapur East,2
+location_Kodigehalli,2
+location_Kalighat,2
+location_Andheri East,1
+location_Gandipet,1
+location_Kollur,1
+location_Kompally,1
+location_Kankurgachi,1
+location_Yelahanka,1
+location_Mukundapur,1
+location_Garhi,1
+location_J. P. Nagar,1
+location_Dlf Phase 4,1
+location_Ville Parle East,1
+location_Veppampattu,1
+location_Bannerghatta Main Road,1
+location_Bowenpally,1
+location_Thane West,1
+location_Sector 47 Gurgaon,1
+location_Kurla West,1
+location_Yapral,1
+location_Mahalaxmi,1
+location_Jigani,1
+location_Sion,1
+location_Raebareli Road,0
+location_Quthbullapur,0
+location_Puzhal,0
+location_Rabale,0
+location_Purvanchal Expressway Under Construction,0
+location_R T  Nagar,0
+location_Purba Putiary,0
+location_Yacharam,0
+location_R.K. Hegde Nagar,0
+location_Yadagirigutta,0
+location_RR Nagar,0
+location_Yacharam Mandal,0
+location_Subramanyapura,0
+location_Puppalaguda,0
+location_amar shaheed path lucknow,0
+location_Pocharam,0
+location_Pocharam Near Muthangi,0
+location_bidrahalli,0
+location_Polytechnic Chauraha,0
+location_Ponmar,0
+location_Ponneri,0
+location_bannerghatta road,0
+location_Ponniammanmedu,0
+location_Poonamallee,0
+location_Porur,0
+location_Potheri,0
+location_Pudupakkam,0
+location_Pothur,0
+location_ahmamau,0
+location_Pozhichalur,0
+location_Rajajipuram,0
+location_Zaheerabad,0
+location_Pragathi Nagar,0
+location_Yelahanka New Town,0
+location_Pragathi Nagar Kukatpally,0
+location_Preet Vihar,0
+location_Yelachanayakanapura,0
+location_Whitefield,0
+location_Ramamurthy Nagar,0
+location_Rajakilpakkam,0
+location_Rohini sector 24,0
+location_Rayasandra,0
+location_Razapur Khurd,0
+location_Red Hills,0
+location_RedHill,0
+location_Virar West,0
+location_Virar East,0
+location_Rohini Sector 9,0
+location_Vinayakanagar,0
+location_Villivakkam,0
+location_Rohini sector 16,0
+location_Rohinjan,0
+location_Virugambakkam,0
+location_Vikroli East,0
+location_Rudraram,0
+location_SGPGI Raibareli Road,0
+location_SMV Layout,0
+location_Vikas Puri,0
+location_SULTANPUR,0
+location_Vignana Kendra,0
+location_Vidyaranyapura,0
+location_Vichumbe,0
+location_Vibhuti Khand,0
+location_Rattinamangalam,0
+location_Rathinamangalam,0
+location_West Tambaram,0
+location_Ramesh Nagar,0
+location_Rajarhat,0
+location_West Mambalam,0
+location_Warangal highway,0
+location_Rajouri Garden,0
+location_Rajpur,0
+location_Ramachandra Puram,0
+location_Ramachandrapuram,0
+location_Ramagondanahalli,0
+location_cantt Road,0
+location_Ramapuram,0
+location_Rameshwaram Banda,0
+location_Volagerekallahalli,0
+location_Warangal Highway Aler,0
+location_Ramoji Film city,0
+location_Wangapalli,0
+location_Rampally,0
+location_Rampura,0
+location_Ranip,0
+location_Vrindavan Yojna,0
+location_Rasapunja,0
+location_Vrindavan Road,0
+location_Rasayani,0
+location_Pochampally,0
+location_Perungalathur,0
+location_financial District,0
+location_New Maninagar,0
+location_New Town,0
+location_Nikol,0
+property_type_Apartment Land,0
+location_Nilje Gaon,0
+location_Nilmatha,0
+location_Nirnay Nagar,0
+location_tambaram west,0
+location_Nirvana Country,0
+location_tambaram east,0
+location_Nizampet,0
+location_North Dumdum,0
+location_sushant golf city sultanpur road,0
+location_sultanpur road near shaheed pa,0
+location_south dum dum,0
+location_Odhav,0
+location_seegehalli,0
+location_Okhla Village,0
+location_Old Alwal,0
+location_Old Bowenpally,0
+location_Om Nagar,0
+location_Omaxe City,0
+location_Oragadam,0
+location_Oragadam Industrial Corridor,0
+location_Oragadam Village Ambattur Talu,0
+location_Osman Nagar,0
+location_New Ranip,0
+location_New Jail Road,0
+location_gossaiganj sultanpur road,0
+location_New Garia,0
+location_Nawada,0
+location_Nayabad,0
+location_Nayandahalli,0
+location_Near Nirma University On SG Highway,0
+location_Near Vaishno Devi Circle On SG Highway,0
+location_Neb Sarai,0
+location_Nedunkundram,0
+location_Neel Matha,0
+location_Neelankarai,0
+ready_to_move_Unknown,0
+location_Neknampur,0
+location_Nelamangala,0
+location_Nellikuppam,0
+location_Nemilicheri,0
+ready_to_move_True,0
+location_Neredmet,0
+Property_building_status_Unknown,0
+Property_building_status_INACTIVE,0
+location_Netaji Nagar,0
+furnishing_Unknown,0
+location_New Ashok Nagar,0
+location_New Balaji Nagar,0
+location_New Barrakpur,0
+property_type_Residential Plot,0
+property_type_Independent House/Villa,0
+location_rohini sector 5,0
+location_Ottiyabakkam,0
+location_Ottiyambakkam,0
+location_Padapai,0
+location_Parel,0
+location_Paruthipattu Road,0
+location_Paschim Barisha,0
+location_Paschim Putiary,0
+location_hebbal kempapura,0
+location_Patancheru,0
+location_Patel Nagar,0
+location_Pati,0
+location_Patparganj,0
+location_Pattabiram,0
+location_Patuli,0
+location_Pedda Amberpet,0
+location_Peddapur,0
+location_Peerakankaranai,0
+location_Peerzadiguda,0
+location_Perambur,0
+location_Periyapalayam,0
+location_Perumbakkam,0
+location_greater kailash Enclave 1,0
+location_Safilguda,0
+location_Perungavur,0
+location_Perungudi,0
+location_Phool Bagan,0
+location_Picnic Garden,0
+location_Pisavli Village,0
+location_jankipuram vistar,0
+location_Panihati,0
+location_kasaradavali thane west,0
+location_Palava,0
+location_Padappai,0
+location_Padi,0
+location_Padianallur,0
+location_Padmanabha Nagar,0
+location_nagram road,0
+location_Padmarao Nagar,0
+location_Padur,0
+location_Pailan,0
+location_Pakkam,0
+location_Palam,0
+location_Palam Vihar,0
+location_Palavakkam,0
+location_khadakpada,0
+location_Paldi,0
+location_Palghar,0
+location_muthangi,0
+location_mayur vihar phase 1,0
+location_Pallavaram,0
+location_Pallikaranai,0
+location_laxmi nagar,0
+location_Pammal,0
+location_Panathur,0
+location_Pancha Sayar,0
+location_khargapur,0
+location_Safedabad,0
+location_Sakthi Nagar,0
+location_Sahakar Nagar,0
+location_Sewri,0
+location_Sector 86 Gurgaon,0
+location_Sector 9 Dwarka,0
+location_Thirumazhisai,0
+location_Sector 9 Rohini,0
+location_Thirumalashettyhally,0
+location_Thirukkazhukundram,0
+location_Thimmapur,0
+location_Thanisandra,0
+location_Thane East,0
+location_Sector 99 Gurgaon,0
+location_Sector-17 Rohini,0
+location_Thandalam,0
+location_Thalambur,0
+location_Sector-18 Dwarka,0
+location_Sector-33 Sohna,0
+location_Thakurpukur,0
+location_Sector-7 Rohini,0
+location_Sekkadu,0
+location_Selaiyur,0
+location_Sembakkam,0
+location_Thakurli,0
+location_Thaiyur,0
+location_Semmancheri,0
+location_Serampore,0
+location_Teynampet,0
+location_Thirumullaivoyal,0
+location_Thiruneermalai,0
+location_Sector 83 Gurgaon,0
+location_Sector 70 Gurgaon,0
+location_Tiruporur Near Kelambakkam,0
+location_Tilak Nagar,0
+location_Tigri Colony,0
+location_Thoraipakkam OMR,0
+location_Thoraipakkam,0
+location_Thol,0
+location_Sector 67A Gurgaon,0
+location_Thiruvidandhai,0
+location_Sector 68 Gurgaon,0
+location_Sector 69 Gurgaon,0
+location_Sector 7 Dwarka,0
+location_Sector 70A Gurgaon,0
+location_Thirunindravur,0
+location_Thiruverkadu,0
+location_Sector 71 Gurgaon,0
+location_Sector 72 Gurgaon,0
+location_Thiruvanmiyur,0
+location_Sector 74 Gurgaon,0
+location_Sector 76 Gurgaon,0
+location_Sector 77 Gurgaon,0
+location_Sector 79 Gurgaon,0
+location_Thiruporur,0
+location_Sector 8 Rohini,0
+location_Thiruninravur,0
+location_Sewak Park,0
+location_Tellapur,0
+location_Tiruvottiyur,0
+location_Telibagh,0
+location_Sunguvachatram,0
+location_Sultanpur Village,0
+location_Shyamnagar,0
+location_Singaperumal Koil,0
+location_Singasandra,0
+location_Sir M V Nagar,0
+location_Siruseri,0
+location_Sitapur Road,0
+location_Sithalapakkam,0
+location_Sodepur,0
+location_Sultanpur Road,0
+location_Sohna,0
+location_Sola,0
+location_Sola Village,0
+location_Somajiguda,0
+location_Sultanpur Lucknow Road,0
+location_Sompura,0
+location_Sonarpur,0
+location_South City,0
+location_South City 1,0
+location_South Extension 2,0
+location_Sri Nagar Colony,0
+location_Sultanpur,0
+location_Suchitra,0
+location_Srisailam Highway,0
+location_Shil Phata,0
+location_Shibpur,0
+location_Sunnambu Kolathur S Kolathur,0
+location_Taloje,0
+location_Tekhand Okhla Phase I,0
+location_Shahapur,0
+location_Tarnaka,0
+location_Taramatipet,0
+location_Shaheed Path,0
+location_Tanki Road,0
+location_Shahibaug,0
+location_Shahibuag,0
+location_Tambaram Sanatoruim,0
+location_Shalimar Bagh,0
+location_Shamirpet,0
+location_Shankarpalli,0
+location_Suraram,0
+location_Taloja,0
+location_Talaghattapura,0
+location_Tagore Park,0
+location_TC Palya Road,0
+location_Shanti Park Dwarka,0
+location_Sushant Golf City,0
+location_Shastri Nagar,0
+location_Sheikh Sarai,0
+location_Shela,0
+location_Shelu,0
+location_Sheriguda,0
+location_Tiruvallur,0
+location_Sector 6 Rohini,0
+location_Sahid Path,0
+location_Sector 109 Gurgaon,0
+location_Saphale,0
+location_Sarita Vihar,0
+location_Sarjapur,0
+location_Sarjapur Road,0
+location_Sarjapur Road Post Railway Crossing,0
+location_Sarjapur Road Wipro To Railway Crossing,0
+location_Sarojini Nagar,0
+location_Vandalur,0
+location_Vanasthalipuram,0
+location_Saroor Nagar,0
+location_Saroornagar,0
+location_Sarsuna,0
+location_Sarvodaya Enclave,0
+location_Vanagaram,0
+location_Sarvpriya Vihar,0
+location_Vadaperumbakkam,0
+location_Sathnur Village,0
+location_Vadapalani,0
+location_Sealdah,0
+location_Uttarpara Kotrung,0
+location_Sector 1 Dwarka,0
+location_Sector 10 Dwarka,0
+location_Uttarahalli,0
+location_Sector 104 Gurgaon,0
+location_Sector 107 Gurgaon,0
+location_Santoshpur,0
+location_Santosh Nagar,0
+location_Vandalur Kelambakkam Road,0
+location_Veerapuram,0
+location_Veppampatttu,0
+location_Venkatamangalam,0
+location_Saidabad,0
+location_Saidapet,0
+location_Vengambakkam,0
+location_Vengaivasal,0
+location_Vengadamangalam,0
+location_Subhash Nagar,0
+location_Saligramam,0
+location_Velachery,0
+location_Vejalpur,0
+location_Vatva,0
+location_Vangani,0
+location_Sanath Nagar,0
+location_Vastrapur,0
+location_Sanathal,0
+location_Vastral,0
+location_Sangam Vihar,0
+location_Sangareddy,0
+location_Vasna,0
+location_Sanjaynagar,0
+location_Sannatammanahalli,0
+location_Vasai east,0
+location_Varthur,0
+location_Uttam Nagar west,0
+location_Uthandi,0
+location_Sector 6 Dwarka,0
+location_Urapakkam,0
+location_Sector 25 Rohini,0
+location_Sector 26 Rohini,0
+location_Sector 28 Dwarka,0
+location_Sector 28 Gurgaon,0
+location_Sector 28 Rohini,0
+location_Sector 3 Dwarka,0
+location_Sector 3 Rohini,0
+location_Sector 37C Gurgaon,0
+location_Sector 37D Gurgaon,0
+location_Sector 4 Dwarka,0
+location_Sector 4 Rohini,0
+location_Tughlaqabad Village,0
+location_Sector 43 Gurgaon,0
+location_Tughlakabad,0
+location_Triplicane,0
+location_Trimalgherry,0
+location_Sector 49 Gurgaon,0
+location_Sector 5 Dwarka,0
+location_Sector 50 Gurgaon,0
+location_Tragad,0
+location_Toli Chowki,0
+location_Sector 56 Gurgaon,0
+location_Sector 57 Gurgaon,0
+location_Tiwariganj,0
+location_Titwala,0
+location_Sector 24 Rohini,0
+location_Sector 23 Rohini,0
+location_Sector 23 Dwarka,0
+location_Sector 12 Dwarka,0
+location_Sector 11 Dwarka,0
+location_Uppal Kalan,0
+location_Uppal,0
+location_Umroli,0
+location_Sector 11 Rohini,0
+location_Ultadanga,0
+location_Ullagaram,0
+location_Ulhasnagar,0
+location_Sector 112 Gurgaon,0
+location_Uattardhona,0
+location_Tukkuguda,0
+location_Sector 13 Dwarka,0
+location_Sector 22 Rohini,0
+location_Sector 13 Rohini,0
+location_Sector 14 Dwarka,0
+location_Sector 17 Dwarka,0
+location_Sector 18A Dwarka,0
+location_Sector 19 Dwarka,0
+location_Sector 2 Dwarka,0
+location_Sector 20 Rohini,0
+location_Sector 21 Rohini,0
+location_Sector 22,0
+location_Sector 22 Dwarka,0
+location_Sector 22 Gurgaon,0
+location_Navrangpura,0
+location_Medavakkam,0
+location_Navallur,0
+location_Chowk,0
+location_Dargajogihalli,0
+location_Dankuni,0
+location_Dammaiguda,0
+location_Daliganj,0
+location_Dakshin Gobindopur,0
+location_Dahisar West,0
+location_Dahisar East,0
+location_Dahisar,0
+location_Dadar West,0
+location_Dadar East,0
+location_Dabri,0
+location_Cossipore,0
+location_Cooke Town,0
+location_Colaba,0
+location_Civil Lines,0
+location_Dasanapura,0
+location_Dasarahalli on Tumkur Road,0
+location_Deva Road,0
+location_Doddanekundi,0
+location_Dubagga,0
+location_Dr Mukherji Nagar,0
+location_Dommasandra Village,0
+location_Dombivli (West),0
+location_Dombivali East,0
+location_Doddathoguru,0
+location_Doddaballapura,0
+location_Devanahalli,0
+location_Doddaballapur,0
+location_Diva Gaon,0
+location_Diva,0
+location_Dilsukh Nagar,0
+location_Dilshad Garden,0
+location_Dholera,0
+location_Chromepet,0
+location_Chowhati,0
+location_Dum Dum,0
+location_Choutuppal,0
+location_Cheeriyal,0
+location_Cheemasandra,0
+location_Charbagh,0
+location_Changodar,0
+location_Chandlodia,0
+location_Chandkheda,0
+location_ChandapuraAnekal Road,0
+location_Chandapura Anekal Road,0
+location_Chandapura,0
+location_Chandannagar,0
+location_Chandanagar,0
+location_Chand Saray,0
+location_Chanakyapuri,0
+location_Chamrajpet,0
+location_Carmelaram,0
+location_Chengalpattu,0
+location_Chengicherla,0
+location_Cherlapalli,0
+location_Chinthal,0
+location_Choolaimedu,0
+location_Cholavaram,0
+location_Cholambedu,0
+location_Chittaranjan Park,0
+location_Chitlapakkam,0
+location_Chitkul,0
+location_Chinhat,0
+location_Chettipunyam,0
+location_Chinar Park,0
+location_Chikkanayakanahalli at Off Sarjapur,0
+location_Chikkalasandra,0
+location_Chikkagubbi on Hennur Main Road,0
+location_Chikka Tirupathi,0
+location_Chikballapur,0
+location_Duillya,0
+location_Dum Dum Cantonment,0
+location_Hazratganj,0
+location_Ghodsar,0
+location_Greater Khanda,0
+location_Gowrivakkam,0
+location_Govindpuri Extension,0
+location_Govandi,0
+location_Gottigere,0
+location_Gota,0
+location_Gosainganj,0
+location_Gopanpally,0
+location_Gomti Nagar Vistar,0
+location_Gomti Nagar Extention Road,0
+location_Gomti Nagar Extension,0
+location_Gomti Nagar,0
+location_Gomati Nagar Vistaar,0
+location_Golf City,0
+location_Godhavi,0
+location_Greater kailash 1,0
+location_Guduvancheri,0
+location_Guduvancherry,0
+location_Hafeezpet,0
+location_Hastsal,0
+location_Harshaguda,0
+location_Harohalli,0
+location_Harlur,0
+location_Hari Nagar,0
+location_Haltu,0
+location_Habsiguda,0
+location_Gujranwala Town,0
+location_HBR Layout,0
+location_Gwal Pahari,0
+location_Gurukul,0
+location_Gunjur,0
+location_Gundlapochampally,0
+location_Gulbai Tekra,0
+location_Ghuma,0
+location_Ghatlodiya,0
+location_Dum Dum Park,0
+location_Ghatlodia,0
+location_Ellisbridge,0
+location_Electronics City,0
+location_Electronic City Phase II,0
+location_Electronic City Phase 2,0
+location_Electronic City Phase 1,0
+location_Eldeco II,0
+location_Ekana Road,0
+location_Egmore,0
+location_Egattur,0
+location_East Tambaram,0
+location_East Patel Nagar,0
+location_East Marredpally,0
+location_ECIL,0
+location_Dunlop,0
+location_Dundigal,0
+location_Ennaikaran,0
+location_Erragadda,0
+location_Faizabad Lucknow Road,0
+location_Gantiganahalli,0
+location_Ghatkopar West,0
+location_Ghatkopar East,0
+location_Ghatkesar,0
+location_Ghansoli,0
+location_Gerugambakkam,0
+location_Garia,0
+location_Ganguly Bagan,0
+location_Faizabad Road,0
+location_Ganga Ganj Road,0
+location_Gajulramaram Kukatpally,0
+location_Gajularamaram,0
+location_Gagillapur,0
+location_Gadia,0
+location_Faizabad Satrikh Road,0
+location_Cantonment,0
+location_Canal Ring Road,0
+location_Camp Road,0
+location_Ameerpet,0
+location_Ansal API Lucknow,0
+location_Ansal API,0
+location_Anora Kala,0
+location_Annapurneshwari Nagar,0
+location_Anjurdive,0
+location_Anjanapura,0
+location_Anekal City,0
+location_Andul,0
+location_Anand Vihar,0
+location_Anakaputhur,0
+location_Anagalapura Near Hennur Main Road,0
+location_Amtala,0
+location_Amruthahalli,0
+location_Amraiwadi,0
+location_Aminpur,0
+location_Appa Junction,0
+location_Appa Junction Peerancheru,0
+location_Arakere,0
+location_Avalahalli Off Sarjapur Road,0
+location_Babu Banarasi Das National Institute of Technology Management BBD,0
+location_Babarpur,0
+location_BTM Layout,0
+location_BHEL,0
+location_Ayapakkam,0
+location_Ayanambakkam,0
+location_Avadi,0
+location_Arjunganj,0
+location_Aushapur,0
+location_Attibele,0
+location_Attapur,0
+location_Asti Road,0
+location_Ashok Vihar,0
+location_Asangaon,0
+location_Amethiasalempur,0
+location_Ambli,0
+location_CV Raman Nagar,0
+location_Amberpet,0
+location_Adibatla,0
+location_Adhanur,0
+location_Adambakam,0
+location_Action Area I Newtown,0
+location_Acharapakkam,0
+location_Abdullapurmet,0
+location_Abbigere,0
+location_Aavalahalli,0
+location_Aashiyana,0
+location_AS Rao Nagar,0
+location_2844 Sultanpur Lucknow Road,0
+city_Kolkata West,0
+city_Kolkata South,0
+city_Kolkata East,0
+longitude_missing,0
+location_Adikmet,0
+location_Adugodi,0
+location_Agaramthen,0
+location_Alwal,0
+location_Ambernath West,0
+location_Ambernath East,0
+location_Ambavadi,0
+location_Ambattur INDUSTRIAL ESTATE,0
+location_Ambattur,0
+location_Amausi,0
+location_Aliganj,0
+location_Agarpara,0
+location_Alandur,0
+location_Alambagh,0
+location_Alair,0
+location_Akshayanagar,0
+location_Airport,0
+location_Airoli,0
+location_Bachupally,0
+location_Badangpet,0
+location_Badarpur,0
+location_Badarpur Border,0
+location_Bidadi,0
+location_Bibinagar,0
+location_Bhuvanagiri,0
+location_Bhongir,0
+location_Bhayandar West,0
+location_Bhayandar East,0
+location_Bhawanipur,0
+location_Bhanur,0
+location_Bhandup West,0
+location_Bhandup East,0
+location_Bettadasanapura,0
+location_Bellandur,0
+location_Beliaghata,0
+location_Belghoria,0
+location_Behala,0
+location_Bidaraguppe,0
+location_Bijnor,0
+location_Bilekahalli,0
+location_Bommenahalli,0
+location_Budigere Cross,0
+location_Budigere,0
+location_Brookefield,0
+location_Bramhapur,0
+location_Bowrampet,0
+location_Bongloor,0
+location_Bommasandra,0
+location_Bindapur,0
+location_Bommanahalli,0
+location_Bollarum,0
+location_Bolarum,0
+location_Boduppal,0
+location_Birati,0
+location_Binnipete,0
+location_Begur,0
+location_Begumpet,0
+location_Beeramguda,0
+location_Baguihati,0
+location_Balapur,0
+location_Balaji Nagar,0
+location_Balagere,0
+location_Bakshi Ka Talab,0
+location_Bakkas,0
+location_Bakhshi Ka Talab,0
+location_Baguiati,0
+location_Banashankari,0
+location_Bagiamau,0
+location_Baghajatin,0
+location_Bagaluru,0
+location_Bagalur,0
+location_Badlapur West,0
+location_Badarpur Village,0
+location_Bally,0
+location_Banaswadi,0
+location_Bavla,0
+location_Barasat,0
+location_Battarahalli,0
+location_Batla House Jamia Nagar,0
+location_Baruipur,0
+location_Barrackpore,0
+location_Barisha Purba Para Road,0
+location_Barisha,0
+location_Baranagar,0
+location_Bandlaguda Jagir,0
+location_Bapunagar,0
+location_Bansdroni,0
+location_Bannerughatta,0
+location_Bannerghatta Road Jigani,0
+location_Bannerghatta,0
+location_Bangur avenue,0
+location_Hayathnagar,0
+location_Hemmigepura,0
+location_Nava Vadaj,0
+location_Mahadevapura,0
+location_Mambakkam,0
+location_Mambakam,0
+location_Mallathahalli,0
+location_Mallapur,0
+location_Mallampet,0
+location_Malkajgiri,0
+location_Malibu Town,0
+location_Malhaur Station Road,0
+location_Malakpet,0
+location_Malad East,0
+location_Makarba,0
+location_Mahindra World City,0
+location_Maheshwaram,0
+location_Maheshtala,0
+location_Mahavir Enclave,0
+location_Manali,0
+location_Manali New Town,0
+location_Manapakkam,0
+location_Mannivakkam,0
+location_Marathahalli,0
+location_Maraimalai Nagar,0
+location_Mansarover Garden,0
+location_Mansanpally,0
+location_Mansa Ram Park,0
+location_Manoharabad,0
+location_Mankundu,0
+location_Manchirevula,0
+location_Mankhal,0
+location_Maninagar,0
+location_Manimangalam,0
+location_Manikonda,0
+location_Mangadu,0
+location_Mandakini Enclave,0
+location_Mahanagar,0
+location_Mahabalipuram,0
+location_Marsur,0
+location_Maduravoyal,0
+location_LB Nagar,0
+location_Kuvempu Layout on Hennur Main Road,0
+location_Kushaiguda,0
+location_Kursi Road,0
+location_Kundrathur,0
+location_Kundanpally,0
+location_Kumbalgodu,0
+location_Kumaraswamy Layout,0
+location_Kumaran Nagar,0
+location_Kukatpally,0
+location_Kudlu Gate,0
+location_Kudlu,0
+location_Kudasan,0
+location_Krishnarajapura,0
+location_Krishna Reddy Pet,0
+location_Lajpat Nagar,0
+location_Lakdaram,0
+location_Lakdikapul,0
+location_Madambakkam,0
+location_Maduranthakam,0
+location_Madiyava,0
+location_Madipakkam,0
+location_Madhyamgram,0
+location_Madhavaram,0
+location_Madanpur Khadar,0
+location_MATUNGA WEST,0
+location_Lake Gardens,0
+location_Lucknow Sultanpur Road,0
+location_Lucknow Road,0
+location_Lucknow Kanpur Highway,0
+location_Lucknow Faizabad Road,0
+location_Lal Bahadur Shastri Nagar,0
+location_Lake Town,0
+location_Margondanahalli,0
+location_Masab Tank,0
+location_Hendre Pada,0
+location_Mundka,0
+location_Nallakunta,0
+location_Nallagandla Gachibowli,0
+location_Nalasopara West,0
+location_Nalasopara East,0
+location_Nala Sopara,0
+location_Naigaon East,0
+location_Nahur East,0
+location_Nagole,0
+location_Nager Bazar,0
+location_Nagawara,0
+location_Nagavara,0
+location_Nagaram,0
+location_Nacharam,0
+location_NRI Layout,0
+location_Muttukadu,0
+location_Nallambakkam,0
+location_Nandambakkam,0
+location_Nandigam,0
+location_Narayanaghatta,0
+location_Nava Naroda,0
+location_Naubasta Kala,0
+location_Narolgam,0
+location_Naroda,0
+location_Narendrapur,0
+location_Narayanapura on Hennur Main Road,0
+location_Narapally,0
+location_Nandigama,0
+location_Naraina,0
+location_Nanmangalam,0
+location_Nanganallur,0
+location_Nandiwanaparthy,0
+location_Nandivali Gaon,0
+location_Nandikandi,0
+location_Munnekollal,0
+location_Mumbra,0
+location_Matiala,0
+location_Mugalivakkam,0
+location_Mirkhanpet,0
+location_Minjur,0
+location_Mevalurkuppam,0
+location_Memnagar,0
+location_Melmaruvathur1,0
+location_Mehrauli,0
+location_Mehdipatnam,0
+location_Meerpet,0
+location_Meerkhanpet,0
+location_Medchal,0
+location_Medavakkam Mambakkam Main Road,0
+location_Medahalli,0
+location_Mazgaon,0
+location_Mazagaon,0
+location_Matiyari,0
+location_Mithapur,0
+location_Mithapur Extension,0
+location_Miyapur,0
+location_Moolacheri,0
+location_Mudichur,0
+location_Mucherla,0
+location_Moula Ali,0
+location_Moti Nagar,0
+location_Motera,0
+location_Moosapet,0
+location_Mokila,0
+location_Miyapur HMT Swarnapuri Colony,0
+location_Moinabad,0
+location_Mohibullapur,0
+location_Mohanlalganj,0
+location_Mogappair East,0
+location_Mogappair,0
+location_Model Town,0
+location_Krishna Nagar,0
+location_Koyambedu,0
+location_Kowkur,0
+location_JP Nagar Phase 4,0
+location_Jangpura,0
+location_Janakpuri,0
+location_Jamia Nagar Batla House,0
+location_Jamia Nagar,0
+location_Jalahalli,0
+location_Jakkur,0
+location_Jaitpur Extension Part II Khadda Colony,0
+location_Jaitpur Extension,0
+location_Jaitpur,0
+location_Jai Suryapatnam,0
+location_Jagatpur,0
+location_Jadavpur,0
+location_JP Nagar Phase 9,0
+location_JP Nagar Phase 8,0
+location_JP Nagar Phase 7,0
+location_Jankipuram,0
+location_Jankipuram Extension,0
+location_Jasola,0
+location_K C Krishna Reddy Layout,0
+location_Kadthal,0
+location_Kada Agrahara,0
+location_Kachiguda,0
+location_KR Puram Old Madras Road,0
+location_KPC Layout,0
+location_K K Nagar,0
+location_Jyothi Nagar,0
+location_Jeedimetla,0
+location_Junnasandra,0
+location_Juggaur,0
+location_Jogeshwari East,0
+location_Jodhpur Village,0
+location_Jodhpur Park,0
+location_Jnana Ganga Nagar,0
+location_JP Nagar Phase 5,0
+location_JP Nagar Phase 3,0
+location_Kovur,0
+location_JP Nagar Phase 1,0
+location_Husainganj,0
+location_Hulimavu,0
+location_Hridaypur,0
+location_Howrah,0
+location_Hosur Main Road,0
+location_Hosur,0
+location_Hoskote,0
+location_Hosakerehalli,0
+location_Hosa Road,0
+location_Horamavu,0
+location_Hooghly Chinsurah,0
+location_Hoodi,0
+location_Hiranandani Estates,0
+location_Himayat Nagar,0
+location_Hennur,0
+location_Huseria,0
+location_Huskuru,0
+location_Hussainpur,0
+location_Isanpur,0
+location_J Nagar,0
+location_Iyyappanthangal,0
+location_Iyyapa Nagar,0
+location_Iyappanthangal,0
+location_Itaunja,0
+location_Isnapur,0
+location_Injambakkam,0
+location_Hyder Nagar,0
+location_Indresham,0
+location_Indra Nagar,0
+location_Iggalur,0
+location_Ibrahimpatnam,0
+location_ITPL,0
+location_IIM Road,0
+location_Kadugodi,0
+location_Kadugodi Industrial Area,0
+location_Kaggadasapura,0
+location_Kaggalipura,0
+location_Kithaganur Colony,0
+location_Kistareddypet,0
+location_Kismatpur,0
+location_Kilpauk,0
+location_Kilkattalai,0
+location_Kil Ayanambakkam,0
+location_Khopoli,0
+location_Khardah,0
+location_Khajaguda Nanakramguda Road,0
+location_Keshtopur,0
+location_Kengeri Satellite Town,0
+location_Kengeri,0
+location_Kelambakkam,0
+location_Keesara,0
+location_Keelkattalai,0
+location_Kodungaiyur West,0
+location_Kogilu,0
+location_Kolapakkam,0
+location_Kothanur,0
+location_Kovilpathagai,0
+location_Kovilambakkam,0
+location_Kovalam,0
+location_Kottivakkam,0
+location_Kothur,0
+location_Kothapet,0
+location_Kothaguda,0
+location_Kolapakkam Vandalur,0
+location_Korattur,0
+location_Koproli,0
+location_Konnagar,0
+location_Kondakal,0
+location_Konanakunte,0
+location_Kolathur,0
+location_Kavadiguda,0
+location_Kattupakkam,0
+location_Kattigenahalli,0
+location_Kamarhati on BT Road,0
+location_Kanakapura Road Beyond Nice Ring Road,0
+location_Kanakapura,0
+location_Kamta Chinhut,0
+location_Kamta,0
+location_Kamothe,0
+location_Kammmanhalli,0
+location_Kamalgazi,0
+location_Kanchipuram,0
+location_Kalyan East,0
+location_Kalwa,0
+location_Kalli Pashchim,0
+location_Kalkere,0
+location_Kalamboli,0
+location_Kaikhali,0
+location_Kanathur Reddikuppam,0
+location_Kandi,0
+location_Kattankulathur,0
+location_Karanjade,0
+location_Kasturi Nagar,0
+location_Kasba,0
+location_Kasavanahalli,0
+location_Kartik Nagar,0
+location_Karapakkam,0
+location_Karanodai,0
+location_Kapra,0
+location_Kandigai,0
+location_Kannur on Thanisandra Main Road,0
+location_Kannathur Reddy Kuppam,0
+location_Kannamangala,0
+location_Kanjurmarg East,0
+location_Kanjurmarg,0
+location_Kandukur,0
+rera_registered_Unknown,0
